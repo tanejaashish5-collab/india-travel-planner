@@ -34933,3 +34933,37 @@ Date range: 2026-04-15 → 2026-11-27
 2026-11-28 16:22:48  INFO      [facebook/Nakshiq] ✅ carousel published (route) · post_id=H1THv
 2026-11-28 16:22:48  INFO      Carousel run complete (fmt=route, posted=True).
 2026-11-28 16:22:48  INFO      ════════════════════════════════════════════════════════════
+2026-11-28 21:50:20  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-11-28 21:50:20  INFO      ════════════════════════════════════════════════════════════
+2026-11-28 21:50:20  INFO      Nakshiq Autoposter · EVENING · 2026-11-28 · weekday=5
+2026-11-28 21:50:20  INFO      ════════════════════════════════════════════════════════════
+2026-11-28 21:50:20  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-11-28 21:51:00  INFO      Synced → 20 destinations · 100 traps · 6 articles · 57 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 90 camping · 50 gems · total catalog=533
+2026-11-28 21:51:00  INFO      brand_stamp: registered 443 destinations for overlay lookup
+2026-11-28 21:51:02  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-11-28 21:51:02  INFO      Active accounts: ['facebook/Nakshiq']
+2026-11-28 21:51:02  INFO      Festivals filtered (past/post-window): Dev Deepawali, Pushkar Camel Fair, Deepotsav, Bundi Utsav, Matsya Festival, Lucknow Festival, Chandigarh Carnival, Rudraprayag Kartik Purnima Mela (+32 more)
+2026-11-28 21:51:02  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-11-28 21:51:28  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-11-28 21:51:28  INFO      [diversity] feed: 37 → 25 options · cooldown dropped 12 (carousel, pillar:discovery, pillar:scenario_eat_here, pillar:scenario_guide, pillar:scenario_hidden_gems, pillar:scenario_window seen <2d)
+2026-11-28 21:51:28  INFO      Evening format (balance→discovery): tourist_map [14% vs target 25%] (0/15 never featured)
+2026-11-28 21:51:28  INFO      Formats — IG: tourist_map  ·  FB: tourist_map  ·  Story: route_spotlight  ·  Audience: families
+2026-11-28 21:51:28  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 58
+2026-11-28 21:51:28  INFO      Delegating evening slot → tourist_map visual pipeline
+2026-11-28 21:51:28  INFO      ════════════════════════════════════════════════════════════
+2026-11-28 21:51:28  INFO      Nakshiq Autoposter · TOURIST MAP · 2026-11-28 · weekday=5
+2026-11-28 21:51:28  INFO      ════════════════════════════════════════════════════════════
+2026-11-28 21:51:28  INFO      Tourist Map target: Assam (AS) · editorial · dark (27/28 states never featured)
+2026-11-28 21:51:28  INFO      Map rendered: tourist_map_AS_dark_editorial.jpg (76 KB)
+2026-11-28 21:51:28  INFO          Requesting upload URL for tourist_map_AS_dark_editorial.jpg (78,228 bytes, image/jpeg)
+2026-11-28 21:51:29  INFO          Uploading to R2 (timeout=120s)...
+2026-11-28 21:51:30  INFO          R2 PUT OK. Confirming...
+2026-11-28 21:51:31  INFO          Media ready: 8KeHa (78,228 bytes · tourist_map_AS_dark_editorial.jpg)
+2026-11-28 21:51:31  INFO      Map image uploaded: tourist_map_AS_dark_editorial.jpg
+2026-11-28 21:51:33  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-11-28 21:51:33  INFO      Active accounts: ['facebook/Nakshiq']
+2026-11-28 21:51:33  INFO      [facebook/Nakshiq] Publishing tourist map for Assam...
+2026-11-28 21:51:36  INFO      [facebook/Nakshiq] Tourist map posted successfully!
+2026-11-28 21:51:36  INFO      Theme tracker updated: AS / AS_editorial_dark
+2026-11-28 21:51:36  INFO      State saved. Tourist Map run complete.
+2026-11-28 21:51:36  INFO      ════════════════════════════════════════════════════════════

@@ -38,9 +38,10 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-11-27",
     "PdMu0_evening": "2026-11-27",
-    "PdMu0_carousel": "2026-11-28"
+    "PdMu0_carousel": "2026-11-28",
+    "PdMu0_tourist_map": "2026-11-28"
   },
-  "last_sync": "2026-11-27T22:51:20.839786+00:00",
+  "last_sync": "2026-11-28T21:51:00.698770+00:00",
   "posted_destinations": [
     {
       "destination_id": "tirthan-valley",
@@ -12754,6 +12755,15 @@
       "destination": "pune",
       "format": "carousel.route",
       "media_id": "carousel_route_2026-11-28"
+    },
+    {
+      "timestamp": "2026-11-28T21:51:36.318061+00:00",
+      "date": "2026-11-28",
+      "platform": "facebook",
+      "post_id": "xK9IB",
+      "destination": null,
+      "format": "tourist_map",
+      "media_id": "AS_editorial_dark"
     }
   ],
   "theme_usage": {
@@ -13132,7 +13142,8 @@
       "tourist_map": [
         "2026-05-22",
         "2026-06-15",
-        "2026-09-26"
+        "2026-09-26",
+        "2026-11-28"
       ],
       "v2_budget_receipt": [
         "2026-05-23",
@@ -13789,11 +13800,17 @@
     "tourist_map_states": {
       "KL": [
         "2026-09-26"
+      ],
+      "AS": [
+        "2026-11-28"
       ]
     },
     "tourist_map_combos": {
       "KL_cartographic_dark": [
         "2026-09-26"
+      ],
+      "AS_editorial_dark": [
+        "2026-11-28"
       ]
     },
     "collection_series": {
