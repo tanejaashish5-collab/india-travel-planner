@@ -35028,3 +35028,19 @@ Date range: 2026-04-15 → 2026-11-28
 2026-11-29 18:35:51  INFO          Media ready: rjnqQ (19,981,253 bytes · puducherry__guide_m12.mp4)
 2026-11-29 18:36:00  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
 2026-11-29 11:05:57  INFO      LEGACY REELS OFF (nakshiq-autoposter/LEGACY_REELS_OFF) — --yt-short stands down
+2026-11-30 01:35:12  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-11-30 01:35:12  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-11-30 01:35:25  INFO          Requesting upload URL for auli__vs__voiced__hinglish.mp4 (54,868,535 bytes, video/mp4)
+2026-11-30 01:35:28  INFO          Uploading to R2 (timeout=300s)...
+2026-11-30 01:36:14  INFO          R2 PUT OK. Confirming...
+2026-11-30 01:36:17  INFO          Media ready: 35snL (54,868,535 bytes · auli__vs__voiced__hinglish.mp4)
+2026-11-30 01:36:18  INFO          Requesting upload URL for auli__vs__voiced__cover.jpg (737,245 bytes, image/jpeg)
+2026-11-30 01:36:20  INFO          Uploading to R2 (timeout=120s)...
+2026-11-30 01:36:24  INFO          R2 PUT OK. Confirming...
+2026-11-30 01:36:27  INFO          Media ready: I9iqs (737,245 bytes · auli__vs__voiced__cover.jpg)
+2026-11-30 01:36:36  WARNING   [instagram/nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-11-30 01:38:01  INFO          Requesting upload URL for dhanushkodi__hidden_gems__voiced__en.mp4 (56,981,005 bytes, video/mp4)
+2026-11-30 01:38:03  INFO          Uploading to R2 (timeout=300s)...
+2026-11-30 01:38:49  INFO          R2 PUT OK. Confirming...
+2026-11-30 01:38:53  INFO          Media ready: zgfpc (56,981,005 bytes · dhanushkodi__hidden_gems__voiced__en.mp4)
+2026-11-30 01:39:02  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
