@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-22T22:51:18.084Z",
+  "generated_at": "2026-11-29T22:51:18.369Z",
   "totals": {
-    "A": 368,
+    "A": 369,
     "HS-B": 29,
-    "B": 136,
+    "B": 135,
     "C": 0,
     "total": 533
   },
@@ -245,14 +245,6 @@
       "B": 4,
       "C": 0,
       "total": 4
-    },
-    {
-      "state": "west-bengal",
-      "A": 0,
-      "HS-B": 0,
-      "B": 1,
-      "C": 0,
-      "total": 1
     }
   ],
   "gap_counts": [
@@ -262,7 +254,7 @@
     },
     {
       "field": "stays",
-      "count": 18
+      "count": 16
     },
     {
       "field": "gems",
@@ -906,27 +898,6 @@
       ]
     },
     {
-      "id": "darjeeling",
-      "name": "Darjeeling",
-      "state": "west-bengal",
-      "tier": "B",
-      "counts": {
-        "months_scored": 12,
-        "months_prose": 12,
-        "gems": 3,
-        "eats": 7,
-        "stays": 2
-      },
-      "has": {
-        "tagline": true,
-        "why_special": true
-      },
-      "hs_confirmed": [],
-      "missing": [
-        "stays:2/3"
-      ]
-    },
-    {
       "id": "daulatabad",
       "name": "Daulatabad Fort",
       "state": "maharashtra",
@@ -957,7 +928,7 @@
         "months_prose": 12,
         "gems": 3,
         "eats": 3,
-        "stays": 2
+        "stays": 4
       },
       "has": {
         "tagline": true,
@@ -965,8 +936,7 @@
       },
       "hs_confirmed": [],
       "missing": [
-        "eats:3/5",
-        "stays:2/3"
+        "eats:3/5"
       ]
     },
     {
@@ -2770,7 +2740,7 @@
         "months_prose": 12,
         "gems": 4,
         "eats": 3,
-        "stays": 3
+        "stays": 4
       },
       "has": {
         "tagline": true,

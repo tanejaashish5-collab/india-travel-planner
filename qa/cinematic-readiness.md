@@ -1,8 +1,8 @@
-# Cinematic readiness — 2026-11-22
+# Cinematic readiness — 2026-11-29
 
-Total: **533** dests · A=**368** · HS-B=**29** · B=**136** · C=**0**
+Total: **533** dests · A=**369** · HS-B=**29** · B=**135** · C=**0**
 
-Cinematic-eligible (A + HS-B): **397**
+Cinematic-eligible (A + HS-B): **398**
 
 Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 
@@ -11,7 +11,7 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | Field | Dests blocked |
 |---|---:|
 | eats | 152 |
-| stays | 18 |
+| stays | 16 |
 | gems | 8 |
 
 ## By state (destinations below tier A only)
@@ -47,7 +47,6 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | tripura | 0 | 0 | 1 | 0 | 1 |
 | uttar-pradesh | 0 | 1 | 0 | 0 | 1 |
 | uttarakhand | 0 | 0 | 4 | 0 | 4 |
-| west-bengal | 0 | 0 | 1 | 0 | 1 |
 
 ## Tier C destinations (must backfill)
 
@@ -88,9 +87,8 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | Dakor (dakor) | gujarat | eats:3/5 |
 | Dandeli (dandeli) | karnataka | eats:4/5 |
 | Daringbadi (daringbadi) | odisha | eats:4/5 |
-| Darjeeling (darjeeling) | west-bengal | stays:2/3 |
 | Daulatabad Fort (daulatabad) | maharashtra | eats:4/5 |
-| Deomali (deomali) | odisha | eats:3/5 · stays:2/3 |
+| Deomali (deomali) | odisha | eats:3/5 |
 | Dhanushkodi (dhanushkodi) | tamil-nadu | eats:3/5 |
 | Dharmasthala (dharmasthala) | karnataka | eats:3/5 |
 | Dhauli (dhauli) | odisha | eats:2/5 |
@@ -229,4 +227,4 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | Tsomgo Lake (tsomgo-lake) | sikkim | eats |
 | Umlingla (umlingla) | ladakh | eats |
 
-## Tier A destinations (magazine-ready): 368
+## Tier A destinations (magazine-ready): 369
