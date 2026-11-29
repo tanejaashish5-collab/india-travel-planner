@@ -36,21 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-11-27",
-    "PdMu0_evening": "2026-11-27",
-    "PdMu0_carousel": "2026-11-28",
+    "PdMu0_carousel": "2026-11-29",
     "PdMu0_tourist_map": "2026-11-28"
   },
   "last_sync": "2026-11-28T21:51:00.698770+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "tirthan-valley",
-      "date": "2026-11-14"
-    },
-    {
-      "destination_id": "modhera",
-      "date": "2026-11-14"
-    },
     {
       "destination_id": "jodhpur",
       "date": "2026-11-15"
@@ -182,6 +172,10 @@
     {
       "destination_id": "pune",
       "date": "2026-11-28"
+    },
+    {
+      "destination_id": "dwarka",
+      "date": "2026-11-29"
     }
   ],
   "posted_formats": {
@@ -12764,6 +12758,42 @@
       "destination": null,
       "format": "tourist_map",
       "media_id": "AS_editorial_dark"
+    },
+    {
+      "timestamp": "2026-11-29T07:36:08.703779+00:00",
+      "date": "2026-11-29",
+      "platform": "youtube",
+      "post_id": "DpCly",
+      "destination": "puducherry",
+      "format": "scenario_guide",
+      "media_id": "rjnqQ"
+    },
+    {
+      "timestamp": "2026-11-29T14:38:01.062586+00:00",
+      "date": "2026-11-29",
+      "platform": "instagram",
+      "post_id": "IQSY0",
+      "destination": "auli",
+      "format": "scenario_vs",
+      "media_id": "35snL"
+    },
+    {
+      "timestamp": "2026-11-29T14:39:11.274961+00:00",
+      "date": "2026-11-29",
+      "platform": "youtube",
+      "post_id": "SHcpN",
+      "destination": "dhanushkodi",
+      "format": "scenario_hidden_gems",
+      "media_id": "zgfpc"
+    },
+    {
+      "timestamp": "2026-11-29T16:28:23.458062+00:00",
+      "date": "2026-11-29",
+      "platform": "facebook",
+      "post_id": "3DVgy",
+      "destination": "dwarka",
+      "format": "carousel.window",
+      "media_id": "carousel_window_2026-11-29"
     }
   ],
   "theme_usage": {
@@ -12976,11 +13006,6 @@
         "2026-08-14",
         "2026-08-28",
         "2026-08-31"
-      ],
-      "adilabad": [
-        "2026-08-01",
-        "2026-08-13",
-        "2026-08-30"
       ],
       "tirupati": [
         "2026-09-03"
@@ -13467,11 +13492,6 @@
         "2026-07-15",
         "2026-08-14",
         "2026-08-31"
-      ],
-      "adilabad": [
-        "2026-08-01",
-        "2026-08-13",
-        "2026-08-30"
       ],
       "jibhi": [
         "2026-09-01",
