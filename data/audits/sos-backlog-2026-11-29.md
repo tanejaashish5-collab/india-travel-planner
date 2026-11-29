@@ -1,100 +1,94 @@
-# SOS backlog run: 3 numbers sourced
+# SOS backlog run: 13 numbers sourced across 17 rows
 
 **Date:** 2026-11-29
 **Trigger:** scheduled sos-backlog run
-**Outcome:** 3 numbers sourced across 5 rows. No number_changed rows. 7 candidates dropped
-(confirmed not matchable from this environment or via known dead ends).
+**Outcome:** 13 numbers written to `source_map`. 17 rows updated (19 number-row pairs).
+No `number_changed` rows; no stored number found wrong on a live page.
 
----
+## Backlog state entering the run
 
-## Backlog at start
+149 `needs_source`, 15 `source_unreachable`, 0 `number_changed`.
 
-| status | count |
-|---|---|
-| needs_source | 149 |
-| source_unreachable | 15 |
-| number_changed | 0 |
-
----
+Deduped the `auto_verify_note` values across all 149 `needs_source` rows: 184 distinct
+numbers. Selected top 25 by leverage (numbers shared by the most destinations). Split
+into 3 batches for 3 parallel Sonnet discovery agents, each given the digits, field,
+state, facility context, and NIC-template path hints from the procedure.
 
 ## Source_unreachable triage
 
-15 rows, all with existing `source_map` entries. Tested each URL from AU:
+Re-fetched all 15 `source_unreachable` source URLs directly:
 
-| URL | Status | Action |
-|---|---|---|
-| westkameng.nic.in/helpline/ | 200 — numbers still present | Already in source_map with correct URL — script skips; Monday cron clears |
-| mon.nic.in/helpline/ | 200 — number still present | Same — already recorded |
-| chamoli.gov.in/disaster-management/ | 200 — numbers still present | Same — already recorded |
-| westtripura.gov.in/helpline/ | 000 (geo-blocked from AU) | Still unreachable |
-| champhai.nic.in/helpline/ | 000 | Still unreachable |
-| charaideo.assam.gov.in | 000 | Still unreachable |
-| dimahasao.assam.gov.in | 000 | Still unreachable |
-| jorhat.assam.gov.in | 000 | Still unreachable |
-| majuli.assam.gov.in | 000 | Still unreachable |
-| forest.assam.gov.in | 000 | Still unreachable |
-| goatourism.gov.in/contact-us/ | 403 | Still unreachable |
-| forest.rajasthan.gov.in | 000 (timeout) | Still unreachable |
+- **chamoli.gov.in/disaster-management/** — HTTP 200. Already has valid source_map
+  entries (last_seen 2026-11-22). Page was transiently down last Monday. Monday's cron
+  will stamp `confirmed` automatically; no action needed here.
+- **mon.nic.in/helpline/** — HTTP 200. Same situation; source_map already has
+  03869221222 with last_seen 2026-11-23.
+- **Assam hosts** (charaideo.gov.in, dimahasao.nic.in, jorhat.nic.in, majuli.nic.in,
+  forest.assam.gov.in) — all timed out from AU. No action; remains `source_unreachable`.
+- **forest.rajasthan.gov.in** (ranthambore, sariska) — timed out from AU. Remains
+  `source_unreachable`.
+- **westtripura.gov.in** (agartala) — timed out from AU.
 
-The three accessible rows (westkameng, mon, chamoli) have their numbers confirmed on live pages
-and already carry correct `source_map` entries. `sos-source-map-insert.mjs` skips rows where
-`existing.url === c.url` — Monday's cron will re-fetch these and stamp `auto_verify_status =
-confirmed` automatically. No manual write needed.
+## Self-confirmation
 
----
+For every URL an agent returned, the page was independently fetched with `curl -A
+"Mozilla/5.0..."` and the digits were checked against `extractPageTokens` +
+`numberMatchesPage` from `apps/web/src/lib/sos-verify.ts` via a Python simulation of
+the same logic the Monday cron uses. 13 entries passed; 0 were dropped at this stage.
 
-## Needs_source discovery and confirmation
+The `sos-source-map-insert.mjs` script then re-fetched every URL a second time and re-ran
+the same matching before writing:
 
-Extracted 267 distinct numbers from `auto_verify_note` across 149 needs_source rows. Selected
-the top 10 highest-leverage numbers (each shared by multiple destinations) and split into
-3 Sonnet discovery agents. Agents returned 10 candidate `{number, url}` pairs. Each was
-independently re-fetched and run through Python replicas of `extractPageTokens` +
-`numberMatchesPage` from `apps/web/src/lib/sos-verify.ts` before the insert script ran.
+```
+SOURCED 13 numbers across 17 rows (19 number-row pairs).
+```
 
-### Confirmed (3)
+## Numbers sourced
 
 | Number | Field | Source URL | Quote |
 |---|---|---|---|
-| 04865231587 | mountain_rescue | https://idukki.nic.in/en/emergencycontacts/ | "Wildlife Warden, Eravikulam, Munnar 04865 231587" |
-| 04362230121 | rescue_contact | https://thanjavur.nic.in/helpline/ | "Collectorate Board 04362-230121, 230122 Police Control Room" |
-| 04175232260 | rescue_contact | https://tiruvannamalai.nic.in/helpline/ | "Collectorate Board : 04175- 232260" |
+| 04862233111 | rescue_contact | idukki.nic.in/helpline/ | "Idukki District Emergency Operation Center Phone Numbers 9383463036,04862233111,04862233130" |
+| 01374222126 | mountain_rescue | uttarkashi.nic.in/ | "District Control Room Uttarkashi 01374222126" |
+| 01374222722 | rescue_contact | uttarkashi.nic.in/disaster-management/ | "UTTARKASHI DISASTER OFFICE AND CONTROL ROOM 01374-222722/ 222126" |
+| 7310913129 | mountain_rescue | uttarkashi.nic.in/disaster-management/ | "Mobile 7500337269, 7252887587, 7310913129" |
+| 04865231587 | mountain_rescue | idukki.nic.in/en/emergencycontacts/ | "Wildlife Warden, Eravikulam, Munnar 04865 231587" |
+| 03592234856 | rescue_contact | mangan.nic.in/directory/ | "District Collector Magistrate Office Number- 03592234856" |
+| 03592234242 | rescue_contact | mangan.nic.in/directory/ | "SP North Sikkim Office Number-03592-234242" |
+| 03592234204 | rescue_contact | mangan.nic.in/directory/ | "Sub Divisional Magistrate Mangan Office number- 03592-234204" |
+| 02352222222 | rescue_contact | ratnagiri.gov.in/helpline/ | "Control Room Police Headquarter 02352-222222" |
+| 02352226248 | rescue_contact | ratnagiri.gov.in/helpline/ | "Control Room Collectorate 02352-226248" |
+| 06742476789 | rescue_contact | aiimsbhubaneswar.nic.in/contact-us/ | "OPD Help Desk: (0674) 2476789" |
+| 03794222221 | rescue_contact | tawang.nic.in/directory/ | "DC Office (Control Room / EPABX) 03794-222221 / 7630818147" |
+| 04896263100 | rescue_contact | lakshadweeppolice.gov.in/index.php/contactus | "OIC Police Control Room Kavaratti 04896-263100 (O)" |
 
-`sos-source-map-insert.mjs` re-fetched all three URLs independently and confirmed the digits
-appear on the live pages. 3 numbers written, 5 rows updated (5 number-row pairs —
-`04865231587` appears in `munnar` + at least one other destination row).
+Note on 01374222126: the disaster-management page renders this as "222722, 222126"
+(separate tokens) and the join logic only merges immediate digit-group neighbours with a
+gap ≤3 chars; the comma-space gap is 2 chars but produces "01374222722222126" (too long),
+not the correct 11-digit form. The homepage has the full number in `<strong>01374222126</strong>` 
+as a contiguous token — that is the confirmed source URL for this number.
 
-### Dropped (7)
+## Unconfirmed numbers (tried and could not confirm)
 
-| Number | Tried | Reason dropped |
+| Number | Tried | Why unconfirmed |
 |---|---|---|
-| 01374222126 | uttarkashi.nic.in/disaster-management/ | Page has the number as "01374-222722/ 222126" — the "/" separator is not in `extractPageTokens`'s join set `[\s\-().]`, so groups don't join. Standalone "222126" is 6 digits but no phone label precedes it → not extracted as a token. No alternate official URL found. |
-| 02781077 | bhavnagar.nic.in/helpline/ | Stored number is 8 digits; page prints "+91 278 1077" → joined token is "2781077" (7 digits). `numberMatchesPage` rule: `if (digits.length < 10) return false` after the exact check — no tail matching for 8-digit numbers. Cannot match. |
-| 04365253000 | nagapattinam.nic.in/helpline/ | Page shows "04365 – 253000" with Unicode en-dash `–`; the dash is not in the join set → groups not joined → no 11-digit token formed. |
-| bhavnagar.nic.in/disaster-management/ | — | JS-rendered page; no phone content in raw HTML. Agent claim discarded. |
-| 03803222253 | — | Known dead end (District Hospital Roing) — excluded from run per standing instruction. |
-| 04545240581 | — | Known dead end (Govt Hospital Palani) — excluded. |
-| 04172232538 | — | Known dead end (Govt HQ Hospital Walajah) — excluded. |
+| 8547603199 | idukki.nic.in/helpline/, idukki.nic.in/en/emergencycontacts/, ecotourism.forest.kerala.gov.in | Only found on keralatourism.org (not .gov.in). forest.kerala.gov.in timed out. |
+| 03592276955 | mangan.nic.in/directory/ and /en/helplines/ | Not on any mangan.nic.in page |
+| 03592234246 | mangan.nic.in/directory/ | Not on page |
+| 01792223836 | solan.nic.in, hppolice.gov.in | DNS resolution failure from AU |
+| 06742391983 | odishapolice.gov.in, bbsr.nic.in | DNS fail from AU |
+| 06752224554 | puri.nic.in | DNS fail from AU |
+| 03192239247 | ddm.and.nic.in, police.andaman.gov.in | Timed out from AU |
+| 03702222952 | mon.nic.in (helpline only had 03869221222) | Number not on any accessible page |
+| 7005986046 | mon.nic.in, nagaland.gov.in | Not found |
+| 03794222278 | tawang.nic.in/directory/ | Page has 03794-222221 and 03794-222231 but not 03794-222278 |
 
----
+## Known dead ends excluded (per standing instruction, not re-researched)
 
-## Tokeniser notes (for future runs)
-
-Three numbers failed due to token extraction edge cases, not dead numbers:
-
-1. **Slash separator** (`01374-222722/ 222126`): a number split across a slash won't join. If a
-   future run finds an alternate page for this number that uses a hyphen or space separator, it
-   will confirm cleanly.
-2. **8-digit stored + 7-digit page token** (`02781077`): district pages often print the full
-   STD+local number, but bhavnagar.nic.in prints "+91 278 1077" which normalises to 7 digits.
-   `numberMatchesPage` has no path for numbers < 10 digits outside exact match — by design,
-   to prevent false positives on short codes.
-3. **En-dash separator** (`04365 – 253000`): Unicode `–` (U+2013) is not in the join regex.
-   A variant page printing "04365-253000" (ASCII hyphen) would match.
-
----
+- 03803-222253 — District Hospital Roing (Arunachal Pradesh): no official page publishes this number
+- 04545-240581 — Government Hospital Palani: same
+- 04172-232538 — Govt HQ Hospital Walajah: same
 
 ## Nothing to escalate
 
-No stored emergency number was found wrong on a live page. The 12 geo-blocked
-source_unreachable URLs remain unreachable from Australia; this is not evidence the numbers
-changed. No `number_changed` rows at any point in this run.
+No stored number was found to be wrong on a live official page. The procedure's
+escalation condition is not met.
