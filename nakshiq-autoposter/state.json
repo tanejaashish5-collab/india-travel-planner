@@ -37,9 +37,11 @@
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
     "PdMu0_carousel": "2026-11-29",
-    "PdMu0_tourist_map": "2026-11-28"
+    "PdMu0_tourist_map": "2026-11-28",
+    "PdMu0": "2026-11-29",
+    "PdMu0_evening": "2026-11-29"
   },
-  "last_sync": "2026-11-28T21:51:00.698770+00:00",
+  "last_sync": "2026-11-29T21:53:11.737899+00:00",
   "posted_destinations": [
     {
       "destination_id": "jodhpur",
@@ -176,6 +178,10 @@
     {
       "destination_id": "dwarka",
       "date": "2026-11-29"
+    },
+    {
+      "destination_id": "mandrem",
+      "date": "2026-11-29"
     }
   ],
   "posted_formats": {
@@ -203,7 +209,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "v2_myth_bust_oneline",
       "v2_score_card_pov",
       "festival_alert",
       "data_carousel",
@@ -223,7 +228,8 @@
       "score_card",
       "score_card",
       "data_carousel",
-      "v4_dw_archival_modern_carousel"
+      "v4_dw_archival_modern_carousel",
+      "score_card"
     ]
   },
   "post_log": [
@@ -12794,6 +12800,17 @@
       "destination": "dwarka",
       "format": "carousel.window",
       "media_id": "carousel_window_2026-11-29"
+    },
+    {
+      "timestamp": "2026-11-29T21:53:57.294005+00:00",
+      "date": "2026-11-29",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "aEPXp",
+      "destination": "mandrem",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "mandrem.mp4"
     }
   ],
   "theme_usage": {
@@ -13112,7 +13129,8 @@
       ],
       "mandrem": [
         "2026-11-02",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-29"
       ],
       "modhera": [
         "2026-11-02",
@@ -13332,7 +13350,8 @@
         "2026-11-22",
         "2026-11-23",
         "2026-11-24",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-11-29"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -13574,7 +13593,8 @@
         "2026-10-30"
       ],
       "mandrem": [
-        "2026-11-02"
+        "2026-11-02",
+        "2026-11-29"
       ],
       "murudeshwar": [
         "2026-11-06"
@@ -13947,7 +13967,7 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "murudeshwar",
+    "shared_best": "pondicherry",
     "collection": "highest-places-you-can-drive"
   },
   "manual_skip_dests": {},
