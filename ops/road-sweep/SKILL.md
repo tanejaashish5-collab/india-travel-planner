@@ -32,6 +32,12 @@ run. For the same reason, when you set a recheck window in step 4, **never set
 1. **Pull the drifted set** via Supabase MCP. Record each row's `id`, `segment`,
    `status`, `report`, `source_url`, `source_label`, `expires_at`.
 
+1b. **Read our own daily feed before searching the web.** Query `road_updates`
+   for the last 14 days on the same corridor (match the pass or road name in
+   `segment` and `headline`, not just `road_report_id`). A newer dated row there
+   is evidence; never write "no report since X" while the feed holds one after X.
+   (2026-11-30: the sweep did exactly that on Zoji La.)
+
 2. **Re-verify each claim against its own source first**, then broaden. Priority
    order: the cited `source_url` → the issuing authority's current notices (BRO
    Project Himank, state PWD, district DDMA / district administration, SDMA) →

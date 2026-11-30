@@ -68,6 +68,14 @@ listed in `apps/web/src/lib/road-updates.ts` (`ROAD_REGIONS[].blurb`) and in
    Not entries: weather forecasts, event-only closures (a marathon), accidents
    with no road-status consequence.
 
+**Segment names that must match exactly.** The insert script only mirrors a row
+onto the live `road_reports` snapshot when `segment` equals the snapshot's name.
+For the Srinagar-Sonamarg-Gumari (SSG) road over Zoji La, write `segment` =
+`Sonamarg to Zoji La Pass`, one row per day. For any other corridor that already
+has a `road_reports.segment`, copy that string. (2026-11-30: the feed logged Zoji
+La advisories daily under other names, so the live row said "no report since 18
+Nov" for 12 days.)
+
 3. **Status vocabulary** (the table's CHECK constraint): `open` (reopened after a
    closure, or authority confirms open), `slow` (one-way / convoy / long delays),
    `risky` (open but authority warns: landslide-prone, shooting stones, night ban

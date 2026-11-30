@@ -70,6 +70,7 @@ for (const r of clean) {
       status: r.status === "closed" ? "blocked" : r.status === "restricted" ? "risky" : r.status, // road_reports CHECK: open|blocked|risky|slow
       report: `${r.headline}${r.body ? " " + r.body : ""} (${r.source_label}, ${r.source_published_at})`,
       source_url: r.source_url, source_label: r.source_label, reported_at: new Date().toISOString(), last_reviewed_at: new Date().toISOString(), verified: true,
+      expires_at: null, // a fresh dated report supersedes the old row's expiry window
     }).eq("id", rep.id);
   }
 }
