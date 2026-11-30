@@ -8,9 +8,16 @@
 # (no function/DB cost) and now carry X-Robots-Tag: noindex (next.config.ts)
 # so they render-serve but never index. Longest-match wins: Allow beats the
 # shorter Disallow /_next/ which still covers /_next/image and /_next/data.
+# /api/og/ re-allowed 2026-11-30: OG-image URLs appear in every page's
+# og:image meta tag; Googlebot discovers them from indexed pages and marks them
+# "Indexed, though blocked by robots.txt" when it can't fetch them. They return
+# image/jpeg (never HTML), carry X-Robots-Tag: noindex, and have zero DB cost
+# (edge/node renders). Same longest-match mechanism: Allow /api/og/ beats the
+# shorter Disallow /api/ so other API routes remain blocked.
 User-agent: *
 Allow: /
 Allow: /_next/static/
+Allow: /api/og/
 Disallow: /api/
 Disallow: /_next/
 Disallow: /admin/

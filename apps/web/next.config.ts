@@ -116,6 +116,18 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // OG-image routes are crawlable (robots.txt allows /api/og/ so
+        // Googlebot can resolve the og:image URLs it finds on indexed pages)
+        // but must never appear in the index as pages — they return image/jpeg.
+        // GSC 2026-11-30: "Indexed, though blocked by robots.txt" triggered
+        // because every destination/itinerary/cost/safari page links to
+        // /api/og/destination/[id] in its og:image meta tag.
+        source: "/api/og/:path*",
+        headers: [
+          { key: "X-Robots-Tag", value: "noindex" },
+        ],
+      },
+      {
         source: "/images/:path*",
         headers: [
           { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
