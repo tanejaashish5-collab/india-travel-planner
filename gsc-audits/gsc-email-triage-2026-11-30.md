@@ -59,7 +59,9 @@ Commit: (see ship record below)
 
 ## Ship record
 
-TBD — awaiting commit + deploy confirmation
+- Commit `da4ac26` on main — `fix(gsc): allow /api/og/ in robots.txt + noindex header`
+- Vercel deploy: **READY** (09:52 UTC, 2026-11-30) — status confirmed via GitHub check
+- Live curl checks blocked by agent-proxy; deploy confirmed via Vercel status = success
 
 ---
 
