@@ -278,3 +278,14 @@ nearest_airport: A HOLD, B HOLD, quotes 0/10 | trimmed version also not confirme
 both checks approved every claim; every claim quote found on its source
 - nearest_railhead: "Bijapur Railway Station" -> "Vijayapura Railway Station"
 - check nearest_railhead: A APPROVE (Karnataka Tourism's official page uses 'Vijayapura Railway Station' and states the city was formerly Bijapur, so NEW is the current official name.); B APPROVE (The Karnataka Tourism page names 'Vijayapura Railway Station' and states the city was formerly Bijapur, so the change is a rename only and the station is unchanged.); quotes confirmed 4/4
+
+## Founder-approved follow-up (30 Nov, same day)
+
+Applied by hand through `apply_destination_corrections` (compare-and-set), rendered pages checked (en/hi destination + December).
+
+- **sonamarg: notice taken down.** "The Z-Morh Tunnel, opened on January 13, 2025, gives year-round road access..." is evergreen fact, not a temporary closure; the notice slot is for temporary restrictions only.
+- **kullu: notice rewritten.** Old text said "after 24 October 2026" and "now have to take connecting flights". Tribune pieces disagree on the date (2 Oct: "after October 24"; 30 Oct: temporary schedule to 8 Nov; 25 Nov: "from November 3"), and a one-stop 9I805 Delhi-Jaipur-Kullu flight is listed on ixigo and seen in late-Nov flight tracking. New text attributes the date to the 25 Nov Tribune report and points readers to one-stop options:
+  "The Tribune reported on 25 November 2026 that Alliance Air suspended its Delhi-Kullu (Bhuntar) flight service from 3 November. That may mean no nonstop flight rather than none at all: before booking, check Alliance Air's schedule for your date, including one-stop options."
+  Source: https://www.tribuneindia.com/news/himachal/poor-flight-connectivity-high-fares-hit-kullu-manali-tourism/
+  Checks: two rounds, Sonnet fact-check + Opus adversarial reader each round; both HOLD on earlier drafts; final text merges their fixes, no third round run. Dehradun/Amritsar suspensions left out: another outlet (rashtriyaujala.com, 3 Nov) says Dehradun-Kullu started that day.
+- **yusmarg: still no notice.** Only source for the overnight-stay ban is The Wire, 13 May 2026; no later report found either way, so a "current" restriction can't be stated. Re-research if a 2026-27 J&K/Budgam advisory appears.
