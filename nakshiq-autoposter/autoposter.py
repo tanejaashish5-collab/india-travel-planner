@@ -2810,12 +2810,16 @@ def _filter_dest_used(items: list, used: set, key: str = "destination_id") -> li
 
 
 def comment_cta(theme: str, dest_name: str = "this") -> str:
-    """Return a hook-style comment-trigger CTA matching the post theme.
+    """OFF since 2026-11-30: returns "".
 
-    Comment-CTAs outperform link-CTAs on IG because (a) links are stripped
-    from captions anyway, (b) comments are a strong algo signal that boosts
-    organic reach, (c) DM follow-up is where actual conversion happens.
+    These lines promised a DM ("Comment 'kasauli', I'll DM the plan") that
+    nothing delivers: ManyChat free covers one reel and is Instagram-only, so
+    Facebook commenters were ghosted. strip_dm_promises() also removes any such
+    line at publish time. Re-enable only together with a live automation that
+    answers the keyword, and add that keyword to DM_PROMISE_LIVE_KEYWORDS.
     """
+    return ""
+    # Kept for when a real automation exists:
     # First-name the destination — strip state suffix, lowercase first word
     short = (dest_name or "this").split(",")[0].strip()
     short_lower = short.lower().split()[0]
@@ -5896,8 +5900,38 @@ def outstand_get(path: str) -> dict:
     r.raise_for_status()
     return r.json()
 
+# A caption may promise a DM / reply only for a keyword that a LIVE automation
+# answers (ManyChat or Business Suite). Empty since 2026-11-30: a new follower
+# got a canned bot reply and Facebook "Comment X, I'll DM you" lines had no bot
+# at all. Add the upper-case keyword here when you switch its automation on.
+DM_PROMISE_LIVE_KEYWORDS: set[str] = set()
+
+_DM_PROMISE_COMMENT = re.compile(r"\bcomment\b|कमेंट|\bdrop\b.*\bbelow\b", re.IGNORECASE)
+_DM_PROMISE_ACTION = re.compile(
+    r"\bDMs?\b|\binbox\b|\b(?:I|we)(?:'ll| will)\b|भेज", re.IGNORECASE)
+
+
+def strip_dm_promises(text: str) -> str:
+    """Remove caption lines that ask for a comment AND promise something back
+    ("Comment 'kasauli', I'll DM the plan", "कमेंट करो X, हम DM में भेजेंगे").
+    Lines naming a keyword in DM_PROMISE_LIVE_KEYWORDS are kept."""
+    if not text:
+        return text
+    kept = []
+    for line in text.split("\n"):
+        if _DM_PROMISE_COMMENT.search(line) and _DM_PROMISE_ACTION.search(line):
+            if not any(k in line.upper() for k in DM_PROMISE_LIVE_KEYWORDS):
+                log.info(f"    stripped unfulfilled DM promise: {line.strip()[:90]}")
+                continue
+        kept.append(line)
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(kept)).strip()
+
+
 def outstand_post_req(path: str, payload: dict, timeout: int = 30) -> dict:
     """POST to Outstand. Always returns a dict — never raises on HTTP errors.
+
+    Every post goes through here, so this is where unfulfillable DM promises
+    are stripped from captions (strip_dm_promises, 2026-11-30).
 
     Phase B 2026-05-26: check status code BEFORE parsing JSON, and surface
     `http_status` + `error` in the returned dict. The legacy path returned
@@ -5906,6 +5940,10 @@ def outstand_post_req(path: str, payload: dict, timeout: int = 30) -> dict:
     `result.get("http_status")` to route platform-level errors distinctly from
     business-logic rejections.
     """
+    if path.startswith("/v1/posts"):
+        for c in payload.get("containers") or []:
+            if isinstance(c, dict) and isinstance(c.get("content"), str):
+                c["content"] = strip_dm_promises(c["content"])
     try:
         r = requests.post(f"{OUTSTAND_BASE}{path}", headers=_headers(), json=payload, timeout=timeout)
     except requests.RequestException as e:
