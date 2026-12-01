@@ -35390,3 +35390,19 @@ Date range: 2026-04-15 → 2026-11-29
 2026-12-01 08:37:30  INFO      
 Date range: 2026-04-15 → 2026-12-01
 2026-12-01 08:37:30  INFO      ════════════════════════════════════════════════════════════
+2026-12-02 01:35:13  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-02 01:35:13  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-02 01:35:23  INFO          Requesting upload URL for kanyakumari__real_cost__voiced__hinglish.mp4 (34,350,740 bytes, video/mp4)
+2026-12-02 01:35:26  INFO          Uploading to R2 (timeout=300s)...
+2026-12-02 01:35:41  INFO          R2 PUT OK. Confirming...
+2026-12-02 01:35:45  INFO          Media ready: Emm8Q (34,350,740 bytes · kanyakumari__real_cost__voiced__hinglish.mp4)
+2026-12-02 01:35:45  INFO          Requesting upload URL for kanyakumari__real_cost__voiced__cover.jpg (444,102 bytes, image/jpeg)
+2026-12-02 01:35:48  INFO          Uploading to R2 (timeout=120s)...
+2026-12-02 01:35:51  INFO          R2 PUT OK. Confirming...
+2026-12-02 01:35:53  INFO          Media ready: 422U1 (444,102 bytes · kanyakumari__real_cost__voiced__cover.jpg)
+2026-12-02 01:36:06  WARNING   [instagram/nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-02 01:37:30  INFO          Requesting upload URL for dudhsagar-falls__sos__voiced__en.mp4 (68,133,795 bytes, video/mp4)
+2026-12-02 01:37:33  INFO          Uploading to R2 (timeout=300s)...
+2026-12-02 01:38:03  INFO          R2 PUT OK. Confirming...
+2026-12-02 01:38:07  INFO          Media ready: eyykm (68,133,795 bytes · dudhsagar-falls__sos__voiced__en.mp4)
+2026-12-02 01:38:19  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
