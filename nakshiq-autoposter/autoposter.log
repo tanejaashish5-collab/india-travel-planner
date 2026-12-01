@@ -35330,3 +35330,10 @@ Date range: 2026-04-15 → 2026-11-29
 2026-12-01 04:50:50  INFO      [facebook/Nakshiq] ✅ Published · Outstand=bAdqA · Platform=1908918600231027
 2026-12-01 04:50:50  INFO      State saved. Run complete.
 2026-12-01 04:50:50  INFO      ════════════════════════════════════════════════════════════
+2026-12-01 18:35:16  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-01 18:35:16  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-01 18:35:32  INFO          Requesting upload URL for kolkata__guide_m12.mp4 (20,753,470 bytes, video/mp4)
+2026-12-01 18:35:35  INFO          Uploading to R2 (timeout=300s)...
+2026-12-01 18:35:45  INFO          R2 PUT OK. Confirming...
+2026-12-01 18:35:49  INFO          Media ready: kD55W (20,753,470 bytes · kolkata__guide_m12.mp4)
+2026-12-01 18:35:57  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
