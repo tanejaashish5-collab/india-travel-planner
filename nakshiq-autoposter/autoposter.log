@@ -35297,3 +35297,36 @@ Date range: 2026-04-15 → 2026-11-29
 2026-11-30 20:28:08  INFO      [facebook/Nakshiq] ✅ carousel published (festival) · post_id=DpW7u
 2026-11-30 20:28:08  INFO      Carousel run complete (fmt=festival, posted=True).
 2026-11-30 20:28:08  INFO      ════════════════════════════════════════════════════════════
+2026-12-01 04:49:08  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-01 04:49:08  INFO      ════════════════════════════════════════════════════════════
+2026-12-01 04:49:08  INFO      Nakshiq Autoposter · EVENING · 2026-12-01 · weekday=1
+2026-12-01 04:49:08  INFO      ════════════════════════════════════════════════════════════
+2026-12-01 04:49:08  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-01 04:49:56  INFO      Synced → 20 destinations · 100 traps · 5 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-01 04:49:56  INFO      brand_stamp: registered 440 destinations for overlay lookup
+2026-12-01 04:49:58  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-01 04:49:58  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-01 04:49:58  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-01 04:50:15  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-01 04:50:15  INFO      Evening format (balance→anti_trap): tourist_trap [0% vs target 15%] (0/15 never featured)
+2026-12-01 04:50:15  INFO      Formats — IG: tourist_trap  ·  FB: tourist_trap  ·  Story: collection_spotlight
+2026-12-01 04:50:15  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 48
+2026-12-01 04:50:15  INFO      Fingerprint dedup snapshot — 47 dests in 7d · 100 (dest,fmt) pairs in 30d · 262 media in 60d
+2026-12-01 04:50:15  INFO      Collection locked: Luxury Heritage Stays — Sleep in Palaces and Forts (69/100 never featured)
+2026-12-01 04:50:15  INFO      Tourist trap locked: skip Nainital → go Bhimtal (66/66 never featured)
+2026-12-01 04:50:22  INFO      Shared best destination locked: Barmer
+2026-12-01 04:50:22  INFO      Carousel locked (collection_spotlight): no valid images found
+2026-12-01 04:50:22  INFO      [facebook/Nakshiq] Generating tourist_trap post...
+2026-12-01 04:50:22  INFO      [facebook/Nakshiq] Caption ready (468 chars, dest=barmer)
+2026-12-01 04:50:22  INFO      [facebook/Nakshiq] Video available — uploading for Reel  (evening mode)...
+2026-12-01 04:50:22  INFO          Downloading: https://pub-bcda9bac2f63408880ee3f23aa3548e5.r2.dev/barmer.mp4?v=20260915
+2026-12-01 04:50:24  INFO          Brand-stamp applied: barmer.mp4 (2,126,314 → 1,139,251 bytes)
+2026-12-01 04:50:24  INFO          Requesting upload URL for barmer.mp4 (1,139,251 bytes, video/mp4)
+2026-12-01 04:50:26  INFO          Uploading to R2 (timeout=300s)...
+2026-12-01 04:50:27  INFO          R2 PUT OK. Confirming...
+2026-12-01 04:50:30  INFO          Media ready: SRY44 (1,139,251 bytes · barmer.mp4)
+2026-12-01 04:50:30  INFO      [facebook/Nakshiq] Publishing Reel...
+2026-12-01 04:50:35  WARNING   [facebook/Nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-01 04:50:50  INFO      [facebook/Nakshiq] ✅ Published · Outstand=bAdqA · Platform=1908918600231027
+2026-12-01 04:50:50  INFO      State saved. Run complete.
+2026-12-01 04:50:50  INFO      ════════════════════════════════════════════════════════════
