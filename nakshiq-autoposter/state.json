@@ -36,20 +36,12 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0_carousel": "2026-11-30",
     "PdMu0": "2026-12-01",
-    "PdMu0_evening": "2026-12-01"
+    "PdMu0_evening": "2026-12-01",
+    "PdMu0_carousel": "2026-12-02"
   },
   "last_sync": "2026-12-01T04:49:56.317277+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "silent-valley",
-      "date": "2026-11-17"
-    },
-    {
-      "destination_id": "tirthan-valley",
-      "date": "2026-11-17"
-    },
     {
       "destination_id": "marari",
       "date": "2026-11-18"
@@ -177,6 +169,10 @@
     {
       "destination_id": "barmer",
       "date": "2026-12-01"
+    },
+    {
+      "destination_id": "kurukshetra",
+      "date": "2026-12-02"
     }
   ],
   "posted_formats": {
@@ -12864,6 +12860,42 @@
       "format": "tourist_trap",
       "has_media": true,
       "media_id": "barmer.mp4"
+    },
+    {
+      "timestamp": "2026-12-01T07:36:06.323501+00:00",
+      "date": "2026-12-01",
+      "platform": "youtube",
+      "post_id": "yYNOF",
+      "destination": "kolkata",
+      "format": "scenario_guide",
+      "media_id": "kD55W"
+    },
+    {
+      "timestamp": "2026-12-01T14:37:30.391421+00:00",
+      "date": "2026-12-01",
+      "platform": "instagram",
+      "post_id": "ejR1I",
+      "destination": "kanyakumari",
+      "format": "scenario_real_cost",
+      "media_id": "Emm8Q"
+    },
+    {
+      "timestamp": "2026-12-01T14:38:28.134805+00:00",
+      "date": "2026-12-01",
+      "platform": "youtube",
+      "post_id": "j6Tz1",
+      "destination": "dudhsagar-falls",
+      "format": "scenario_sos",
+      "media_id": "eyykm"
+    },
+    {
+      "timestamp": "2026-12-02T04:47:19.447233+00:00",
+      "date": "2026-12-02",
+      "platform": "facebook",
+      "post_id": "OBw90",
+      "destination": "kurukshetra",
+      "format": "carousel.festival",
+      "media_id": "carousel_festival_2026-12-02"
     }
   ],
   "theme_usage": {
@@ -14002,9 +14034,7 @@
       "sarahan": [
         "2026-10-22"
       ]
-    },
-    "tourist_trap_alts": {},
-    "collection_carousel_dests:luxury-heritage-stays": {}
+    }
   },
   "infographic": {
     "last_topic_idx": 1,
@@ -14053,7 +14083,15 @@
       "Sangai Festival",
       "Wangala (100 Drums Festival)",
       "Nongkrem Dance",
-      "Cherry Blossom Festival"
+      "Cherry Blossom Festival",
+      "Gita Jayanti",
+      "Winter Festival Mount Abu",
+      "Osian Camel Safari Festival",
+      "Pinjore Heritage Festival",
+      "Mussoorie Winterline Carnival",
+      "Hornbill Festival",
+      "Feast of St Francis Xavier",
+      "Sunburn Festival"
     ],
     "collection": [
       "dwadasa-jyotirlinga",
