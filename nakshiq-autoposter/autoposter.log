@@ -35461,3 +35461,10 @@ Date range: 2026-04-15 → 2026-12-01
 2026-12-02 04:47:19  INFO      [facebook/Nakshiq] ✅ carousel published (festival) · post_id=OBw90
 2026-12-02 04:47:19  INFO      Carousel run complete (fmt=festival, posted=True).
 2026-12-02 04:47:19  INFO      ════════════════════════════════════════════════════════════
+2026-12-02 18:35:10  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-02 18:35:10  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-02 18:35:27  INFO          Requesting upload URL for varanasi__guide_m12.mp4 (16,014,694 bytes, video/mp4)
+2026-12-02 18:35:30  INFO          Uploading to R2 (timeout=300s)...
+2026-12-02 18:35:58  INFO          R2 PUT OK. Confirming...
+2026-12-02 18:36:01  INFO          Media ready: XQjk4 (16,014,694 bytes · varanasi__guide_m12.mp4)
+2026-12-02 18:36:11  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
