@@ -24,7 +24,7 @@ import { createHmac, timingSafeEqual } from "crypto";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { getCachedDestinationsIndex } from "@/lib/cached-data";
 import { currentMonthSlugIST, currentMonthLongIST } from "@itp/shared";
-import { getResend, FROM_ADDRESS, REPLY_TO, SITE_URL } from "@/lib/resend";
+import { getResend, FROM_ADDRESS, OPS_FROM_ADDRESS, REPLY_TO, SITE_URL } from "@/lib/resend";
 import {
   sendDirectMessage,
   privateReplyToComment,
@@ -33,7 +33,7 @@ import {
 import {
   resolveIntent,
   buildDmReply,
-  buildGenericReply,
+  isKeywordRequest,
   buildPublicCommentReply,
   extractEmail,
   type DmDestination,
@@ -261,13 +261,32 @@ async function handleDirectMessage(d: DmCtx): Promise<void> {
 
   if (onCooldown(d.senderId)) return; // loop / flood guard
 
-  const intent = resolveIntent(d.text, {
-    knownSlugs: d.knownSlugs,
-    slugByName: d.slugByName,
-    defaultTheme: "score",
-  });
-  const dest = intent ? await fetchDestination(d.supabase, intent.destinationId) : null;
-  const reply = intent ? buildDmReply(intent.theme, dest, ctx()) : buildGenericReply(ctx());
+  // Only a short keyword DM gets an automatic answer. A real message ("hi",
+  // "planning Manali in Dec with kids, is it too cold?") is held for a human:
+  // a canned reply to it reads as not having read it (2026-11-30).
+  const intent = isKeywordRequest(d.text)
+    ? resolveIntent(d.text, {
+        knownSlugs: d.knownSlugs,
+        slugByName: d.slugByName,
+        defaultTheme: "score",
+      })
+    : null;
+  if (!intent) {
+    await notifyHumanNeeded(d.text);
+    await logLead(d.supabase, {
+      ig_user_id: d.senderId,
+      ig_username: null,
+      destination_id: null,
+      theme: null,
+      raw_message: d.text.slice(0, 280),
+      source: "dm_webhook",
+      event_id: d.mid,
+      replied: false,
+    });
+    return;
+  }
+  const dest = await fetchDestination(d.supabase, intent.destinationId);
+  const reply = buildDmReply(intent.theme, dest, ctx());
 
   const sent = d.selfId
     ? await sendDirectMessage(d.selfId, d.senderId, reply.text)
@@ -279,9 +298,9 @@ async function handleDirectMessage(d: DmCtx): Promise<void> {
   await logLead(d.supabase, {
     ig_user_id: d.senderId,
     ig_username: null,
-    destination_id: intent?.destinationId ?? null,
-    theme: intent?.theme ?? null,
-    raw_message: intent?.matchedKeyword || d.text.slice(0, 80),
+    destination_id: intent.destinationId,
+    theme: intent.theme,
+    raw_message: intent.matchedKeyword || d.text.slice(0, 80),
     source: "dm_webhook",
     event_id: d.mid,
     replied: sent.ok,
@@ -289,6 +308,27 @@ async function handleDirectMessage(d: DmCtx): Promise<void> {
 }
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
+/** Email the founder when a DM needs a person, not a template. Fails soft. */
+async function notifyHumanNeeded(text: string): Promise<void> {
+  const to = process.env.ADMIN_EMAIL;
+  const resend = getResend();
+  if (!to || !resend) return;
+  try {
+    await resend.emails.send({
+      from: OPS_FROM_ADDRESS,
+      to,
+      replyTo: REPLY_TO,
+      subject: "Instagram DM needs your reply",
+      text:
+        `Someone messaged @nakshiq. No automatic reply was sent.\n\n` +
+        `Their message:\n"${text.slice(0, 1000)}"\n\n` +
+        `Reply in the Instagram app or Meta Business Suite inbox.`,
+    });
+  } catch (e) {
+    console.error("[ig-webhook] human-needed email failed:", e instanceof Error ? e.message : e);
+  }
+}
+
 function ctx() {
   return {
     siteUrl: SITE_URL,

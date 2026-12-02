@@ -70,6 +70,22 @@ export function extractEmail(text: string): string | null {
   return m ? m[0].toLowerCase() : null;
 }
 
+/**
+ * Is this DM a keyword request ("kasauli", "stays manali", "NOVEMBER") rather
+ * than a real message a person wrote to us?
+ *
+ * Added 2026-11-30 after a new follower's message got a canned reply that
+ * ignored what she wrote. Rule: a DM gets an automatic reply only when it is a
+ * short keyword (<= maxWords words) that resolves to something we can send.
+ * Anything longer, or a greeting like "hi", is held for a human to answer.
+ * Comments are different: there the caption asked for the keyword.
+ */
+export function isKeywordRequest(text: string, maxWords = 3): boolean {
+  const norm = normalizeTrigger(text);
+  if (!norm) return false;
+  return norm.split(" ").length <= maxWords;
+}
+
 export interface ResolveOptions {
   /** All known destination slugs (e.g. "kasauli", "spiti-valley"). */
   knownSlugs?: Set<string>;
