@@ -35468,3 +35468,37 @@ Date range: 2026-04-15 → 2026-12-01
 2026-12-02 18:35:58  INFO          R2 PUT OK. Confirming...
 2026-12-02 18:36:01  INFO          Media ready: XQjk4 (16,014,694 bytes · varanasi__guide_m12.mp4)
 2026-12-02 18:36:11  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-02 12:34:31  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-02 12:34:31  INFO      ════════════════════════════════════════════════════════════
+2026-12-02 12:34:31  INFO      Nakshiq Autoposter · EVENING · 2026-12-02 · weekday=2
+2026-12-02 12:34:31  INFO      ════════════════════════════════════════════════════════════
+2026-12-02 12:34:31  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-02 12:35:26  INFO      Synced → 20 destinations · 100 traps · 4 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-02 12:35:26  INFO      brand_stamp: registered 443 destinations for overlay lookup
+2026-12-02 12:35:28  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-02 12:35:28  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-02 12:35:28  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-02 12:35:47  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-02 12:35:47  INFO      [diversity] feed: 37 → 33 options · cooldown dropped 4 (carousel, pillar:anti_trap, pillar:scenario_guide, pillar:scenario_real_cost, pillar:scenario_sos seen <2d)
+2026-12-02 12:35:47  INFO      Evening format (balance→verification): confidence_intel [0% vs target 35%] (0/15 never featured)
+2026-12-02 12:35:47  INFO      Formats — IG: confidence_intel  ·  FB: confidence_intel  ·  Story: blog_promo
+2026-12-02 12:35:47  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 46
+2026-12-02 12:35:47  INFO      Fingerprint dedup snapshot — 45 dests in 7d · 103 (dest,fmt) pairs in 30d · 264 media in 60d
+2026-12-02 12:35:47  INFO      Article locked: Is Wayanad in January worth it? (4/4 never featured)
+2026-12-02 12:35:53  INFO      Shared best destination locked: Kashid
+2026-12-02 12:35:53  INFO      [facebook/Nakshiq] Generating confidence_intel post...
+2026-12-02 12:35:53  INFO      confidence_intel for Kashid: only 0 card rows — SKIPPING
+2026-12-02 12:35:53  WARNING   [facebook/Nakshiq] confidence_intel: kashid inside its cooldown (in-season pool exhausted) — relaxed to stalest dest 'wayanad' as score_card to keep the slot live.
+2026-12-02 12:35:53  INFO      [facebook/Nakshiq] Caption ready (512 chars, dest=wayanad)
+2026-12-02 12:35:53  INFO      [facebook/Nakshiq] Video available — uploading for Reel  (evening mode)...
+2026-12-02 12:35:53  INFO          Downloading: https://pub-bcda9bac2f63408880ee3f23aa3548e5.r2.dev/wayanad.mp4?v=20260915
+2026-12-02 12:35:56  INFO          Brand-stamp applied: wayanad.mp4 (6,509,025 → 3,313,889 bytes)
+2026-12-02 12:35:56  INFO          Requesting upload URL for wayanad.mp4 (3,313,889 bytes, video/mp4)
+2026-12-02 12:35:58  INFO          Uploading to R2 (timeout=300s)...
+2026-12-02 12:35:59  INFO          R2 PUT OK. Confirming...
+2026-12-02 12:36:01  INFO          Media ready: n3Usr (3,313,889 bytes · wayanad.mp4)
+2026-12-02 12:36:01  INFO      [facebook/Nakshiq] Publishing Reel...
+2026-12-02 12:36:06  WARNING   [facebook/Nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-02 12:36:14  INFO      [facebook/Nakshiq] ✅ Published · Outstand=ZfKKU · Platform=1722091992886190
+2026-12-02 12:36:14  INFO      State saved. Run complete.
+2026-12-02 12:36:14  INFO      ════════════════════════════════════════════════════════════
