@@ -35631,3 +35631,37 @@ Date range: 2026-04-15 → 2026-12-02
 2026-12-04 01:40:15  INFO          R2 PUT OK. Confirming...
 2026-12-04 01:40:18  INFO          Media ready: eys7p (53,967,044 bytes · pushkar__hidden_gems__voiced__en.mp4)
 2026-12-04 01:40:26  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-03 16:42:37  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-03 16:42:37  INFO      ════════════════════════════════════════════════════════════
+2026-12-03 16:42:37  INFO      Nakshiq Autoposter · EVENING · 2026-12-03 · weekday=3
+2026-12-03 16:42:37  INFO      ════════════════════════════════════════════════════════════
+2026-12-03 16:42:37  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-03 16:43:37  INFO      Synced → 20 destinations · 100 traps · 3 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-03 16:43:37  INFO      brand_stamp: registered 439 destinations for overlay lookup
+2026-12-03 16:43:39  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-03 16:43:39  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-03 16:43:39  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-03 16:43:58  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-03 16:43:58  INFO      Evening format (balance→verification): confidence_intel [0% vs target 35%] (0/15 never featured)
+2026-12-03 16:43:58  INFO      Formats — IG: confidence_intel  ·  FB: confidence_intel  ·  Story: collection_spotlight
+2026-12-03 16:43:58  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 45
+2026-12-03 16:43:58  INFO      Fingerprint dedup snapshot — 44 dests in 7d · 104 (dest,fmt) pairs in 30d · 266 media in 60d
+2026-12-03 16:43:58  INFO      Collection locked: Best Dhabas on Every Highway (69/100 never featured)
+2026-12-03 16:44:03  INFO      Shared best destination locked: Osian
+2026-12-03 16:44:03  INFO      Carousel locked (collection_spotlight): jodhpur, chittorgarh, neemrana
+2026-12-03 16:44:03  INFO      [facebook/Nakshiq] Generating confidence_intel post...
+2026-12-03 16:44:03  INFO      confidence_intel for Osian: only 0 card rows — SKIPPING
+2026-12-03 16:44:03  WARNING   [facebook/Nakshiq] confidence_intel: osian inside its cooldown (in-season pool exhausted) — relaxed to stalest dest 'badami' as score_card to keep the slot live.
+2026-12-03 16:44:03  INFO      [facebook/Nakshiq] Caption ready (502 chars, dest=badami)
+2026-12-03 16:44:04  INFO      [facebook/Nakshiq] Video available — uploading for Reel  (evening mode)...
+2026-12-03 16:44:04  INFO          Downloading: https://pub-bcda9bac2f63408880ee3f23aa3548e5.r2.dev/badami.mp4?v=20260915
+2026-12-03 16:44:06  INFO          Brand-stamp applied: badami.mp4 (5,264,218 → 2,608,100 bytes)
+2026-12-03 16:44:06  INFO          Requesting upload URL for badami.mp4 (2,608,100 bytes, video/mp4)
+2026-12-03 16:44:08  INFO          Uploading to R2 (timeout=300s)...
+2026-12-03 16:44:09  INFO          R2 PUT OK. Confirming...
+2026-12-03 16:44:11  INFO          Media ready: vB3Xa (2,608,100 bytes · badami.mp4)
+2026-12-03 16:44:11  INFO      [facebook/Nakshiq] Publishing Reel...
+2026-12-03 16:44:17  WARNING   [facebook/Nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-03 16:44:27  INFO      [facebook/Nakshiq] ✅ Published · Outstand=5GIEy · Platform=29365292453135996
+2026-12-03 16:44:27  INFO      State saved. Run complete.
+2026-12-03 16:44:27  INFO      ════════════════════════════════════════════════════════════

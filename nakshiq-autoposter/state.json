@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-02",
-    "PdMu0_evening": "2026-12-02",
+    "PdMu0": "2026-12-03",
+    "PdMu0_evening": "2026-12-03",
     "PdMu0_carousel": "2026-12-03"
   },
-  "last_sync": "2026-12-02T12:35:26.796876+00:00",
+  "last_sync": "2026-12-03T16:43:37.868254+00:00",
   "posted_destinations": [
     {
       "destination_id": "madurai",
@@ -157,6 +157,10 @@
     {
       "destination_id": "chettinad",
       "date": "2026-12-03"
+    },
+    {
+      "destination_id": "badami",
+      "date": "2026-12-03"
     }
   ],
   "posted_formats": {
@@ -184,7 +188,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "score_card",
       "stays_pick",
       "women_solo_brief",
       "score_card",
@@ -204,6 +207,7 @@
       "score_card",
       "score_card",
       "tourist_trap",
+      "score_card",
       "score_card"
     ]
   },
@@ -12918,6 +12922,35 @@
       "destination": "chettinad",
       "format": "carousel.food",
       "media_id": "carousel_food_2026-12-03"
+    },
+    {
+      "timestamp": "2026-12-03T14:37:41.991212+00:00",
+      "date": "2026-12-03",
+      "platform": "instagram",
+      "post_id": "OBoA3",
+      "destination": "pushkar",
+      "format": "scenario_hidden_gems",
+      "media_id": "8Khue"
+    },
+    {
+      "timestamp": "2026-12-03T14:40:34.870487+00:00",
+      "date": "2026-12-03",
+      "platform": "youtube",
+      "post_id": "cCehc",
+      "destination": "pushkar",
+      "format": "scenario_hidden_gems",
+      "media_id": "eys7p"
+    },
+    {
+      "timestamp": "2026-12-03T16:44:27.054283+00:00",
+      "date": "2026-12-03",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "5GIEy",
+      "destination": "badami",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "badami.mp4"
     }
   ],
   "theme_usage": {
@@ -13205,7 +13238,8 @@
         "2026-10-15"
       ],
       "chittorgarh": [
-        "2026-10-13"
+        "2026-10-13",
+        "2026-12-03"
       ],
       "ozar": [
         "2026-10-14"
@@ -13281,6 +13315,15 @@
       ],
       "wayanad": [
         "2026-12-02"
+      ],
+      "jodhpur": [
+        "2026-12-03"
+      ],
+      "neemrana": [
+        "2026-12-03"
+      ],
+      "badami": [
+        "2026-12-03"
       ]
     },
     "morning_formats": {
@@ -13451,7 +13494,8 @@
         "2026-11-25",
         "2026-11-29",
         "2026-11-30",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -13739,6 +13783,9 @@
       ],
       "wayanad": [
         "2026-12-02"
+      ],
+      "badami": [
+        "2026-12-03"
       ]
     },
     "audience_tags": {
@@ -13916,6 +13963,9 @@
       ],
       "luxury-heritage-stays": [
         "2026-12-01"
+      ],
+      "best-dhabas-on-highways": [
+        "2026-12-03"
       ]
     },
     "collection_carousel_dests:best-honeymoon": {
@@ -14045,6 +14095,17 @@
       "sarahan": [
         "2026-10-22"
       ]
+    },
+    "collection_carousel_dests:best-dhabas-on-highways": {
+      "jodhpur": [
+        "2026-12-03"
+      ],
+      "chittorgarh": [
+        "2026-12-03"
+      ],
+      "neemrana": [
+        "2026-12-03"
+      ]
     }
   },
   "infographic": {
@@ -14059,8 +14120,8 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "kashid",
-    "collection": "luxury-heritage-stays"
+    "shared_best": "osian",
+    "collection": "best-dhabas-on-highways"
   },
   "manual_skip_dests": {},
   "data_carousel_floor_last": "2026-11-26",
