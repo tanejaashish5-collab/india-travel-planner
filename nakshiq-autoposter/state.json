@@ -38,34 +38,10 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-02",
     "PdMu0_evening": "2026-12-02",
-    "PdMu0_carousel": "2026-12-02"
+    "PdMu0_carousel": "2026-12-03"
   },
   "last_sync": "2026-12-02T12:35:26.796876+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "marari",
-      "date": "2026-11-18"
-    },
-    {
-      "destination_id": "mysore",
-      "date": "2026-11-18"
-    },
-    {
-      "destination_id": "bengaluru",
-      "date": "2026-11-18"
-    },
-    {
-      "destination_id": "mumbai",
-      "date": "2026-11-18"
-    },
-    {
-      "destination_id": "puri",
-      "date": "2026-11-18"
-    },
-    {
-      "destination_id": "yuksom",
-      "date": "2026-11-18"
-    },
     {
       "destination_id": "madurai",
       "date": "2026-11-19"
@@ -177,6 +153,10 @@
     {
       "destination_id": "wayanad",
       "date": "2026-12-02"
+    },
+    {
+      "destination_id": "chettinad",
+      "date": "2026-12-03"
     }
   ],
   "posted_formats": {
@@ -12920,6 +12900,24 @@
       "format": "score_card",
       "has_media": true,
       "media_id": "wayanad.mp4"
+    },
+    {
+      "timestamp": "2026-12-03T07:36:05.440731+00:00",
+      "date": "2026-12-03",
+      "platform": "youtube",
+      "post_id": "QsuUN",
+      "destination": "corbett-national-park",
+      "format": "scenario_guide",
+      "media_id": "35T08"
+    },
+    {
+      "timestamp": "2026-12-03T09:16:56.583216+00:00",
+      "date": "2026-12-03",
+      "platform": "facebook",
+      "post_id": "umS2l",
+      "destination": "chettinad",
+      "format": "carousel.food",
+      "media_id": "carousel_food_2026-12-03"
     }
   ],
   "theme_usage": {
@@ -13124,9 +13122,6 @@
         "2026-08-28",
         "2026-09-22"
       ],
-      "tirupati": [
-        "2026-09-03"
-      ],
       "kalpa": [
         "2026-09-03",
         "2026-09-29"
@@ -13313,10 +13308,6 @@
         "2026-05-24",
         "2026-06-19",
         "2026-09-29"
-      ],
-      "route_spotlight_short": [
-        "2026-05-25",
-        "2026-09-03"
       ],
       "v4_dw_walk_itinerary_day_by_day": [
         "2026-05-25",
@@ -13620,9 +13611,6 @@
         "2026-09-01",
         "2026-09-22"
       ],
-      "kalpa": [
-        "2026-09-03"
-      ],
       "ooty": [
         "2026-09-04",
         "2026-09-27",
@@ -13863,9 +13851,6 @@
         "2026-08-20",
         "2026-11-24"
       ],
-      "deccan-food-trail": [
-        "2026-09-03"
-      ],
       "jyotirlinga-pilgrimage": [
         "2026-09-22"
       ],
@@ -14000,11 +13985,6 @@
         "2026-09-29"
       ]
     },
-    "collection_carousel_dests:deccan-food-trail": {
-      "tirupati": [
-        "2026-09-03"
-      ]
-    },
     "collection_carousel_dests:offbeat-romantic": {
       "munsiyari": [
         "2026-09-24"
@@ -14065,8 +14045,7 @@
       "sarahan": [
         "2026-10-22"
       ]
-    },
-    "articles": {}
+    }
   },
   "infographic": {
     "last_topic_idx": 1,
@@ -14162,7 +14141,12 @@
       "Avva's Cafe — Flavours of Southern India|bir-billing",
       "Ekta Mall Food Court|statue-of-unity",
       "Three Beans Coffee & Eatery|nagpur",
-      "Aaha Food Cafe|statue-of-unity"
+      "Aaha Food Cafe|statue-of-unity",
+      "86 Pillars (The Lotus Palace Chettinad)|chettinad",
+      "Mountain Quail Tourist Resort Restaurant|morni-hills",
+      "Hotel Tiger Valley Restaurant|nagarjuna-konda",
+      "Blue Ocean Restaurant|bhalukpong",
+      "Mohit Restaurant|joshimath"
     ]
   }
 }

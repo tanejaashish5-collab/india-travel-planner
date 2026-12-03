@@ -35564,3 +35564,54 @@ Date range: 2026-04-15 → 2026-12-02
 2026-12-03 18:35:45  INFO          Media ready: 35T08 (20,630,663 bytes · corbett-national-park__guide_m12.mp4)
 2026-12-03 18:35:57  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
 2026-12-03 08:04:08  INFO      LEGACY REELS OFF (nakshiq-autoposter/LEGACY_REELS_OFF) — --yt-short stands down
+2026-12-03 09:15:16  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-03 09:15:16  INFO      ════════════════════════════════════════════════════════════
+2026-12-03 09:15:16  INFO      Nakshiq Autoposter · CAROUSEL · 2026-12-03
+2026-12-03 09:15:16  INFO      ════════════════════════════════════════════════════════════
+2026-12-03 09:15:16  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-03 09:15:26  WARNING   destinations_full month=3 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-03 09:15:46  WARNING   destinations_full month=11 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-03 09:15:46  WARNING   destinations_full month=12 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-03 09:15:51  WARNING   Nakshiq [festivals] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-03 09:15:53  WARNING   Nakshiq [routes] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-03 09:15:59  WARNING   Nakshiq [stays] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-03 09:16:00  WARNING   Nakshiq [emergency] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-03 09:16:00  WARNING   Nakshiq [viral_eats] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-03 09:16:00  WARNING   Nakshiq [camping] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-03 09:16:00  WARNING   Nakshiq [hidden_gems] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-03 09:16:02  WARNING   Nakshiq [women_solo] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-03 09:16:02  INFO      Synced → 20 destinations · 100 traps · 3 articles · 0 routes · 100 treks · 100 eateries · 0 stays · 0 sos · 0 viral · 0 camping · 0 gems · total catalog=533
+2026-12-03 09:16:21  INFO      Carousel built: fmt=food, 7 slides, primary=chettinad
+2026-12-03 09:16:21  INFO          Requesting upload URL for carousel_food_2026-12-03_01.jpg (245,663 bytes, image/jpeg)
+2026-12-03 09:16:23  INFO          Uploading to R2 (timeout=120s)...
+2026-12-03 09:16:25  INFO          R2 PUT OK. Confirming...
+2026-12-03 09:16:27  INFO          Media ready: eywth (245,663 bytes · carousel_food_2026-12-03_01.jpg)
+2026-12-03 09:16:27  INFO          Requesting upload URL for carousel_food_2026-12-03_02.jpg (263,345 bytes, image/jpeg)
+2026-12-03 09:16:28  INFO          Uploading to R2 (timeout=120s)...
+2026-12-03 09:16:29  INFO          R2 PUT OK. Confirming...
+2026-12-03 09:16:31  INFO          Media ready: rjsfY (263,345 bytes · carousel_food_2026-12-03_02.jpg)
+2026-12-03 09:16:31  INFO          Requesting upload URL for carousel_food_2026-12-03_03.jpg (274,903 bytes, image/jpeg)
+2026-12-03 09:16:32  INFO          Uploading to R2 (timeout=120s)...
+2026-12-03 09:16:34  INFO          R2 PUT OK. Confirming...
+2026-12-03 09:16:35  INFO          Media ready: KhDxc (274,903 bytes · carousel_food_2026-12-03_03.jpg)
+2026-12-03 09:16:35  INFO          Requesting upload URL for carousel_food_2026-12-03_04.jpg (271,847 bytes, image/jpeg)
+2026-12-03 09:16:36  INFO          Uploading to R2 (timeout=120s)...
+2026-12-03 09:16:38  INFO          R2 PUT OK. Confirming...
+2026-12-03 09:16:39  INFO          Media ready: autYO (271,847 bytes · carousel_food_2026-12-03_04.jpg)
+2026-12-03 09:16:39  INFO          Requesting upload URL for carousel_food_2026-12-03_05.jpg (269,810 bytes, image/jpeg)
+2026-12-03 09:16:40  INFO          Uploading to R2 (timeout=120s)...
+2026-12-03 09:16:42  INFO          R2 PUT OK. Confirming...
+2026-12-03 09:16:43  INFO          Media ready: vBS7U (269,810 bytes · carousel_food_2026-12-03_05.jpg)
+2026-12-03 09:16:43  INFO          Requesting upload URL for carousel_food_2026-12-03_06.jpg (280,008 bytes, image/jpeg)
+2026-12-03 09:16:44  INFO          Uploading to R2 (timeout=120s)...
+2026-12-03 09:16:45  INFO          R2 PUT OK. Confirming...
+2026-12-03 09:16:47  INFO          Media ready: n3HvN (280,008 bytes · carousel_food_2026-12-03_06.jpg)
+2026-12-03 09:16:47  INFO          Requesting upload URL for carousel_food_2026-12-03_07.jpg (253,472 bytes, image/jpeg)
+2026-12-03 09:16:48  INFO          Uploading to R2 (timeout=120s)...
+2026-12-03 09:16:49  INFO          R2 PUT OK. Confirming...
+2026-12-03 09:16:51  INFO          Media ready: iS6dV (253,472 bytes · carousel_food_2026-12-03_07.jpg)
+2026-12-03 09:16:51  INFO      Carousel: 7 slides uploaded.
+2026-12-03 09:16:52  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-03 09:16:56  INFO      [facebook/Nakshiq] ✅ carousel published (food) · post_id=umS2l
+2026-12-03 09:16:56  INFO      Carousel run complete (fmt=food, posted=True).
+2026-12-03 09:16:56  INFO      ════════════════════════════════════════════════════════════
