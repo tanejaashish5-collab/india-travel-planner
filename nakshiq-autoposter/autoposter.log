@@ -35615,3 +35615,19 @@ Date range: 2026-04-15 → 2026-12-02
 2026-12-03 09:16:56  INFO      [facebook/Nakshiq] ✅ carousel published (food) · post_id=umS2l
 2026-12-03 09:16:56  INFO      Carousel run complete (fmt=food, posted=True).
 2026-12-03 09:16:56  INFO      ════════════════════════════════════════════════════════════
+2026-12-04 01:35:15  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-04 01:35:15  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-04 01:35:27  INFO          Requesting upload URL for pushkar__hidden_gems__voiced__hinglish.mp4 (54,010,445 bytes, video/mp4)
+2026-12-04 01:35:30  INFO          Uploading to R2 (timeout=300s)...
+2026-12-04 01:35:57  INFO          R2 PUT OK. Confirming...
+2026-12-04 01:36:00  INFO          Media ready: 8Khue (54,010,445 bytes · pushkar__hidden_gems__voiced__hinglish.mp4)
+2026-12-04 01:36:00  INFO          Requesting upload URL for pushkar__hidden_gems__voiced__cover.jpg (588,941 bytes, image/jpeg)
+2026-12-04 01:36:03  INFO          Uploading to R2 (timeout=120s)...
+2026-12-04 01:36:05  INFO          R2 PUT OK. Confirming...
+2026-12-04 01:36:08  INFO          Media ready: VFqSu (588,941 bytes · pushkar__hidden_gems__voiced__cover.jpg)
+2026-12-04 01:36:17  WARNING   [instagram/nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-04 01:37:50  INFO          Requesting upload URL for pushkar__hidden_gems__voiced__en.mp4 (53,967,044 bytes, video/mp4)
+2026-12-04 01:37:53  INFO          Uploading to R2 (timeout=300s)...
+2026-12-04 01:40:15  INFO          R2 PUT OK. Confirming...
+2026-12-04 01:40:18  INFO          Media ready: eys7p (53,967,044 bytes · pushkar__hidden_gems__voiced__en.mp4)
+2026-12-04 01:40:26  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
