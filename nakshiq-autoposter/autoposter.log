@@ -35719,3 +35719,10 @@ Date range: 2026-04-15 → 2026-12-02
 Date range: 2026-04-15 → 2026-12-03
 2026-12-03 19:36:00  INFO      ════════════════════════════════════════════════════════════
 2026-12-04 06:35:06  INFO      LEGACY REELS OFF (nakshiq-autoposter/LEGACY_REELS_OFF) — --yt-short stands down
+2026-12-04 18:35:27  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-04 18:35:27  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-04 18:35:38  INFO          Requesting upload URL for lucknow__guide_m12.mp4 (17,902,801 bytes, video/mp4)
+2026-12-04 18:35:41  INFO          Uploading to R2 (timeout=300s)...
+2026-12-04 18:35:51  INFO          R2 PUT OK. Confirming...
+2026-12-04 18:35:55  INFO          Media ready: XQYP5 (17,902,801 bytes · lucknow__guide_m12.mp4)
+2026-12-04 18:36:03  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
