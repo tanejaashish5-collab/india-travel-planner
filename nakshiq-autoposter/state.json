@@ -38,18 +38,10 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-03",
     "PdMu0_evening": "2026-12-03",
-    "PdMu0_carousel": "2026-12-03"
+    "PdMu0_carousel": "2026-12-04"
   },
   "last_sync": "2026-12-03T16:43:37.868254+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "madurai",
-      "date": "2026-11-19"
-    },
-    {
-      "destination_id": "kumarakom",
-      "date": "2026-11-19"
-    },
     {
       "destination_id": "dhanaulti",
       "date": "2026-11-20"
@@ -161,6 +153,10 @@
     {
       "destination_id": "badami",
       "date": "2026-12-03"
+    },
+    {
+      "destination_id": "mawsynram",
+      "date": "2026-12-04"
     }
   ],
   "posted_formats": {
@@ -12951,6 +12947,42 @@
       "format": "score_card",
       "has_media": true,
       "media_id": "badami.mp4"
+    },
+    {
+      "timestamp": "2026-12-04T07:36:13.859743+00:00",
+      "date": "2026-12-04",
+      "platform": "youtube",
+      "post_id": "Gz2e0",
+      "destination": "lucknow",
+      "format": "scenario_guide",
+      "media_id": "XQYP5"
+    },
+    {
+      "timestamp": "2026-12-04T14:37:27.973910+00:00",
+      "date": "2026-12-04",
+      "platform": "instagram",
+      "post_id": "GzJq1",
+      "destination": "araku-valley",
+      "format": "scenario_list_of_3",
+      "media_id": "TAgc2"
+    },
+    {
+      "timestamp": "2026-12-04T14:38:17.971159+00:00",
+      "date": "2026-12-04",
+      "platform": "youtube",
+      "post_id": "7vRIg",
+      "destination": "lambasingi",
+      "format": "scenario_map_reveal",
+      "media_id": "8KsdQ"
+    },
+    {
+      "timestamp": "2026-12-04T16:12:52.783948+00:00",
+      "date": "2026-12-04",
+      "platform": "facebook",
+      "post_id": "XyC1g",
+      "destination": "mawsynram",
+      "format": "carousel.skip_list",
+      "media_id": "carousel_skip_list_2026-12-04"
     }
   ],
   "theme_usage": {
@@ -12964,12 +12996,6 @@
         "2026-06-02",
         "2026-09-05",
         "2026-09-24"
-      ],
-      "achabal": [
-        "2026-05-19",
-        "2026-06-01",
-        "2026-06-16",
-        "2026-09-04"
       ],
       "mumbai": [
         "2026-05-20",
@@ -13087,15 +13113,6 @@
         "2026-06-02",
         "2026-10-09",
         "2026-10-25"
-      ],
-      "nako": [
-        "2026-06-04",
-        "2026-06-10",
-        "2026-06-11",
-        "2026-06-15",
-        "2026-06-16",
-        "2026-06-29",
-        "2026-09-04"
       ],
       "kargil": [
         "2026-06-04",
@@ -13372,10 +13389,6 @@
         "2026-05-27",
         "2026-10-06"
       ],
-      "v4_dw_local_historian_spotlight": [
-        "2026-05-27",
-        "2026-09-04"
-      ],
       "v4_dw_architecture_detail_deep_dive": [
         "2026-05-28",
         "2026-09-05"
@@ -13580,11 +13593,6 @@
       ]
     },
     "reels": {
-      "achabal": [
-        "2026-05-19",
-        "2026-06-01",
-        "2026-09-04"
-      ],
       "munsiyari": [
         "2026-05-23",
         "2026-06-14",
@@ -13894,6 +13902,10 @@
         "2026-06-17",
         "2026-09-29"
       ],
+      "best-dhabas-on-highways": [
+        "2026-07-02",
+        "2026-12-03"
+      ],
       "french-india-trail": [
         "2026-08-20",
         "2026-11-24"
@@ -13963,9 +13975,6 @@
       ],
       "luxury-heritage-stays": [
         "2026-12-01"
-      ],
-      "best-dhabas-on-highways": [
-        "2026-12-03"
       ]
     },
     "collection_carousel_dests:best-honeymoon": {
@@ -14035,6 +14044,17 @@
         "2026-09-29"
       ]
     },
+    "collection_carousel_dests:best-dhabas-on-highways": {
+      "jodhpur": [
+        "2026-12-03"
+      ],
+      "chittorgarh": [
+        "2026-12-03"
+      ],
+      "neemrana": [
+        "2026-12-03"
+      ]
+    },
     "collection_carousel_dests:offbeat-romantic": {
       "munsiyari": [
         "2026-09-24"
@@ -14094,17 +14114,6 @@
       ],
       "sarahan": [
         "2026-10-22"
-      ]
-    },
-    "collection_carousel_dests:best-dhabas-on-highways": {
-      "jodhpur": [
-        "2026-12-03"
-      ],
-      "chittorgarh": [
-        "2026-12-03"
-      ],
-      "neemrana": [
-        "2026-12-03"
       ]
     }
   },
