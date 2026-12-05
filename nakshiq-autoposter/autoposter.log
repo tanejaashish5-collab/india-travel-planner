@@ -35994,3 +35994,26 @@ Date range: 2026-04-15 → 2026-12-04
 2026-12-05 16:34:03  INFO      [facebook/Nakshiq] ✅ carousel published (best_month) · post_id=H1KIg
 2026-12-05 16:34:03  INFO      Carousel run complete (fmt=best_month, posted=True).
 2026-12-05 16:34:03  INFO      ════════════════════════════════════════════════════════════
+2026-12-05 21:59:47  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-05 21:59:47  INFO      ════════════════════════════════════════════════════════════
+2026-12-05 21:59:47  INFO      Nakshiq Autoposter · EVENING · 2026-12-05 · weekday=5
+2026-12-05 21:59:47  INFO      ════════════════════════════════════════════════════════════
+2026-12-05 21:59:47  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-05 22:00:28  INFO      Synced → 20 destinations · 100 traps · 1 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-05 22:00:28  INFO      brand_stamp: registered 440 destinations for overlay lookup
+2026-12-05 22:00:31  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-05 22:00:31  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-05 22:00:31  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-05 22:00:47  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-05 22:00:47  INFO      [diversity] feed: 37 → 28 options · cooldown dropped 9 (carousel, pillar:moment, pillar:scenario_guide, pillar:scenario_list_of_3, pillar:scenario_map_reveal, pillar:scenario_vs, score seen <2d)
+2026-12-05 22:00:47  INFO      Evening format (balance→verification): v4_dw_architecture_detail_deep_dive [0% vs target 35%] (0/15 never featured)
+2026-12-05 22:00:47  INFO      Formats — IG: v4_dw_architecture_detail_deep_dive  ·  FB: v4_dw_architecture_detail_deep_dive  ·  Story: route_spotlight  ·  Audience: families
+2026-12-05 22:00:47  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 49
+2026-12-05 22:00:47  INFO      Audience filter 'families' → 19 destinations match.
+2026-12-05 22:00:47  INFO      Fingerprint dedup snapshot — 44 dests in 7d · 110 (dest,fmt) pairs in 30d · 265 media in 60d
+2026-12-05 22:00:47  INFO      Route locked: Classic Andaman Circuit
+2026-12-05 22:00:50  INFO      Shared best destination locked: Tarkarli
+2026-12-05 22:00:50  INFO      Carousel locked (v4_dw_architecture_detail_deep_dive): tarkarli
+2026-12-05 22:00:50  INFO      [facebook/Nakshiq] Already posted today (evening) — skipping.
+2026-12-05 22:00:50  INFO      State saved. Run complete.
+2026-12-05 22:00:50  INFO      ════════════════════════════════════════════════════════════

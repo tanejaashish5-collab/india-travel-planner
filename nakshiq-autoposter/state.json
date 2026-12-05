@@ -40,7 +40,7 @@
     "PdMu0_evening": "2026-12-05",
     "PdMu0_carousel": "2026-12-05"
   },
-  "last_sync": "2026-12-05T15:58:09.786381+00:00",
+  "last_sync": "2026-12-05T22:00:28.176205+00:00",
   "posted_destinations": [
     {
       "destination_id": "pachmarhi",
@@ -13429,6 +13429,9 @@
       ],
       "nalsarovar": [
         "2026-12-05"
+      ],
+      "tarkarli": [
+        "2026-12-05"
       ]
     },
     "morning_formats": {
@@ -14209,7 +14212,8 @@
       "sarahan": [
         "2026-10-22"
       ]
-    }
+    },
+    "routes": {}
   },
   "infographic": {
     "last_topic_idx": 1,
@@ -14223,7 +14227,7 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "nalsarovar",
+    "shared_best": "tarkarli",
     "collection": "best-dhabas-on-highways"
   },
   "manual_skip_dests": {},
