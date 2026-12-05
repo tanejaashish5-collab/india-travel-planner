@@ -36,20 +36,12 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-04",
-    "PdMu0_evening": "2026-12-04",
+    "PdMu0": "2026-12-05",
+    "PdMu0_evening": "2026-12-05",
     "PdMu0_carousel": "2026-12-04"
   },
-  "last_sync": "2026-12-04T22:06:51.863887+00:00",
+  "last_sync": "2026-12-05T15:58:09.786381+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "dhanaulti",
-      "date": "2026-11-20"
-    },
-    {
-      "destination_id": "dungarpur",
-      "date": "2026-11-20"
-    },
     {
       "destination_id": "pachmarhi",
       "date": "2026-11-21"
@@ -177,6 +169,10 @@
     {
       "destination_id": "ganpatipule",
       "date": "2026-12-04"
+    },
+    {
+      "destination_id": "nalsarovar",
+      "date": "2026-12-05"
     }
   ],
   "posted_formats": {
@@ -204,7 +200,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "women_solo_brief",
       "score_card",
       "collection_series",
       "score_card",
@@ -224,7 +219,8 @@
       "tourist_trap",
       "score_card",
       "score_card",
-      "data_carousel"
+      "data_carousel",
+      "score_card"
     ]
   },
   "post_log": [
@@ -13014,6 +13010,44 @@
       "format": "data_carousel",
       "has_media": true,
       "media_id": "data_carousel_01_title.jpg"
+    },
+    {
+      "timestamp": "2026-12-05T07:36:17.131504+00:00",
+      "date": "2026-12-05",
+      "platform": "youtube",
+      "post_id": "cCQ0t",
+      "destination": "puri",
+      "format": "scenario_guide",
+      "media_id": "opm1Z"
+    },
+    {
+      "timestamp": "2026-12-05T14:37:17.537096+00:00",
+      "date": "2026-12-05",
+      "platform": "instagram",
+      "post_id": "oMy1R",
+      "destination": "matheran",
+      "format": "scenario_vs",
+      "media_id": "n3aGi"
+    },
+    {
+      "timestamp": "2026-12-05T14:38:11.670765+00:00",
+      "date": "2026-12-05",
+      "platform": "youtube",
+      "post_id": "QsdUw",
+      "destination": "araku-valley",
+      "format": "scenario_list_of_3",
+      "media_id": "xlRcU"
+    },
+    {
+      "timestamp": "2026-12-05T15:59:02.803597+00:00",
+      "date": "2026-12-05",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "zxV2D",
+      "destination": "nalsarovar",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "nalsarovar.mp4"
     }
   ],
   "theme_usage": {
@@ -13120,11 +13154,6 @@
         "2026-09-22",
         "2026-09-23"
       ],
-      "kasol": [
-        "2026-06-01",
-        "2026-06-02",
-        "2026-09-05"
-      ],
       "nubra-valley": [
         "2026-06-01",
         "2026-06-02",
@@ -13210,9 +13239,6 @@
       "barot-valley": [
         "2026-09-04",
         "2026-09-29"
-      ],
-      "chandigarh": [
-        "2026-09-05"
       ],
       "verinag": [
         "2026-09-06"
@@ -13387,6 +13413,9 @@
       ],
       "ganpatipule": [
         "2026-12-04"
+      ],
+      "nalsarovar": [
+        "2026-12-05"
       ]
     },
     "morning_formats": {
@@ -13434,10 +13463,6 @@
       "v2_women_solo_brief_video": [
         "2026-05-27",
         "2026-10-06"
-      ],
-      "v4_dw_architecture_detail_deep_dive": [
-        "2026-05-28",
-        "2026-09-05"
       ],
       "v2_route_animated_map": [
         "2026-05-29",
@@ -13554,7 +13579,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-05"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -13844,6 +13870,9 @@
       ],
       "old-goa": [
         "2026-12-04"
+      ],
+      "nalsarovar": [
+        "2026-12-05"
       ]
     },
     "audience_tags": {
@@ -13893,7 +13922,8 @@
         "2026-10-31",
         "2026-11-07",
         "2026-11-14",
-        "2026-11-21"
+        "2026-11-21",
+        "2026-12-05"
       ],
       "adventurers": [
         "2026-05-29",
@@ -14166,7 +14196,8 @@
       "sarahan": [
         "2026-10-22"
       ]
-    }
+    },
+    "routes": {}
   },
   "infographic": {
     "last_topic_idx": 1,
@@ -14180,7 +14211,7 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "ganpatipule",
+    "shared_best": "nalsarovar",
     "collection": "best-dhabas-on-highways"
   },
   "manual_skip_dests": {},
