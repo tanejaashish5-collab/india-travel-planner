@@ -38,7 +38,7 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-05",
     "PdMu0_evening": "2026-12-05",
-    "PdMu0_carousel": "2026-12-04"
+    "PdMu0_carousel": "2026-12-05"
   },
   "last_sync": "2026-12-05T15:58:09.786381+00:00",
   "posted_destinations": [
@@ -172,6 +172,10 @@
     },
     {
       "destination_id": "nalsarovar",
+      "date": "2026-12-05"
+    },
+    {
+      "destination_id": "puri",
       "date": "2026-12-05"
     }
   ],
@@ -13048,6 +13052,15 @@
       "format": "score_card",
       "has_media": true,
       "media_id": "nalsarovar.mp4"
+    },
+    {
+      "timestamp": "2026-12-05T16:34:03.005469+00:00",
+      "date": "2026-12-05",
+      "platform": "facebook",
+      "post_id": "H1KIg",
+      "destination": "puri",
+      "format": "carousel.best_month",
+      "media_id": "carousel_best_month_2026-12-05"
     }
   ],
   "theme_usage": {
@@ -14196,8 +14209,7 @@
       "sarahan": [
         "2026-10-22"
       ]
-    },
-    "routes": {}
+    }
   },
   "infographic": {
     "last_topic_idx": 1,
