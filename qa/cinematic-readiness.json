@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T22:51:18.369Z",
+  "generated_at": "2026-12-06T22:51:28.658Z",
   "totals": {
-    "A": 369,
+    "A": 370,
     "HS-B": 29,
-    "B": 135,
+    "B": 134,
     "C": 0,
     "total": 533
   },
@@ -18,9 +18,9 @@
       "state": "andhra-pradesh",
       "A": 0,
       "HS-B": 5,
-      "B": 6,
+      "B": 7,
       "C": 0,
-      "total": 11
+      "total": 12
     },
     {
       "state": "arunachal-pradesh",
@@ -218,9 +218,9 @@
       "state": "telangana",
       "A": 0,
       "HS-B": 0,
-      "B": 9,
+      "B": 8,
       "C": 0,
-      "total": 9
+      "total": 8
     },
     {
       "state": "tripura",
@@ -242,9 +242,9 @@
       "state": "uttarakhand",
       "A": 0,
       "HS-B": 0,
-      "B": 4,
+      "B": 3,
       "C": 0,
-      "total": 4
+      "total": 3
     }
   ],
   "gap_counts": [
@@ -254,7 +254,7 @@
     },
     {
       "field": "stays",
-      "count": 16
+      "count": 11
     },
     {
       "field": "gems",
@@ -314,7 +314,7 @@
         "months_prose": 12,
         "gems": 3,
         "eats": 4,
-        "stays": 2
+        "stays": 3
       },
       "has": {
         "tagline": true,
@@ -322,8 +322,7 @@
       },
       "hs_confirmed": [],
       "missing": [
-        "eats:4/5",
-        "stays:2/3"
+        "eats:4/5"
       ]
     },
     {
@@ -1222,7 +1221,7 @@
         "months_prose": 12,
         "gems": 4,
         "eats": 4,
-        "stays": 3
+        "stays": 4
       },
       "has": {
         "tagline": true,
@@ -1454,7 +1453,7 @@
         "months_prose": 12,
         "gems": 3,
         "eats": 0,
-        "stays": 3
+        "stays": 4
       },
       "has": {
         "tagline": true,
@@ -1771,7 +1770,7 @@
         "months_prose": 12,
         "gems": 3,
         "eats": 3,
-        "stays": 2
+        "stays": 3
       },
       "has": {
         "tagline": true,
@@ -1779,8 +1778,7 @@
       },
       "hs_confirmed": [],
       "missing": [
-        "eats:3/5",
-        "stays:2/3"
+        "eats:3/5"
       ]
     },
     {
@@ -1891,7 +1889,7 @@
     {
       "id": "nagarjuna-konda",
       "name": "Nagarjuna Konda",
-      "state": "telangana",
+      "state": "andhra-pradesh",
       "tier": "B",
       "counts": {
         "months_scored": 12,
@@ -2381,7 +2379,7 @@
         "months_prose": 12,
         "gems": 3,
         "eats": 4,
-        "stays": 2
+        "stays": 3
       },
       "has": {
         "tagline": true,
@@ -2389,8 +2387,7 @@
       },
       "hs_confirmed": [],
       "missing": [
-        "eats:4/5",
-        "stays:2/3"
+        "eats:4/5"
       ]
     },
     {
@@ -2476,27 +2473,6 @@
       "hs_confirmed": [],
       "missing": [
         "eats:1/5"
-      ]
-    },
-    {
-      "id": "roopkund",
-      "name": "Roopkund",
-      "state": "uttarakhand",
-      "tier": "B",
-      "counts": {
-        "months_scored": 12,
-        "months_prose": 12,
-        "gems": 3,
-        "eats": 5,
-        "stays": 2
-      },
-      "has": {
-        "tagline": true,
-        "why_special": true
-      },
-      "hs_confirmed": [],
-      "missing": [
-        "stays:2/3"
       ]
     },
     {
@@ -3673,19 +3649,17 @@
         "months_prose": 12,
         "gems": 3,
         "eats": 0,
-        "stays": 2
+        "stays": 3
       },
       "has": {
         "tagline": true,
         "why_special": true
       },
       "hs_confirmed": [
-        "eats",
-        "stays"
+        "eats"
       ],
       "missing": [
-        "eats:0/5",
-        "stays:2/3"
+        "eats:0/5"
       ]
     },
     {

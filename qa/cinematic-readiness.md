@@ -1,8 +1,8 @@
-# Cinematic readiness — 2026-11-29
+# Cinematic readiness — 2026-12-06
 
-Total: **533** dests · A=**369** · HS-B=**29** · B=**135** · C=**0**
+Total: **533** dests · A=**370** · HS-B=**29** · B=**134** · C=**0**
 
-Cinematic-eligible (A + HS-B): **398**
+Cinematic-eligible (A + HS-B): **399**
 
 Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 
@@ -11,14 +11,14 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | Field | Dests blocked |
 |---|---:|
 | eats | 152 |
-| stays | 16 |
+| stays | 11 |
 | gems | 8 |
 
 ## By state (destinations below tier A only)
 
 | State | A | HS-B | B | C | Total |
 |---|---:|---:|---:|---:|---:|
-| andhra-pradesh | 0 | 5 | 6 | 0 | 11 |
+| andhra-pradesh | 0 | 5 | 7 | 0 | 12 |
 | arunachal-pradesh | 0 | 4 | 0 | 0 | 4 |
 | assam | 0 | 2 | 0 | 0 | 2 |
 | bihar | 0 | 1 | 0 | 0 | 1 |
@@ -43,10 +43,10 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | rajasthan | 0 | 0 | 1 | 0 | 1 |
 | sikkim | 0 | 3 | 5 | 0 | 8 |
 | tamil-nadu | 0 | 0 | 10 | 0 | 10 |
-| telangana | 0 | 0 | 9 | 0 | 9 |
+| telangana | 0 | 0 | 8 | 0 | 8 |
 | tripura | 0 | 0 | 1 | 0 | 1 |
 | uttar-pradesh | 0 | 1 | 0 | 0 | 1 |
-| uttarakhand | 0 | 0 | 4 | 0 | 4 |
+| uttarakhand | 0 | 0 | 3 | 0 | 3 |
 
 ## Tier C destinations (must backfill)
 
@@ -59,7 +59,7 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 |---|---|---|
 | Adi Kailash (adi-kailash) | uttarakhand | gems:2/3 |
 | Aihole (aihole) | karnataka | eats:4/5 |
-| Alampur (alampur) | telangana | eats:4/5 · stays:2/3 |
+| Alampur (alampur) | telangana | eats:4/5 |
 | Ambaji (ambaji) | gujarat | eats:4/5 |
 | Arambol (arambol) | goa | eats:3/5 |
 | Aritar (aritar) | sikkim | eats:2/5 |
@@ -128,13 +128,13 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | Mangan (mangan) | sikkim | gems:2/3 |
 | Margao (margao) | goa | eats:4/5 |
 | Marine National Park (marine-national-park) | gujarat | eats:2/5 |
-| Medak (medak) | telangana | eats:3/5 · stays:2/3 |
+| Medak (medak) | telangana | eats:3/5 |
 | Meghamalai (High Wavy Mountains) (meghamalai) | tamil-nadu | eats:4/5 |
 | Minicoy Island (minicoy) | lakshadweep | stays:1/3 |
 | Modhera Sun Temple (modhera) | gujarat | eats:2/5 |
 | Morgaon (morgaon) | maharashtra | eats:2/5 |
 | Nagarhole National Park (nagarhole) | karnataka | eats:3/5 |
-| Nagarjuna Konda (nagarjuna-konda) | telangana | stays:2/3 |
+| Nagarjuna Konda (nagarjuna-konda) | andhra-pradesh | stays:2/3 |
 | Nalsarovar Bird Sanctuary (nalsarovar) | gujarat | eats:2/5 |
 | Nandaprayag (nandaprayag) | uttarakhand | gems:2/3 |
 | Nandi Hills (nandi-hills) | karnataka | eats:4/5 |
@@ -157,12 +157,11 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | Poovar (poovar) | kerala | eats:4/5 |
 | Raghurajpur (raghurajpur) | odisha | eats:2/5 |
 | Raigad Fort (raigad-fort) | maharashtra | eats:3/5 |
-| Ramappa Temple (ramappa-temple) | telangana | eats:4/5 · stays:2/3 |
+| Ramappa Temple (ramappa-temple) | telangana | eats:4/5 |
 | Rani ki Vav (Patan) (rani-ki-vav) | gujarat | eats:3/5 |
 | Ranjangaon (ranjangaon) | maharashtra | eats:3/5 · stays:2/3 |
 | Reis Magos Fort (reis-magos) | goa | eats:2/5 |
 | Rinchenpong (rinchenpong) | sikkim | eats:1/5 |
-| Roopkund (roopkund) | uttarakhand | stays:2/3 |
 | Sabarimala (sabarimala) | kerala | eats:3/5 |
 | Sanchi (sanchi) | madhya-pradesh | eats:3/5 |
 | Saputara (saputara) | gujarat | eats:4/5 |
@@ -221,10 +220,10 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | Pawapuri (pawapuri) | bihar | gems · eats |
 | Phawngpui Peak (phawngpui-peak) | mizoram | eats |
 | Pulicat Lake (pulicat-lake) | andhra-pradesh | eats |
-| Sinthan Top (sinthan-top) | jammu-kashmir | eats · stays |
+| Sinthan Top (sinthan-top) | jammu-kashmir | eats |
 | Tamenglong (tamenglong) | manipur | eats |
 | Tosamaidan (tosamaidan) | jammu-kashmir | eats |
 | Tsomgo Lake (tsomgo-lake) | sikkim | eats |
 | Umlingla (umlingla) | ladakh | eats |
 
-## Tier A destinations (magazine-ready): 369
+## Tier A destinations (magazine-ready): 370
