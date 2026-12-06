@@ -36071,3 +36071,19 @@ Date range: 2026-04-15 → 2026-12-04
 Date range: 2026-04-15 → 2026-12-05
 2026-12-06 00:09:00  INFO      ════════════════════════════════════════════════════════════
 2026-12-06 11:01:16  INFO      LEGACY REELS OFF (nakshiq-autoposter/LEGACY_REELS_OFF) — --yt-short stands down
+2026-12-07 01:35:14  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-07 01:35:14  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-07 01:35:25  INFO          Requesting upload URL for ahmedabad__eat_here__voiced__hinglish.mp4 (70,320,039 bytes, video/mp4)
+2026-12-07 01:35:28  INFO          Uploading to R2 (timeout=300s)...
+2026-12-07 01:35:58  INFO          R2 PUT OK. Confirming...
+2026-12-07 01:36:01  INFO          Media ready: gn54p (70,320,039 bytes · ahmedabad__eat_here__voiced__hinglish.mp4)
+2026-12-07 01:36:01  INFO          Requesting upload URL for ahmedabad__eat_here__voiced__cover.jpg (450,007 bytes, image/jpeg)
+2026-12-07 01:36:04  INFO          Uploading to R2 (timeout=120s)...
+2026-12-07 01:36:10  INFO          R2 PUT OK. Confirming...
+2026-12-07 01:36:13  INFO          Media ready: eyVKt (450,007 bytes · ahmedabad__eat_here__voiced__cover.jpg)
+2026-12-07 01:36:22  WARNING   [instagram/nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-07 01:37:56  INFO          Requesting upload URL for matheran__vs__voiced__en.mp4 (62,623,093 bytes, video/mp4)
+2026-12-07 01:37:59  INFO          Uploading to R2 (timeout=300s)...
+2026-12-07 01:38:26  INFO          R2 PUT OK. Confirming...
+2026-12-07 01:38:30  INFO          Media ready: 357R6 (62,623,093 bytes · matheran__vs__voiced__en.mp4)
+2026-12-07 01:38:38  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
