@@ -38,7 +38,7 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-06",
     "PdMu0_evening": "2026-12-06",
-    "PdMu0_carousel": "2026-12-05"
+    "PdMu0_carousel": "2026-12-06"
   },
   "last_sync": "2026-12-06T15:58:25.023381+00:00",
   "posted_destinations": [
@@ -172,6 +172,10 @@
     },
     {
       "destination_id": "neemrana",
+      "date": "2026-12-06"
+    },
+    {
+      "destination_id": "lothal",
       "date": "2026-12-06"
     }
   ],
@@ -13086,6 +13090,15 @@
       "format": "score_card",
       "has_media": true,
       "media_id": "neemrana.mp4"
+    },
+    {
+      "timestamp": "2026-12-06T16:35:08.761538+00:00",
+      "date": "2026-12-06",
+      "platform": "facebook",
+      "post_id": "j6IW9",
+      "destination": "lothal",
+      "format": "carousel.window",
+      "media_id": "carousel_window_2026-12-06"
     }
   ],
   "theme_usage": {
