@@ -36,20 +36,12 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-05",
-    "PdMu0_evening": "2026-12-05",
+    "PdMu0": "2026-12-06",
+    "PdMu0_evening": "2026-12-06",
     "PdMu0_carousel": "2026-12-05"
   },
-  "last_sync": "2026-12-05T22:00:28.176205+00:00",
+  "last_sync": "2026-12-06T15:58:25.023381+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "pachmarhi",
-      "date": "2026-11-21"
-    },
-    {
-      "destination_id": "deeg",
-      "date": "2026-11-21"
-    },
     {
       "destination_id": "dwarka",
       "date": "2026-11-22"
@@ -177,6 +169,10 @@
     {
       "destination_id": "puri",
       "date": "2026-12-05"
+    },
+    {
+      "destination_id": "neemrana",
+      "date": "2026-12-06"
     }
   ],
   "posted_formats": {
@@ -204,7 +200,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "score_card",
       "collection_series",
       "score_card",
       "score_card",
@@ -224,6 +219,7 @@
       "score_card",
       "score_card",
       "data_carousel",
+      "score_card",
       "score_card"
     ]
   },
@@ -13061,6 +13057,35 @@
       "destination": "puri",
       "format": "carousel.best_month",
       "media_id": "carousel_best_month_2026-12-05"
+    },
+    {
+      "timestamp": "2026-12-06T14:37:48.306168+00:00",
+      "date": "2026-12-06",
+      "platform": "instagram",
+      "post_id": "aEw7q",
+      "destination": "ahmedabad",
+      "format": "scenario_eat_here",
+      "media_id": "gn54p"
+    },
+    {
+      "timestamp": "2026-12-06T14:38:46.927541+00:00",
+      "date": "2026-12-06",
+      "platform": "youtube",
+      "post_id": "xK7QE",
+      "destination": "matheran",
+      "format": "scenario_vs",
+      "media_id": "357R6"
+    },
+    {
+      "timestamp": "2026-12-06T15:59:16.995655+00:00",
+      "date": "2026-12-06",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "glAsF",
+      "destination": "neemrana",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "neemrana.mp4"
     }
   ],
   "theme_usage": {
@@ -13167,21 +13192,6 @@
         "2026-09-22",
         "2026-09-23"
       ],
-      "nubra-valley": [
-        "2026-06-01",
-        "2026-06-02",
-        "2026-06-06",
-        "2026-06-07",
-        "2026-06-08",
-        "2026-06-10",
-        "2026-06-15",
-        "2026-06-16",
-        "2026-06-17",
-        "2026-06-30",
-        "2026-07-11",
-        "2026-07-28",
-        "2026-09-06"
-      ],
       "tungnath": [
         "2026-06-02",
         "2026-10-09",
@@ -13253,15 +13263,9 @@
         "2026-09-04",
         "2026-09-29"
       ],
-      "verinag": [
-        "2026-09-06"
-      ],
       "mysore": [
         "2026-09-06",
         "2026-11-18"
-      ],
-      "kinnaur": [
-        "2026-09-06"
       ],
       "parvati-valley": [
         "2026-09-06",
@@ -13407,7 +13411,8 @@
         "2026-12-03"
       ],
       "neemrana": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-06"
       ],
       "badami": [
         "2026-12-03"
@@ -13596,7 +13601,8 @@
         "2026-11-30",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-06"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -13718,16 +13724,6 @@
       "chennai": [
         "2026-05-26",
         "2026-11-08"
-      ],
-      "nubra-valley": [
-        "2026-06-02",
-        "2026-06-06",
-        "2026-06-07",
-        "2026-06-16",
-        "2026-06-30",
-        "2026-07-11",
-        "2026-07-28",
-        "2026-09-06"
       ],
       "darjeeling": [
         "2026-06-11",
@@ -13889,6 +13885,9 @@
       ],
       "nalsarovar": [
         "2026-12-05"
+      ],
+      "neemrana": [
+        "2026-12-06"
       ]
     },
     "audience_tags": {
@@ -14212,8 +14211,7 @@
       "sarahan": [
         "2026-10-22"
       ]
-    },
-    "routes": {}
+    }
   },
   "infographic": {
     "last_topic_idx": 1,
@@ -14227,7 +14225,7 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "tarkarli",
+    "shared_best": "malvan",
     "collection": "best-dhabas-on-highways"
   },
   "manual_skip_dests": {},
