@@ -1,37 +1,37 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-06",
   "window": {
-    "start": "2026-08-29",
-    "end": "2026-11-27"
+    "start": "2026-09-05",
+    "end": "2026-12-04"
   },
   "month_verdict_targets": [
-    "december",
     "january",
-    "february"
+    "february",
+    "march"
   ],
   "note": "Candidates only. The routine must still check the articles table + data/blog-drafts/ for an existing angle, grep vs-pairs for comparisons, and ground every claim in DB rows. blog_ranks=true means a /blog/ page already gets impressions for this query: skip unless the new article is a clearly different question. structured_page set = our own /cost, /treks, /pilgrimage or /permits page already ranks top-15: in distance_difficulty skip it (improve that page instead); in hindi_cost it is allowed, but the post must link that page and add what its table lacks. autocomplete.confirmed=true = Google suggests the phrase in India: prefer these. reddit_questions = real traveller questions; usable only when the DB can answer them.",
   "external": {
-    "autocomplete": "ok: 71 checked, 0 failed",
+    "autocomplete": "ok: 70 checked, 0 failed",
     "reddit": "top failed: HTTP 404; new failed: HTTP 404"
   },
   "lanes": {
     "hindi_cost": [
       {
         "query": "जैसलमेर घूमने का खर्चा",
-        "impressions": 2834,
+        "impressions": 2841,
         "clicks": 15,
-        "avg_position": 7.2,
+        "avg_position": 6.9,
         "top_page": "/hi/cost/jaisalmer",
         "blog_ranks": true,
         "structured_page": {
           "page": "/hi/cost/jaisalmer",
           "family": "cost",
-          "position": 7.2
+          "position": 6.9
         }
       },
       {
         "query": "दार्जिलिंग घूमने का खर्च",
-        "impressions": 1870,
+        "impressions": 2051,
         "clicks": 20,
         "avg_position": 4.5,
         "top_page": "/en/blog/darjeeling-ghumne-ka-kharcha",
@@ -43,28 +43,9 @@
         }
       },
       {
-        "query": "मसूरी घूमने का खर्च",
-        "impressions": 858,
-        "clicks": 3,
-        "avg_position": 6.7,
-        "top_page": "/hi/cost/mussoorie",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/mussoorie",
-          "family": "cost",
-          "position": 6.6
-        },
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "मसूरी घूमने का खर्च"
-          ]
-        }
-      },
-      {
         "query": "jaisalmer jane ka kharcha",
-        "impressions": 812,
-        "clicks": 3,
+        "impressions": 835,
+        "clicks": 4,
         "avg_position": 4.2,
         "top_page": "/hi/cost/jaisalmer",
         "blog_ranks": false,
@@ -79,22 +60,41 @@
             "jaisalmer jane ka kharcha",
             "jaisalmer me jane ka kharcha",
             "jaisalmer jane ka total kharcha",
-            "jaisalmer jane ka kitna kharcha lagta hai",
-            "jaisalmer aane jane ka kharcha"
+            "jaisalmer aane jane ka kharcha",
+            "jaisalmer jane ka pura kharcha"
+          ]
+        }
+      },
+      {
+        "query": "मसूरी घूमने का खर्च",
+        "impressions": 832,
+        "clicks": 3,
+        "avg_position": 6.7,
+        "top_page": "/hi/cost/mussoorie",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/mussoorie",
+          "family": "cost",
+          "position": 6.7
+        },
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "मसूरी घूमने का खर्च"
           ]
         }
       },
       {
         "query": "jaisalmer jane me kitna kharcha aata hai",
-        "impressions": 545,
+        "impressions": 541,
         "clicks": 3,
-        "avg_position": 3.6,
+        "avg_position": 3.5,
         "top_page": "/hi/cost/jaisalmer",
         "blog_ranks": false,
         "structured_page": {
           "page": "/hi/cost/jaisalmer",
           "family": "cost",
-          "position": 3.6
+          "position": 3.5
         },
         "autocomplete": {
           "confirmed": true,
@@ -108,28 +108,41 @@
       },
       {
         "query": "jaisalmer ghumne ka kharcha",
-        "impressions": 506,
+        "impressions": 532,
         "clicks": 1,
-        "avg_position": 5.5,
+        "avg_position": 5.4,
         "top_page": "/hi/cost/jaisalmer",
         "blog_ranks": true,
         "structured_page": {
           "page": "/hi/cost/jaisalmer",
           "family": "cost",
-          "position": 5.5
+          "position": 5.4
+        }
+      },
+      {
+        "query": "मनाली घूमने का खर्चा",
+        "impressions": 485,
+        "clicks": 1,
+        "avg_position": 8.1,
+        "top_page": "/hi/cost/manali",
+        "blog_ranks": true,
+        "structured_page": {
+          "page": "/hi/cost/manali",
+          "family": "cost",
+          "position": 8.1
         }
       },
       {
         "query": "manali jane ka kharcha",
-        "impressions": 424,
+        "impressions": 471,
         "clicks": 0,
-        "avg_position": 8.2,
+        "avg_position": 8.1,
         "top_page": "/hi/cost/manali",
         "blog_ranks": false,
         "structured_page": {
           "page": "/hi/cost/manali",
           "family": "cost",
-          "position": 8.2
+          "position": 8.1
         },
         "autocomplete": {
           "confirmed": true,
@@ -143,34 +156,8 @@
         }
       },
       {
-        "query": "मनाली घूमने का खर्चा",
-        "impressions": 421,
-        "clicks": 1,
-        "avg_position": 8.2,
-        "top_page": "/hi/cost/manali",
-        "blog_ranks": true,
-        "structured_page": {
-          "page": "/hi/cost/manali",
-          "family": "cost",
-          "position": 8.2
-        }
-      },
-      {
-        "query": "माउंट आबू घूमने का खर्चा",
-        "impressions": 342,
-        "clicks": 3,
-        "avg_position": 4.9,
-        "top_page": "/hi/cost/mount-abu",
-        "blog_ranks": true,
-        "structured_page": {
-          "page": "/hi/cost/mount-abu",
-          "family": "cost",
-          "position": 4.8
-        }
-      },
-      {
         "query": "darjeeling ghumne ka kharcha",
-        "impressions": 340,
+        "impressions": 383,
         "clicks": 7,
         "avg_position": 3.6,
         "top_page": "/en/blog/darjeeling-ghumne-ka-kharcha",
@@ -178,62 +165,49 @@
       },
       {
         "query": "darjeeling jane ka kharcha",
-        "impressions": 308,
+        "impressions": 340,
         "clicks": 0,
-        "avg_position": 4.7,
+        "avg_position": 4.6,
         "top_page": "/en/blog/darjeeling-ghumne-ka-kharcha",
         "blog_ranks": true
       },
       {
+        "query": "माउंट आबू घूमने का खर्चा",
+        "impressions": 330,
+        "clicks": 3,
+        "avg_position": 5,
+        "top_page": "/hi/cost/mount-abu",
+        "blog_ranks": true,
+        "structured_page": {
+          "page": "/hi/cost/mount-abu",
+          "family": "cost",
+          "position": 4.9
+        }
+      },
+      {
         "query": "gandikota jane ka kharcha",
-        "impressions": 297,
-        "clicks": 14,
+        "impressions": 319,
+        "clicks": 15,
         "avg_position": 1.4,
         "top_page": "/hi/cost/gandikota",
-        "blog_ranks": false,
+        "blog_ranks": true,
         "structured_page": {
           "page": "/hi/cost/gandikota",
           "family": "cost",
           "position": 1.4
-        },
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "gandikota jane ka kharcha"
-          ]
-        }
-      },
-      {
-        "query": "jaisalmer ghumne me kitna kharcha aayega",
-        "impressions": 286,
-        "clicks": 1,
-        "avg_position": 5.1,
-        "top_page": "/hi/cost/jaisalmer",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/jaisalmer",
-          "family": "cost",
-          "position": 5.1
-        },
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "jaisalmer ghumne me kitna kharcha aayega",
-            "जैसलमेर घूमने में कितना खर्चा आएगा"
-          ]
         }
       },
       {
         "query": "kalpa trip budget",
-        "impressions": 285,
+        "impressions": 299,
         "clicks": 5,
-        "avg_position": 5.1,
+        "avg_position": 5.2,
         "top_page": "/en/cost/kalpa",
         "blog_ranks": false,
         "structured_page": {
           "page": "/en/cost/kalpa",
           "family": "cost",
-          "position": 5.1
+          "position": 5.2
         },
         "autocomplete": {
           "confirmed": true,
@@ -247,8 +221,28 @@
         }
       },
       {
+        "query": "jaisalmer ghumne me kitna kharcha aayega",
+        "impressions": 288,
+        "clicks": 2,
+        "avg_position": 4.9,
+        "top_page": "/hi/cost/jaisalmer",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/jaisalmer",
+          "family": "cost",
+          "position": 4.9
+        },
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "jaisalmer ghumne me kitna kharcha aayega",
+            "जैसलमेर घूमने में कितना खर्चा आएगा"
+          ]
+        }
+      },
+      {
         "query": "manali ghumne ka kharcha",
-        "impressions": 263,
+        "impressions": 284,
         "clicks": 1,
         "avg_position": 8.4,
         "top_page": "/hi/cost/manali",
@@ -256,20 +250,33 @@
         "structured_page": {
           "page": "/hi/cost/manali",
           "family": "cost",
-          "position": 8.4
+          "position": 8.5
+        }
+      },
+      {
+        "query": "nainital ghumne ka kharcha",
+        "impressions": 269,
+        "clicks": 1,
+        "avg_position": 4.5,
+        "top_page": "/hi/cost/nainital",
+        "blog_ranks": true,
+        "structured_page": {
+          "page": "/hi/cost/nainital",
+          "family": "cost",
+          "position": 4.4
         }
       },
       {
         "query": "jaisalmer me kitna kharcha aata hai",
-        "impressions": 261,
+        "impressions": 268,
         "clicks": 5,
-        "avg_position": 4.4,
+        "avg_position": 4.2,
         "top_page": "/hi/cost/jaisalmer",
         "blog_ranks": false,
         "structured_page": {
           "page": "/hi/cost/jaisalmer",
           "family": "cost",
-          "position": 4.4
+          "position": 4.2
         },
         "autocomplete": {
           "confirmed": true,
@@ -283,86 +290,8 @@
         }
       },
       {
-        "query": "nainital ghumne ka kharcha",
-        "impressions": 248,
-        "clicks": 1,
-        "avg_position": 4.4,
-        "top_page": "/hi/cost/nainital",
-        "blog_ranks": true,
-        "structured_page": {
-          "page": "/hi/cost/nainital",
-          "family": "cost",
-          "position": 4.4
-        }
-      },
-      {
-        "query": "jaisalmer trip cost",
-        "impressions": 226,
-        "clicks": 0,
-        "avg_position": 10,
-        "top_page": "/hi/cost/jaisalmer",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/jaisalmer",
-          "family": "cost",
-          "position": 9.2
-        },
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "jaisalmer trip cost",
-            "jaisalmer trip cost for 5 days",
-            "jaisalmer trip cost for 3 days",
-            "jaisalmer trip cost for 2 days",
-            "jaisalmer trip cost for 4 days"
-          ]
-        }
-      },
-      {
-        "query": "mussoorie trip cost for 3 days",
-        "impressions": 222,
-        "clicks": 0,
-        "avg_position": 8.9,
-        "top_page": "/hi/cost/mussoorie",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/mussoorie",
-          "family": "cost",
-          "position": 8.9
-        },
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "mussoorie trip cost for 3 days",
-            "mussoorie trip cost for 3 days from delhi",
-            "mussoorie trip budget for 3 days",
-            "mussoorie budget for 3 days",
-            "mussoorie trip cost"
-          ]
-        }
-      },
-      {
-        "query": "अयोध्या घूमने का खर्च",
-        "impressions": 208,
-        "clicks": 3,
-        "avg_position": 2.9,
-        "top_page": "/hi/cost/ayodhya",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/ayodhya",
-          "family": "cost",
-          "position": 2.9
-        },
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "अयोध्या घूमने का खर्च"
-          ]
-        }
-      },
-      {
         "query": "kedarnath jane ka kharcha",
-        "impressions": 195,
+        "impressions": 231,
         "clicks": 0,
         "avg_position": 7.2,
         "top_page": "/hi/cost/kedarnath",
@@ -384,39 +313,81 @@
         }
       },
       {
-        "query": "haflong trip cost",
-        "impressions": 181,
-        "clicks": 3,
-        "avg_position": 4.1,
-        "top_page": "/en/cost/haflong",
+        "query": "mussoorie trip cost for 3 days",
+        "impressions": 230,
+        "clicks": 0,
+        "avg_position": 9,
+        "top_page": "/hi/cost/mussoorie",
         "blog_ranks": false,
         "structured_page": {
-          "page": "/en/cost/haflong",
+          "page": "/hi/cost/mussoorie",
           "family": "cost",
-          "position": 4.1
+          "position": 9
         },
         "autocomplete": {
           "confirmed": true,
           "suggestions": [
-            "haflong trip cost",
-            "how much andaman trip cost",
-            "havelock island trip cost",
-            "honolulu trip cost",
-            "gulmarg trip cost from delhi"
+            "mussoorie trip cost for 3 days",
+            "mussoorie trip cost for 3 days from delhi",
+            "mussoorie trip budget for 3 days",
+            "mussoorie budget for 3 days",
+            "mussoorie trip cost"
+          ]
+        }
+      },
+      {
+        "query": "jaisalmer trip cost",
+        "impressions": 210,
+        "clicks": 0,
+        "avg_position": 9.8,
+        "top_page": "/hi/cost/jaisalmer",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/jaisalmer",
+          "family": "cost",
+          "position": 9
+        },
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "jaisalmer trip cost",
+            "jaisalmer trip cost for 5 days",
+            "jaisalmer trip cost for 3 days",
+            "jaisalmer trip cost for 2 days",
+            "jaisalmer trip cost for 4 days"
+          ]
+        }
+      },
+      {
+        "query": "अयोध्या घूमने का खर्च",
+        "impressions": 192,
+        "clicks": 3,
+        "avg_position": 2.6,
+        "top_page": "/hi/cost/ayodhya",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/ayodhya",
+          "family": "cost",
+          "position": 2.6
+        },
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "अयोध्या घूमने का खर्च"
           ]
         }
       },
       {
         "query": "kalpa budget trip",
-        "impressions": 175,
+        "impressions": 179,
         "clicks": 0,
-        "avg_position": 8,
+        "avg_position": 8.1,
         "top_page": "/en/cost/kalpa",
         "blog_ranks": false,
         "structured_page": {
           "page": "/en/cost/kalpa",
           "family": "cost",
-          "position": 8
+          "position": 8.1
         },
         "autocomplete": {
           "confirmed": true,
@@ -431,15 +402,15 @@
       },
       {
         "query": "jaisalmer ghumne mein kitna kharcha aata hai",
-        "impressions": 169,
+        "impressions": 176,
         "clicks": 1,
-        "avg_position": 4.5,
+        "avg_position": 4.3,
         "top_page": "/hi/cost/jaisalmer",
         "blog_ranks": false,
         "structured_page": {
           "page": "/hi/cost/jaisalmer",
           "family": "cost",
-          "position": 4.5
+          "position": 4.3
         },
         "autocomplete": {
           "confirmed": true,
@@ -452,8 +423,90 @@
         }
       },
       {
-        "query": "jaisalmer ghumne mein kitna kharcha aaega",
+        "query": "haflong trip cost",
+        "impressions": 174,
+        "clicks": 3,
+        "avg_position": 3.9,
+        "top_page": "/en/cost/haflong",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/cost/haflong",
+          "family": "cost",
+          "position": 4
+        },
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "haflong trip cost",
+            "how much andaman trip cost",
+            "havelock island trip cost",
+            "honolulu trip cost",
+            "gulmarg trip cost from delhi"
+          ]
+        }
+      },
+      {
+        "query": "gandikota ghumne ka kharcha",
         "impressions": 168,
+        "clicks": 5,
+        "avg_position": 1.7,
+        "top_page": "/hi/cost/gandikota",
+        "blog_ranks": true,
+        "structured_page": {
+          "page": "/hi/cost/gandikota",
+          "family": "cost",
+          "position": 1.5
+        }
+      },
+      {
+        "query": "kedarnath jane me kitna kharcha aata hai",
+        "impressions": 166,
+        "clicks": 0,
+        "avg_position": 9.1,
+        "top_page": "/hi/cost/kedarnath",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/kedarnath",
+          "family": "cost",
+          "position": 9.1
+        },
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "kedarnath jane me kitna kharcha aata hai",
+            "kedarnath jane me kitna kharcha aata hai bihar se",
+            "kedarnath temple jane me kitna kharcha aata hai",
+            "kedarnath jane me total kitna kharcha aata hai",
+            "kedarnath jane me kul kitna kharcha aata hai"
+          ]
+        }
+      },
+      {
+        "query": "landour trip cost",
+        "impressions": 163,
+        "clicks": 2,
+        "avg_position": 9,
+        "top_page": "/en/cost/landour",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/cost/landour",
+          "family": "cost",
+          "position": 9
+        },
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "landour trip cost for 3 days",
+            "landour trip cost",
+            "landour trip cost for 2 days",
+            "landour trip cost for couple",
+            "landour trip cost from delhi"
+          ]
+        }
+      },
+      {
+        "query": "jaisalmer ghumne mein kitna kharcha aaega",
+        "impressions": 161,
         "clicks": 0,
         "avg_position": 5.8,
         "top_page": "/hi/cost/jaisalmer",
@@ -475,31 +528,8 @@
         }
       },
       {
-        "query": "landour trip cost",
-        "impressions": 154,
-        "clicks": 2,
-        "avg_position": 9.3,
-        "top_page": "/en/cost/landour",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/cost/landour",
-          "family": "cost",
-          "position": 9.3
-        },
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "landour trip cost for 3 days",
-            "landour trip cost",
-            "landour trip cost for 2 days",
-            "landour trip cost for couple",
-            "landour trip cost from delhi"
-          ]
-        }
-      },
-      {
         "query": "jaisalmer kharcha kitna aata hai",
-        "impressions": 154,
+        "impressions": 159,
         "clicks": 0,
         "avg_position": 4.5,
         "top_page": "/hi/cost/jaisalmer",
@@ -521,206 +551,132 @@
         }
       },
       {
-        "query": "gandikota ghumne ka kharcha",
-        "impressions": 150,
-        "clicks": 4,
-        "avg_position": 1.5,
-        "top_page": "/hi/cost/gandikota",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/gandikota",
-          "family": "cost",
-          "position": 1.5
-        },
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "gandikota ghumne ka kharcha"
-          ]
-        }
-      },
-      {
-        "query": "kedarnath jane me kitna kharcha aata hai",
-        "impressions": 142,
-        "clicks": 0,
-        "avg_position": 9,
-        "top_page": "/hi/cost/kedarnath",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/kedarnath",
-          "family": "cost",
-          "position": 9
-        },
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "kedarnath jane me kitna kharcha aata hai",
-            "kedarnath jane me kitna kharcha aata hai bihar se",
-            "kedarnath temple jane me kitna kharcha aata hai",
-            "kedarnath jane me total kitna kharcha aata hai",
-            "kedarnath jane me kul kitna kharcha aata hai"
-          ]
-        }
-      },
-      {
-        "query": "manali ka kharcha kitna aata hai",
-        "impressions": 130,
-        "clicks": 0,
-        "avg_position": 9,
-        "top_page": "/hi/cost/manali",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/manali",
-          "family": "cost",
-          "position": 9
-        }
-      },
-      {
-        "query": "dzukou valley budget",
-        "impressions": 127,
-        "clicks": 1,
-        "avg_position": 3.6,
-        "top_page": "/en/cost/dzukou-valley",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/cost/dzukou-valley",
-          "family": "cost",
-          "position": 3.6
-        }
-      },
-      {
         "query": "puri jane me kitna kharcha aata hai",
-        "impressions": 125,
+        "impressions": 147,
         "clicks": 2,
-        "avg_position": 2.7,
+        "avg_position": 2.6,
         "top_page": "/hi/cost/puri",
         "blog_ranks": false,
         "structured_page": {
           "page": "/hi/cost/puri",
           "family": "cost",
-          "position": 2.7
+          "position": 2.6
+        },
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "puri jane me kitna kharcha aata hai",
+            "jagannath puri jane me kitna kharcha aata hai",
+            "ranchi se puri jane me kitna kharcha aata hai",
+            "raipur se puri jane me kitna kharcha aata hai",
+            "delhi se jagannath puri jane me kitna kharcha aata hai"
+          ]
+        }
+      },
+      {
+        "query": "dzukou valley budget",
+        "impressions": 137,
+        "clicks": 1,
+        "avg_position": 3.4,
+        "top_page": "/en/cost/dzukou-valley",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/cost/dzukou-valley",
+          "family": "cost",
+          "position": 3.4
+        },
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "dzukou valley budget",
+            "dzukou valley budget from dimapur",
+            "dzukou valley budget from guwahati",
+            "dzukou valley budget from assam",
+            "dzukou valley trek budget"
+          ]
         }
       },
       {
         "query": "gandikota budget",
-        "impressions": 121,
-        "clicks": 0,
-        "avg_position": 7.4,
+        "impressions": 136,
+        "clicks": 1,
+        "avg_position": 7.2,
         "top_page": "/en/destination/gandikota",
         "blog_ranks": false,
         "structured_page": {
-          "page": "/hi/cost/gandikota",
+          "page": "/en/cost/gandikota",
           "family": "cost",
-          "position": 7.1
+          "position": 1.5
         }
       },
       {
-        "query": "jaisalmer jaane mein kitna kharcha lagta hai",
-        "impressions": 118,
-        "clicks": 1,
-        "avg_position": 5.3,
-        "top_page": "/hi/cost/jaisalmer",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/jaisalmer",
-          "family": "cost",
-          "position": 5.3
-        }
-      },
-      {
-        "query": "जैसलमेर का खर्चा कितना है",
-        "impressions": 111,
-        "clicks": 1,
-        "avg_position": 4.3,
-        "top_page": "/hi/cost/jaisalmer",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/jaisalmer",
-          "family": "cost",
-          "position": 4.3
-        }
-      },
-      {
-        "query": "mussoorie budget trip",
-        "impressions": 111,
+        "query": "manali ka kharcha kitna aata hai",
+        "impressions": 131,
         "clicks": 0,
-        "avg_position": 10.4,
-        "top_page": "/hi/cost/mussoorie",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/mussoorie",
-          "family": "cost",
-          "position": 10.4
-        }
-      },
-      {
-        "query": "munsiyari trip cost",
-        "impressions": 110,
-        "clicks": 1,
-        "avg_position": 8.1,
-        "top_page": "/en/cost/munsiyari",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/cost/munsiyari",
-          "family": "cost",
-          "position": 8.1
-        }
-      },
-      {
-        "query": "mumbai jane ka kharcha",
-        "impressions": 109,
-        "clicks": 2,
-        "avg_position": 4,
-        "top_page": "/hi/cost/mumbai",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/mumbai",
-          "family": "cost",
-          "position": 4
-        }
-      },
-      {
-        "query": "jaisalmer ka kharcha",
-        "impressions": 107,
-        "clicks": 2,
-        "avg_position": 6,
-        "top_page": "/hi/cost/jaisalmer",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/jaisalmer",
-          "family": "cost",
-          "position": 6
-        }
-      },
-      {
-        "query": "manali jane me kitna kharcha aayega",
-        "impressions": 106,
-        "clicks": 0,
-        "avg_position": 8.7,
+        "avg_position": 9,
         "top_page": "/hi/cost/manali",
         "blog_ranks": false,
         "structured_page": {
           "page": "/hi/cost/manali",
           "family": "cost",
-          "position": 8.7
+          "position": 9
         }
       },
       {
         "query": "netarhat trip budget for 2 days",
-        "impressions": 106,
-        "clicks": 0,
+        "impressions": 125,
+        "clicks": 1,
         "avg_position": 5.4,
         "top_page": "/en/cost/netarhat",
         "blog_ranks": false,
         "structured_page": {
           "page": "/en/cost/netarhat",
           "family": "cost",
-          "position": 5.4
+          "position": 5.5
+        }
+      },
+      {
+        "query": "jaisalmer jaane mein kitna kharcha lagta hai",
+        "impressions": 117,
+        "clicks": 1,
+        "avg_position": 5.2,
+        "top_page": "/hi/cost/jaisalmer",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/jaisalmer",
+          "family": "cost",
+          "position": 5.2
+        }
+      },
+      {
+        "query": "जैसलमेर का खर्चा कितना है",
+        "impressions": 117,
+        "clicks": 1,
+        "avg_position": 4.2,
+        "top_page": "/hi/cost/jaisalmer",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/jaisalmer",
+          "family": "cost",
+          "position": 4.2
+        }
+      },
+      {
+        "query": "mumbai jane ka kharcha",
+        "impressions": 116,
+        "clicks": 2,
+        "avg_position": 4.1,
+        "top_page": "/hi/cost/mumbai",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/mumbai",
+          "family": "cost",
+          "position": 4.1
         }
       },
       {
         "query": "manali ghumne me kitna kharcha aayega",
-        "impressions": 105,
+        "impressions": 114,
         "clicks": 0,
         "avg_position": 9.3,
         "top_page": "/hi/cost/manali",
@@ -732,34 +688,8 @@
         }
       },
       {
-        "query": "manali jane ka kharcha kitna hai",
-        "impressions": 105,
-        "clicks": 0,
-        "avg_position": 9.2,
-        "top_page": "/hi/cost/manali",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/manali",
-          "family": "cost",
-          "position": 9.2
-        }
-      },
-      {
-        "query": "mussoorie trip cost",
-        "impressions": 105,
-        "clicks": 0,
-        "avg_position": 9.2,
-        "top_page": "/hi/cost/mussoorie",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/mussoorie",
-          "family": "cost",
-          "position": 9
-        }
-      },
-      {
         "query": "nainital jane ka kharcha",
-        "impressions": 103,
+        "impressions": 111,
         "clicks": 1,
         "avg_position": 4.9,
         "top_page": "/hi/cost/nainital",
@@ -771,55 +701,94 @@
         }
       },
       {
-        "query": "jaisalmer jaane ka kharcha",
-        "impressions": 100,
+        "query": "mussoorie budget trip",
+        "impressions": 109,
         "clicks": 0,
-        "avg_position": 4.8,
+        "avg_position": 10.3,
+        "top_page": "/hi/cost/mussoorie",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/mussoorie",
+          "family": "cost",
+          "position": 10.3
+        }
+      },
+      {
+        "query": "munsiyari trip cost",
+        "impressions": 107,
+        "clicks": 1,
+        "avg_position": 8.1,
+        "top_page": "/en/cost/munsiyari",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/cost/munsiyari",
+          "family": "cost",
+          "position": 8.1
+        }
+      },
+      {
+        "query": "jaisalmer jaane ka kharcha",
+        "impressions": 107,
+        "clicks": 0,
+        "avg_position": 4.7,
         "top_page": "/hi/cost/jaisalmer",
         "blog_ranks": false,
         "structured_page": {
           "page": "/hi/cost/jaisalmer",
           "family": "cost",
-          "position": 4.8
+          "position": 4.7
+        }
+      },
+      {
+        "query": "jaisalmer ka kharcha",
+        "impressions": 105,
+        "clicks": 2,
+        "avg_position": 6,
+        "top_page": "/hi/cost/jaisalmer",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/jaisalmer",
+          "family": "cost",
+          "position": 6
         }
       },
       {
         "query": "darjeeling trip cost",
-        "impressions": 96,
+        "impressions": 105,
         "clicks": 0,
         "avg_position": 9.6,
         "top_page": "/en/blog/darjeeling-ghumne-ka-kharcha",
         "blog_ranks": true
       },
       {
-        "query": "jaisalmer ka kharcha kitna hai",
-        "impressions": 95,
+        "query": "kalpa budget",
+        "impressions": 102,
         "clicks": 0,
-        "avg_position": 5.3,
-        "top_page": "/hi/cost/jaisalmer",
+        "avg_position": 4.3,
+        "top_page": "/en/cost/kalpa",
         "blog_ranks": false,
         "structured_page": {
-          "page": "/hi/cost/jaisalmer",
+          "page": "/en/cost/kalpa",
           "family": "cost",
-          "position": 5.3
+          "position": 4.3
         }
       },
       {
-        "query": "landour budget trip",
-        "impressions": 95,
+        "query": "mussoorie trip cost",
+        "impressions": 102,
         "clicks": 0,
-        "avg_position": 8.7,
-        "top_page": "/en/cost/landour",
+        "avg_position": 9.5,
+        "top_page": "/hi/cost/mussoorie",
         "blog_ranks": false,
         "structured_page": {
-          "page": "/en/cost/landour",
+          "page": "/hi/cost/mussoorie",
           "family": "cost",
-          "position": 8.7
+          "position": 9
         }
       },
       {
-        "query": "manali ghumne me kitna kharcha aata hai",
-        "impressions": 95,
+        "query": "manali jane me kitna kharcha aayega",
+        "impressions": 101,
         "clicks": 0,
         "avg_position": 8.6,
         "top_page": "/hi/cost/manali",
@@ -831,75 +800,23 @@
         }
       },
       {
-        "query": "jaisalmer trip budget",
-        "impressions": 94,
-        "clicks": 0,
-        "avg_position": 12.3,
-        "top_page": "/hi/cost/jaisalmer",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/jaisalmer",
-          "family": "cost",
-          "position": 10.7
-        }
-      },
-      {
-        "query": "jaisalmer trip cost for 3 days",
-        "impressions": 92,
-        "clicks": 0,
-        "avg_position": 9.6,
-        "top_page": "/hi/cost/jaisalmer",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/jaisalmer",
-          "family": "cost",
-          "position": 9.6
-        }
-      },
-      {
-        "query": "ayodhya jane me kitna kharcha aata hai",
-        "impressions": 91,
-        "clicks": 1,
-        "avg_position": 5.2,
-        "top_page": "/hi/cost/ayodhya",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/ayodhya",
-          "family": "cost",
-          "position": 5.2
-        }
-      },
-      {
         "query": "kalpa trip cost",
-        "impressions": 88,
-        "clicks": 1,
-        "avg_position": 7.6,
+        "impressions": 100,
+        "clicks": 2,
+        "avg_position": 8,
         "top_page": "/en/cost/kalpa",
         "blog_ranks": false,
         "structured_page": {
           "page": "/en/cost/kalpa",
           "family": "cost",
-          "position": 7.6
+          "position": 8
         }
       },
       {
-        "query": "mussoorie trip budget",
-        "impressions": 88,
+        "query": "manali ghumne me kitna kharcha aata hai",
+        "impressions": 100,
         "clicks": 0,
-        "avg_position": 9.9,
-        "top_page": "/hi/cost/mussoorie",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/hi/cost/mussoorie",
-          "family": "cost",
-          "position": 9.5
-        }
-      },
-      {
-        "query": "manali jane me kitna kharcha aata hai",
-        "impressions": 85,
-        "clicks": 0,
-        "avg_position": 8.6,
+        "avg_position": 8.7,
         "top_page": "/hi/cost/manali",
         "blog_ranks": false,
         "structured_page": {
@@ -909,64 +826,150 @@
         }
       },
       {
-        "query": "jaisalmer jaane mein kitna kharcha aaega",
-        "impressions": 84,
+        "query": "nainital jane me kitna kharcha aata hai",
+        "impressions": 99,
+        "clicks": 5,
+        "avg_position": 2.9,
+        "top_page": "/hi/cost/nainital",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/nainital",
+          "family": "cost",
+          "position": 2.9
+        }
+      },
+      {
+        "query": "jaisalmer ka kharcha kitna hai",
+        "impressions": 98,
         "clicks": 0,
-        "avg_position": 4.5,
+        "avg_position": 5.3,
         "top_page": "/hi/cost/jaisalmer",
         "blog_ranks": false,
         "structured_page": {
           "page": "/hi/cost/jaisalmer",
           "family": "cost",
-          "position": 4.5
+          "position": 5.3
         }
       },
       {
-        "query": "kalpa budget",
-        "impressions": 84,
+        "query": "nainital ghumne mein kitna kharcha aaega",
+        "impressions": 98,
         "clicks": 0,
-        "avg_position": 4.6,
-        "top_page": "/en/cost/kalpa",
+        "avg_position": 6.7,
+        "top_page": "/hi/cost/nainital",
         "blog_ranks": false,
         "structured_page": {
-          "page": "/en/cost/kalpa",
+          "page": "/hi/cost/nainital",
           "family": "cost",
-          "position": 4.6
+          "position": 6.4
         }
       },
       {
-        "query": "dzukou valley trip cost",
-        "impressions": 83,
+        "query": "landour budget trip",
+        "impressions": 97,
         "clicks": 0,
-        "avg_position": 15.3,
-        "top_page": "/en/cost/dzukou-valley",
+        "avg_position": 8.6,
+        "top_page": "/en/cost/landour",
         "blog_ranks": false,
         "structured_page": {
-          "page": "/en/cost/dzukou-valley",
+          "page": "/en/cost/landour",
           "family": "cost",
-          "position": 13
+          "position": 8.6
         }
       },
       {
-        "query": "mussoorie trip cost for 5 days",
-        "impressions": 83,
+        "query": "munsiyari budget",
+        "impressions": 96,
         "clicks": 0,
-        "avg_position": 9.2,
-        "top_page": "/hi/cost/mussoorie",
+        "avg_position": 6.3,
+        "top_page": "/en/cost/munsiyari",
         "blog_ranks": false,
         "structured_page": {
-          "page": "/hi/cost/mussoorie",
+          "page": "/en/cost/munsiyari",
           "family": "cost",
-          "position": 9.2
+          "position": 6.3
+        }
+      },
+      {
+        "query": "shimla ghumne ka kharcha",
+        "impressions": 96,
+        "clicks": 0,
+        "avg_position": 5.4,
+        "top_page": "/hi/cost/shimla",
+        "blog_ranks": true,
+        "structured_page": {
+          "page": "/hi/cost/shimla",
+          "family": "cost",
+          "position": 5.2
+        }
+      },
+      {
+        "query": "manali jane ka kharcha kitna hai",
+        "impressions": 93,
+        "clicks": 0,
+        "avg_position": 9.1,
+        "top_page": "/hi/cost/manali",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/manali",
+          "family": "cost",
+          "position": 9.1
+        }
+      },
+      {
+        "query": "darjeeling me kitna kharcha aata hai",
+        "impressions": 92,
+        "clicks": 0,
+        "avg_position": 5.4,
+        "top_page": "/en/blog/darjeeling-ghumne-ka-kharcha",
+        "blog_ranks": true
+      },
+      {
+        "query": "manali jane me kitna kharcha aata hai",
+        "impressions": 90,
+        "clicks": 0,
+        "avg_position": 8.7,
+        "top_page": "/hi/cost/manali",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/manali",
+          "family": "cost",
+          "position": 8.8
+        }
+      },
+      {
+        "query": "jaisalmer trip cost for 3 days",
+        "impressions": 89,
+        "clicks": 0,
+        "avg_position": 9.4,
+        "top_page": "/hi/cost/jaisalmer",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/jaisalmer",
+          "family": "cost",
+          "position": 9.4
+        }
+      },
+      {
+        "query": "ayodhya jane me kitna kharcha aata hai",
+        "impressions": 88,
+        "clicks": 1,
+        "avg_position": 5,
+        "top_page": "/hi/cost/ayodhya",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/hi/cost/ayodhya",
+          "family": "cost",
+          "position": 5
         }
       }
     ],
     "distance_difficulty": [
       {
         "query": "gandikota distance",
-        "impressions": 2659,
+        "impressions": 3223,
         "clicks": 0,
-        "avg_position": 7.2,
+        "avg_position": 7.3,
         "top_page": "/en/destination/gandikota",
         "blog_ranks": false,
         "structured_page": {
@@ -977,22 +980,22 @@
       },
       {
         "query": "girnar 10,000 steps",
-        "impressions": 1758,
-        "clicks": 23,
-        "avg_position": 4.2,
+        "impressions": 1777,
+        "clicks": 27,
+        "avg_position": 4,
         "top_page": "/en/treks/girnar-trek",
         "blog_ranks": false,
         "structured_page": {
           "page": "/en/treks/girnar-trek",
           "family": "treks",
-          "position": 4.2
+          "position": 4
         }
       },
       {
         "query": "kamadgiri parikrama distance",
-        "impressions": 1036,
-        "clicks": 5,
-        "avg_position": 5.4,
+        "impressions": 1029,
+        "clicks": 6,
+        "avg_position": 5.5,
         "top_page": "/en/pilgrimage/chitrakoot-parikrama",
         "blog_ranks": true,
         "structured_page": {
@@ -1003,59 +1006,67 @@
       },
       {
         "query": "chitrakoot parikrama distance",
-        "impressions": 925,
-        "clicks": 4,
-        "avg_position": 5.2,
+        "impressions": 899,
+        "clicks": 5,
+        "avg_position": 5,
         "top_page": "/en/pilgrimage/chitrakoot-parikrama",
         "blog_ranks": false,
         "structured_page": {
           "page": "/en/pilgrimage/chitrakoot-parikrama",
           "family": "pilgrimage",
-          "position": 5.2
+          "position": 5
         }
       },
       {
         "query": "ajmer to taragarh distance",
-        "impressions": 800,
+        "impressions": 861,
         "clicks": 1,
-        "avg_position": 5.2,
+        "avg_position": 5.1,
         "top_page": "/en/blog/taragarh-fort-trek-distance-ajmer",
         "blog_ranks": true,
         "structured_page": {
           "page": "/en/treks/taragarh-fort-trek",
           "family": "treks",
-          "position": 10.6
-        }
-      },
-      {
-        "query": "girnar 10,000 steps in km",
-        "impressions": 717,
-        "clicks": 34,
-        "avg_position": 1.8,
-        "top_page": "/en/treks/girnar-trek",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/treks/girnar-trek",
-          "family": "treks",
-          "position": 1.8
+          "position": 10.4
         }
       },
       {
         "query": "girnar trek",
-        "impressions": 689,
+        "impressions": 733,
         "clicks": 1,
-        "avg_position": 8.3,
+        "avg_position": 8.4,
         "top_page": "/en/treks/girnar-trek",
         "blog_ranks": false,
         "structured_page": {
           "page": "/en/treks/girnar-trek",
           "family": "treks",
-          "position": 8.3
+          "position": 8.4
+        }
+      },
+      {
+        "query": "khaliya top height",
+        "impressions": 724,
+        "clicks": 1,
+        "avg_position": 7.9,
+        "top_page": "/en/blog/khaliya-top-trek-distance-height-and-time",
+        "blog_ranks": true
+      },
+      {
+        "query": "vaishno devi yatra distance by foot from katra",
+        "impressions": 711,
+        "clicks": 3,
+        "avg_position": 4.6,
+        "top_page": "/en/blog/vaishno-devi-yatra-distance-how-far-is-it",
+        "blog_ranks": true,
+        "structured_page": {
+          "page": "/en/pilgrimage/vaishno-devi",
+          "family": "pilgrimage",
+          "position": 6.5
         }
       },
       {
         "query": "kamadgiri parikrama",
-        "impressions": 688,
+        "impressions": 704,
         "clicks": 5,
         "avg_position": 9,
         "top_page": "/en/pilgrimage/chitrakoot-parikrama",
@@ -1067,21 +1078,21 @@
         }
       },
       {
-        "query": "vaishno devi yatra distance by foot from katra",
-        "impressions": 610,
-        "clicks": 2,
-        "avg_position": 4.5,
-        "top_page": "/en/blog/vaishno-devi-yatra-distance-how-far-is-it",
-        "blog_ranks": true,
+        "query": "girnar 10,000 steps in km",
+        "impressions": 661,
+        "clicks": 31,
+        "avg_position": 1.7,
+        "top_page": "/en/treks/girnar-trek",
+        "blog_ranks": false,
         "structured_page": {
-          "page": "/en/pilgrimage/vaishno-devi",
-          "family": "pilgrimage",
-          "position": 6.5
+          "page": "/en/treks/girnar-trek",
+          "family": "treks",
+          "position": 1.7
         }
       },
       {
         "query": "tawang to bumla pass distance",
-        "impressions": 577,
+        "impressions": 632,
         "clicks": 1,
         "avg_position": 9.8,
         "top_page": "/en/treks/tawang-bumla-pass-trek",
@@ -1094,20 +1105,41 @@
       },
       {
         "query": "ajmer dargah to taragarh distance",
-        "impressions": 555,
+        "impressions": 574,
         "clicks": 1,
-        "avg_position": 4.9,
+        "avg_position": 4.8,
         "top_page": "/en/blog/taragarh-fort-trek-distance-ajmer",
         "blog_ranks": true,
         "structured_page": {
           "page": "/en/treks/taragarh-fort-trek",
           "family": "treks",
-          "position": 3.8
+          "position": 2.3
         }
       },
       {
+        "query": "girnar trek distance",
+        "impressions": 568,
+        "clicks": 18,
+        "avg_position": 1.9,
+        "top_page": "/en/treks/girnar-trek",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/treks/girnar-trek",
+          "family": "treks",
+          "position": 1.8
+        }
+      },
+      {
+        "query": "khaliya top trek distance",
+        "impressions": 558,
+        "clicks": 0,
+        "avg_position": 10.2,
+        "top_page": "/en/blog/khaliya-top-trek-distance-height-and-time",
+        "blog_ranks": true
+      },
+      {
         "query": "chitrakoot parikrama",
-        "impressions": 543,
+        "impressions": 542,
         "clicks": 2,
         "avg_position": 8.1,
         "top_page": "/en/pilgrimage/chitrakoot-parikrama",
@@ -1119,21 +1151,8 @@
         }
       },
       {
-        "query": "girnar trek distance",
-        "impressions": 535,
-        "clicks": 16,
-        "avg_position": 2.1,
-        "top_page": "/en/treks/girnar-trek",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/treks/girnar-trek",
-          "family": "treks",
-          "position": 2
-        }
-      },
-      {
         "query": "girnar steps",
-        "impressions": 494,
+        "impressions": 508,
         "clicks": 0,
         "avg_position": 10.5,
         "top_page": "/en/treks/girnar-trek",
@@ -1145,50 +1164,47 @@
         }
       },
       {
-        "query": "khaliya top trek distance",
-        "impressions": 481,
+        "query": "pavagadh steps",
+        "impressions": 465,
         "clicks": 0,
-        "avg_position": 10.6,
-        "top_page": "/en/blog/khaliya-top-trek-distance-height-and-time",
-        "blog_ranks": true
-      },
-      {
-        "query": "khaliya top height",
-        "impressions": 480,
-        "clicks": 1,
-        "avg_position": 7.7,
-        "top_page": "/en/blog/khaliya-top-trek-distance-height-and-time",
-        "blog_ranks": true
+        "avg_position": 9.5,
+        "top_page": "/en/treks/pavagadh-summit-trek",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/treks/pavagadh-summit-trek",
+          "family": "treks",
+          "position": 9.5
+        }
       },
       {
         "query": "girnar steps in km",
-        "impressions": 447,
-        "clicks": 3,
-        "avg_position": 3,
+        "impressions": 451,
+        "clicks": 4,
+        "avg_position": 2.5,
         "top_page": "/en/treks/girnar-trek",
         "blog_ranks": false,
         "structured_page": {
           "page": "/en/treks/girnar-trek",
           "family": "treks",
-          "position": 3
+          "position": 2.5
         }
       },
       {
         "query": "vaishno devi yatra distance by foot",
-        "impressions": 382,
-        "clicks": 2,
-        "avg_position": 5.3,
+        "impressions": 440,
+        "clicks": 3,
+        "avg_position": 5.5,
         "top_page": "/en/blog/vaishno-devi-yatra-distance-how-far-is-it",
         "blog_ranks": true,
         "structured_page": {
           "page": "/en/pilgrimage/vaishno-devi",
           "family": "pilgrimage",
-          "position": 6
+          "position": 6.7
         }
       },
       {
         "query": "vaishno devi yatra distance",
-        "impressions": 362,
+        "impressions": 431,
         "clicks": 0,
         "avg_position": 9.9,
         "top_page": "/en/blog/vaishno-devi-yatra-distance-how-far-is-it",
@@ -1196,22 +1212,22 @@
       },
       {
         "query": "taragarh ajmer height in km",
-        "impressions": 347,
+        "impressions": 332,
         "clicks": 1,
-        "avg_position": 8.5,
+        "avg_position": 8.6,
         "top_page": "/en/treks/taragarh-fort-trek",
         "blog_ranks": true,
         "structured_page": {
           "page": "/en/treks/taragarh-fort-trek",
           "family": "treks",
-          "position": 8.4
+          "position": 8.5
         }
       },
       {
         "query": "sonmarg to gurez valley distance",
-        "impressions": 312,
+        "impressions": 280,
         "clicks": 0,
-        "avg_position": 10.4,
+        "avg_position": 10.3,
         "top_page": "/en/vs/gurez-valley-vs-sonamarg",
         "blog_ranks": false,
         "autocomplete": {
@@ -1226,8 +1242,21 @@
         }
       },
       {
+        "query": "girnar trek time",
+        "impressions": 241,
+        "clicks": 0,
+        "avg_position": 7.4,
+        "top_page": "/en/treks/girnar-trek",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/treks/girnar-trek",
+          "family": "treks",
+          "position": 7.1
+        }
+      },
+      {
         "query": "charan paduka to ardhkuwari distance",
-        "impressions": 253,
+        "impressions": 237,
         "clicks": 0,
         "avg_position": 8.6,
         "top_page": "/en/pilgrimage/vaishno-devi",
@@ -1239,62 +1268,10 @@
         }
       },
       {
-        "query": "girnar trek time",
-        "impressions": 241,
-        "clicks": 0,
-        "avg_position": 7.6,
-        "top_page": "/en/treks/girnar-trek",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/treks/girnar-trek",
-          "family": "treks",
-          "position": 7.3
-        }
-      },
-      {
-        "query": "ahobilam trek distance",
-        "impressions": 236,
-        "clicks": 1,
-        "avg_position": 11.8,
-        "top_page": "/en/treks/ahobilam-nava-narasimha",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/treks/ahobilam-nava-narasimha",
-          "family": "treks",
-          "position": 10.8
-        }
-      },
-      {
-        "query": "ajmer dargah to taragarh walking distance",
-        "impressions": 221,
-        "clicks": 4,
-        "avg_position": 4.5,
-        "top_page": "/en/blog/taragarh-fort-trek-distance-ajmer",
-        "blog_ranks": true,
-        "structured_page": {
-          "page": "/en/treks/taragarh-fort-trek",
-          "family": "treks",
-          "position": 7.8
-        }
-      },
-      {
-        "query": "girnar km distance",
-        "impressions": 202,
-        "clicks": 0,
-        "avg_position": 7.3,
-        "top_page": "/en/treks/girnar-trek",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/treks/girnar-trek",
-          "family": "treks",
-          "position": 7.3
-        }
-      },
-      {
         "query": "shikharji trek distance",
-        "impressions": 200,
+        "impressions": 231,
         "clicks": 0,
-        "avg_position": 6.9,
+        "avg_position": 6.7,
         "top_page": "/en/blog/shikharji-height-and-parikrama-distance",
         "blog_ranks": true,
         "structured_page": {
@@ -1304,52 +1281,94 @@
         }
       },
       {
-        "query": "gurez valley to sonmarg distance",
-        "impressions": 191,
-        "clicks": 0,
-        "avg_position": 10.4,
-        "top_page": "/en/vs/gurez-valley-vs-sonamarg",
+        "query": "ahobilam trek distance",
+        "impressions": 229,
+        "clicks": 1,
+        "avg_position": 11.6,
+        "top_page": "/en/treks/ahobilam-nava-narasimha",
         "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "gurez valley to sonmarg distance",
-            "gurez valley to sonmarg distance by road",
-            "gurez valley to sonamarg distance",
-            "how far is sonmarg from srinagar",
-            "distance between sonmarg and pahalgam"
-          ]
-        }
-      },
-      {
-        "query": "himkoti to bhawan distance",
-        "impressions": 187,
-        "clicks": 0,
-        "avg_position": 8.7,
-        "top_page": "/en/pilgrimage/vaishno-devi",
-        "blog_ranks": true,
         "structured_page": {
-          "page": "/en/pilgrimage/vaishno-devi",
-          "family": "pilgrimage",
-          "position": 8.7
+          "page": "/en/treks/ahobilam-nava-narasimha",
+          "family": "treks",
+          "position": 10.5
         }
       },
       {
-        "query": "girnar distance in km",
-        "impressions": 179,
+        "query": "girnar km distance",
+        "impressions": 216,
         "clicks": 0,
-        "avg_position": 7.5,
+        "avg_position": 7.4,
         "top_page": "/en/treks/girnar-trek",
         "blog_ranks": false,
         "structured_page": {
           "page": "/en/treks/girnar-trek",
           "family": "treks",
-          "position": 7.5
+          "position": 7.4
+        }
+      },
+      {
+        "query": "himkoti to bhawan distance",
+        "impressions": 214,
+        "clicks": 0,
+        "avg_position": 8.8,
+        "top_page": "/en/pilgrimage/vaishno-devi",
+        "blog_ranks": true,
+        "structured_page": {
+          "page": "/en/pilgrimage/vaishno-devi",
+          "family": "pilgrimage",
+          "position": 8.8
+        }
+      },
+      {
+        "query": "ajmer dargah to taragarh walking distance",
+        "impressions": 207,
+        "clicks": 4,
+        "avg_position": 4,
+        "top_page": "/en/blog/taragarh-fort-trek-distance-ajmer",
+        "blog_ranks": true,
+        "structured_page": {
+          "page": "/en/treks/taragarh-fort-trek",
+          "family": "treks",
+          "position": 7.6
+        }
+      },
+      {
+        "query": "girnar distance in km",
+        "impressions": 191,
+        "clicks": 0,
+        "avg_position": 7.4,
+        "top_page": "/en/treks/girnar-trek",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/treks/girnar-trek",
+          "family": "treks",
+          "position": 7.4
+        }
+      },
+      {
+        "query": "khaliya top trek",
+        "impressions": 191,
+        "clicks": 0,
+        "avg_position": 22,
+        "top_page": "/en/treks/khaliya-top-trek",
+        "blog_ranks": true
+      },
+      {
+        "query": "kamadgiri parikrama chitrakoot",
+        "impressions": 186,
+        "clicks": 1,
+        "avg_position": 8.1,
+        "top_page": "/en/pilgrimage/chitrakoot-parikrama",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/pilgrimage/chitrakoot-parikrama",
+          "family": "pilgrimage",
+          "position": 8.1
         }
       },
       {
         "query": "valparai to vagamon distance",
-        "impressions": 178,
+        "impressions": 184,
         "clicks": 0,
         "avg_position": 10,
         "top_page": "/en/vs/valparai-vs-vagamon",
@@ -1367,43 +1386,22 @@
       },
       {
         "query": "girnar 10000 steps in km",
-        "impressions": 177,
+        "impressions": 180,
         "clicks": 5,
-        "avg_position": 1.7,
+        "avg_position": 1.6,
         "top_page": "/en/treks/girnar-trek",
         "blog_ranks": false,
         "structured_page": {
           "page": "/en/treks/girnar-trek",
           "family": "treks",
-          "position": 1.7
-        }
-      },
-      {
-        "query": "shikharji height",
-        "impressions": 176,
-        "clicks": 0,
-        "avg_position": 6.4,
-        "top_page": "/en/blog/shikharji-height-and-parikrama-distance",
-        "blog_ranks": true
-      },
-      {
-        "query": "kamadgiri parikrama chitrakoot",
-        "impressions": 174,
-        "clicks": 1,
-        "avg_position": 7.9,
-        "top_page": "/en/pilgrimage/chitrakoot-parikrama",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/pilgrimage/chitrakoot-parikrama",
-          "family": "pilgrimage",
-          "position": 7.9
+          "position": 1.6
         }
       },
       {
         "query": "places to visit near agra within 500 kms",
-        "impressions": 172,
+        "impressions": 176,
         "clicks": 4,
-        "avg_position": 5.2,
+        "avg_position": 5.3,
         "top_page": "/en/weekend-from-agra",
         "blog_ranks": false,
         "autocomplete": {
@@ -1418,68 +1416,273 @@
         }
       },
       {
+        "query": "gurez valley to sonmarg distance",
+        "impressions": 175,
+        "clicks": 0,
+        "avg_position": 10.4,
+        "top_page": "/en/vs/gurez-valley-vs-sonamarg",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "gurez valley to sonmarg distance",
+            "gurez valley to sonmarg distance by road",
+            "gurez valley to sonamarg distance",
+            "how far is sonmarg from srinagar",
+            "distance between sonmarg and pahalgam"
+          ]
+        }
+      },
+      {
+        "query": "shikharji height",
+        "impressions": 175,
+        "clicks": 0,
+        "avg_position": 6,
+        "top_page": "/en/blog/shikharji-height-and-parikrama-distance",
+        "blog_ranks": true
+      },
+      {
         "query": "taragarh distance",
-        "impressions": 166,
+        "impressions": 169,
         "clicks": 1,
-        "avg_position": 6.3,
+        "avg_position": 6.1,
         "top_page": "/en/blog/taragarh-fort-trek-distance-ajmer",
         "blog_ranks": true,
         "structured_page": {
           "page": "/en/treks/taragarh-fort-trek",
           "family": "treks",
-          "position": 7
+          "position": 6.7
+        }
+      },
+      {
+        "query": "palitana steps in km",
+        "impressions": 167,
+        "clicks": 0,
+        "avg_position": 8.8,
+        "top_page": "/en/pilgrimage/shatrunjaya-palitana",
+        "blog_ranks": true,
+        "structured_page": {
+          "page": "/en/pilgrimage/shatrunjaya-palitana",
+          "family": "pilgrimage",
+          "position": 8.7
         }
       },
       {
         "query": "edakkal caves trek distance",
-        "impressions": 158,
+        "impressions": 166,
         "clicks": 0,
-        "avg_position": 9.3,
+        "avg_position": 9.2,
         "top_page": "/en/treks/edakkal-cave-trek",
         "blog_ranks": false,
         "structured_page": {
           "page": "/en/treks/edakkal-cave-trek",
           "family": "treks",
-          "position": 9.3
-        }
-      },
-      {
-        "query": "khaliya top trek",
-        "impressions": 155,
-        "clicks": 0,
-        "avg_position": 25.3,
-        "top_page": "/en/treks/khaliya-top-trek",
-        "blog_ranks": true
-      },
-      {
-        "query": "girnar trek km",
-        "impressions": 151,
-        "clicks": 4,
-        "avg_position": 1.7,
-        "top_page": "/en/treks/girnar-trek",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/treks/girnar-trek",
-          "family": "treks",
-          "position": 1.7
+          "position": 9.2
         }
       },
       {
         "query": "chitrakoot parikrama km",
-        "impressions": 151,
+        "impressions": 163,
         "clicks": 0,
-        "avg_position": 5.5,
+        "avg_position": 5.3,
         "top_page": "/en/pilgrimage/chitrakoot-parikrama",
         "blog_ranks": false,
         "structured_page": {
           "page": "/en/pilgrimage/chitrakoot-parikrama",
           "family": "pilgrimage",
-          "position": 5.5
+          "position": 5.3
+        }
+      },
+      {
+        "query": "shikharji distance",
+        "impressions": 158,
+        "clicks": 0,
+        "avg_position": 6.9,
+        "top_page": "/en/blog/shikharji-height-and-parikrama-distance",
+        "blog_ranks": true
+      },
+      {
+        "query": "sammed shikharji height",
+        "impressions": 151,
+        "clicks": 1,
+        "avg_position": 7.7,
+        "top_page": "/en/blog/shikharji-height-and-parikrama-distance",
+        "blog_ranks": true
+      },
+      {
+        "query": "chitrakoot kamadgiri parikrama distance",
+        "impressions": 150,
+        "clicks": 2,
+        "avg_position": 4.2,
+        "top_page": "/en/pilgrimage/chitrakoot-parikrama",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/pilgrimage/chitrakoot-parikrama",
+          "family": "pilgrimage",
+          "position": 4.2
+        }
+      },
+      {
+        "query": "pavagadh trek distance",
+        "impressions": 150,
+        "clicks": 0,
+        "avg_position": 7.4,
+        "top_page": "/en/treks/pavagadh-summit-trek",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/treks/pavagadh-summit-trek",
+          "family": "treks",
+          "position": 6.5
+        }
+      },
+      {
+        "query": "girnar trek km",
+        "impressions": 148,
+        "clicks": 3,
+        "avg_position": 1.6,
+        "top_page": "/en/treks/girnar-trek",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/treks/girnar-trek",
+          "family": "treks",
+          "position": 1.6
+        }
+      },
+      {
+        "query": "kasol to barot valley distance",
+        "impressions": 146,
+        "clicks": 0,
+        "avg_position": 8,
+        "top_page": "/en/vs/kasol-vs-barot-valley",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "kasol to barot valley distance",
+            "kasol to bir distance",
+            "jogindernagar to barot valley distance",
+            "kasol to waichin valley distance",
+            "vadodara to kasol distance"
+          ]
+        }
+      },
+      {
+        "query": "khaliya top altitude",
+        "impressions": 145,
+        "clicks": 0,
+        "avg_position": 9.8,
+        "top_page": "/en/blog/khaliya-top-trek-distance-height-and-time",
+        "blog_ranks": true
+      },
+      {
+        "query": "girnar tracking km distance",
+        "impressions": 143,
+        "clicks": 2,
+        "avg_position": 4.7,
+        "top_page": "/en/treks/girnar-trek",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/treks/girnar-trek",
+          "family": "treks",
+          "position": 4.7
+        }
+      },
+      {
+        "query": "barot valley to tirthan valley distance",
+        "impressions": 143,
+        "clicks": 0,
+        "avg_position": 7.6,
+        "top_page": "/en/vs/tirthan-valley-vs-barot-valley",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "barot valley to tirthan valley distance",
+            "kullu to tirthan valley distance",
+            "banjar to tirthan valley distance",
+            "una to tirthan valley distance",
+            "mandi to tirthan valley distance"
+          ]
+        }
+      },
+      {
+        "query": "vagamon to ponmudi distance",
+        "impressions": 142,
+        "clicks": 1,
+        "avg_position": 8.4,
+        "top_page": "/en/vs/ponmudi-vs-vagamon",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "vagamon to ponmudi distance",
+            "pollachi to vagamon distance",
+            "distance to vagamon",
+            "distance between vagamon and munnar",
+            "vagamon to thekkady distance"
+          ]
+        }
+      },
+      {
+        "query": "lansdowne height vs mussoorie height",
+        "impressions": 141,
+        "clicks": 2,
+        "avg_position": 2.8,
+        "top_page": "/en/vs/mussoorie-vs-lansdowne",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "lansdowne height vs mussoorie height",
+            "lansdowne height from sea level",
+            "mussoorie height from sea level in feet",
+            "mussoorie height from sea level",
+            "height of highest motorable road"
+          ]
+        }
+      },
+      {
+        "query": "girnar trek distance in km",
+        "impressions": 139,
+        "clicks": 6,
+        "avg_position": 1.6,
+        "top_page": "/en/treks/girnar-trek",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/treks/girnar-trek",
+          "family": "treks",
+          "position": 1.6
+        }
+      },
+      {
+        "query": "tawang to bumla pass distance by road",
+        "impressions": 130,
+        "clicks": 0,
+        "avg_position": 9.1,
+        "top_page": "/en/treks/tawang-bumla-pass-trek",
+        "blog_ranks": false,
+        "structured_page": {
+          "page": "/en/treks/tawang-bumla-pass-trek",
+          "family": "treks",
+          "position": 9.1
+        }
+      },
+      {
+        "query": "ajmer dargah to taragarh dargah distance",
+        "impressions": 129,
+        "clicks": 1,
+        "avg_position": 4.4,
+        "top_page": "/en/blog/taragarh-fort-trek-distance-ajmer",
+        "blog_ranks": true,
+        "structured_page": {
+          "page": "/en/treks/taragarh-fort-trek",
+          "family": "treks",
+          "position": 1.1
         }
       },
       {
         "query": "gurez to sonmarg distance",
-        "impressions": 150,
+        "impressions": 129,
         "clicks": 0,
         "avg_position": 10.2,
         "top_page": "/en/vs/gurez-valley-vs-sonamarg",
@@ -1496,139 +1699,21 @@
         }
       },
       {
-        "query": "kasol to barot valley distance",
-        "impressions": 150,
+        "query": "himkoti to vaishno devi bhawan distance",
+        "impressions": 128,
         "clicks": 0,
-        "avg_position": 7.9,
-        "top_page": "/en/vs/kasol-vs-barot-valley",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "kasol to barot valley distance",
-            "kasol to bir distance",
-            "jogindernagar to barot valley distance",
-            "kasol to waichin valley distance",
-            "vadodara to kasol distance"
-          ]
-        }
-      },
-      {
-        "query": "pavagadh trek distance",
-        "impressions": 150,
-        "clicks": 0,
-        "avg_position": 7.1,
-        "top_page": "/en/treks/pavagadh-summit-trek",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/treks/pavagadh-summit-trek",
-          "family": "treks",
-          "position": 6.2
-        }
-      },
-      {
-        "query": "shikharji distance",
-        "impressions": 148,
-        "clicks": 0,
-        "avg_position": 7.2,
-        "top_page": "/en/blog/shikharji-height-and-parikrama-distance",
-        "blog_ranks": true
-      },
-      {
-        "query": "lansdowne height vs mussoorie height",
-        "impressions": 147,
-        "clicks": 2,
-        "avg_position": 2.5,
-        "top_page": "/en/vs/mussoorie-vs-lansdowne",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "lansdowne height vs mussoorie height",
-            "lansdowne height from sea level",
-            "mussoorie height from sea level in feet",
-            "mussoorie height from sea level"
-          ]
-        }
-      },
-      {
-        "query": "chitrakoot kamadgiri parikrama distance",
-        "impressions": 144,
-        "clicks": 2,
-        "avg_position": 4.2,
-        "top_page": "/en/pilgrimage/chitrakoot-parikrama",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/pilgrimage/chitrakoot-parikrama",
-          "family": "pilgrimage",
-          "position": 4.2
-        }
-      },
-      {
-        "query": "barot valley to tirthan valley distance",
-        "impressions": 144,
-        "clicks": 0,
-        "avg_position": 7.7,
-        "top_page": "/en/vs/tirthan-valley-vs-barot-valley",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "barot valley to tirthan valley distance",
-            "kullu to tirthan valley distance",
-            "banjar to tirthan valley distance",
-            "una to tirthan valley distance",
-            "mandi to tirthan valley distance"
-          ]
-        }
-      },
-      {
-        "query": "vagamon to ponmudi distance",
-        "impressions": 140,
-        "clicks": 1,
-        "avg_position": 8.5,
-        "top_page": "/en/vs/ponmudi-vs-vagamon",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "vagamon to ponmudi distance",
-            "pollachi to vagamon distance",
-            "distance to vagamon",
-            "distance between vagamon and munnar",
-            "vagamon to thekkady distance"
-          ]
-        }
-      },
-      {
-        "query": "girnar trek distance in km",
-        "impressions": 138,
-        "clicks": 5,
-        "avg_position": 1.7,
-        "top_page": "/en/treks/girnar-trek",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/treks/girnar-trek",
-          "family": "treks",
-          "position": 1.7
-        }
-      },
-      {
-        "query": "palitana steps in km",
-        "impressions": 135,
-        "clicks": 0,
-        "avg_position": 9,
-        "top_page": "/en/pilgrimage/shatrunjaya-palitana",
+        "avg_position": 10,
+        "top_page": "/en/pilgrimage/vaishno-devi",
         "blog_ranks": true,
         "structured_page": {
-          "page": "/en/pilgrimage/shatrunjaya-palitana",
+          "page": "/en/pilgrimage/vaishno-devi",
           "family": "pilgrimage",
-          "position": 8.9
+          "position": 10
         }
       },
       {
         "query": "ahobilam trekking distance",
-        "impressions": 133,
+        "impressions": 127,
         "clicks": 1,
         "avg_position": 9.7,
         "top_page": "/en/treks/ahobilam-nava-narasimha",
@@ -1636,14 +1721,14 @@
         "structured_page": {
           "page": "/en/treks/ahobilam-nava-narasimha",
           "family": "treks",
-          "position": 9.8
+          "position": 9.7
         }
       },
       {
         "query": "barot valley to kasol distance",
-        "impressions": 128,
+        "impressions": 124,
         "clicks": 0,
-        "avg_position": 6.5,
+        "avg_position": 6.3,
         "top_page": "/en/vs/kasol-vs-barot-valley",
         "blog_ranks": false,
         "autocomplete": {
@@ -1657,42 +1742,8 @@
         }
       },
       {
-        "query": "himkoti to vaishno devi bhawan distance",
-        "impressions": 127,
-        "clicks": 0,
-        "avg_position": 10,
-        "top_page": "/en/pilgrimage/vaishno-devi",
-        "blog_ranks": true,
-        "structured_page": {
-          "page": "/en/pilgrimage/vaishno-devi",
-          "family": "pilgrimage",
-          "position": 10
-        }
-      },
-      {
-        "query": "sammed shikharji height",
-        "impressions": 127,
-        "clicks": 0,
-        "avg_position": 8,
-        "top_page": "/en/blog/shikharji-height-and-parikrama-distance",
-        "blog_ranks": true
-      },
-      {
-        "query": "girnar tracking km distance",
-        "impressions": 126,
-        "clicks": 2,
-        "avg_position": 4.7,
-        "top_page": "/en/treks/girnar-trek",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/treks/girnar-trek",
-          "family": "treks",
-          "position": 4.7
-        }
-      },
-      {
         "query": "ajmer sharif dargah to taragarh distance",
-        "impressions": 118,
+        "impressions": 121,
         "clicks": 0,
         "avg_position": 4.9,
         "top_page": "/en/blog/taragarh-fort-trek-distance-ajmer",
@@ -1700,79 +1751,14 @@
         "structured_page": {
           "page": "/en/treks/taragarh-fort-trek",
           "family": "treks",
-          "position": 4.2
-        }
-      },
-      {
-        "query": "taragarh fort ajmer distance",
-        "impressions": 117,
-        "clicks": 0,
-        "avg_position": 6.1,
-        "top_page": "/en/blog/taragarh-fort-trek-distance-ajmer",
-        "blog_ranks": true,
-        "structured_page": {
-          "page": "/en/treks/taragarh-fort-trek",
-          "family": "treks",
-          "position": 9.9
-        }
-      },
-      {
-        "query": "deomali trek",
-        "impressions": 115,
-        "clicks": 0,
-        "avg_position": 8.7,
-        "top_page": "/en/treks/deomali-trek",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/treks/deomali-summit",
-          "family": "treks",
-          "position": 8.6
-        }
-      },
-      {
-        "query": "sirumalai to kodaikanal distance",
-        "impressions": 115,
-        "clicks": 0,
-        "avg_position": 7.1,
-        "top_page": "/en/treks/sirumalai-trek",
-        "blog_ranks": false,
-        "structured_page": {
-          "page": "/en/treks/sirumalai-trek",
-          "family": "treks",
-          "position": 7.1
-        }
-      },
-      {
-        "query": "adilabad to srisailam distance",
-        "impressions": 114,
-        "clicks": 0,
-        "avg_position": 8.4,
-        "top_page": "/en/vs/adilabad-vs-srisailam",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "adilabad to srisailam distance",
-            "distance hyderabad to srisailam",
-            "achampet to srisailam distance",
-            "choutuppal to srisailam distance",
-            "srisailam to kurnool distance"
-          ]
+          "position": 3.5
         }
       }
     ],
     "seasonal_timing": [
       {
-        "query": "is sissu open in december",
-        "impressions": 168,
-        "clicks": 1,
-        "avg_position": 5.8,
-        "top_page": "/en/blog/is-sissu-open-in-december",
-        "blog_ranks": true
-      },
-      {
         "query": "nelliyampathy weather now",
-        "impressions": 155,
+        "impressions": 161,
         "clicks": 0,
         "avg_position": 10.4,
         "top_page": "/en/destination/nelliyampathy/september",
@@ -1787,22 +1773,6 @@
             "nelliyampathy weather today snowfall"
           ]
         }
-      },
-      {
-        "query": "is chitkul open in december",
-        "impressions": 128,
-        "clicks": 0,
-        "avg_position": 5.5,
-        "top_page": "/en/blog/is-chitkul-in-december-worth-it",
-        "blog_ranks": true
-      },
-      {
-        "query": "is kalpa open in december",
-        "impressions": 75,
-        "clicks": 0,
-        "avg_position": 7.9,
-        "top_page": "/en/blog/is-kalpa-in-december-worth-it",
-        "blog_ranks": true
       },
       {
         "query": "is it raining in varkala now",
@@ -1823,22 +1793,12 @@
         }
       },
       {
-        "query": "nainital temperature in december first week",
-        "impressions": 65,
+        "query": "is sissu open in january",
+        "impressions": 70,
         "clicks": 0,
-        "avg_position": 9.5,
-        "top_page": "/en/destination/nainital/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "nainital temperature in december first week",
-            "nainital weather in december first week",
-            "is there snowfall in nainital now",
-            "is it good to visit nainital in december",
-            "is there snowfall in nainital right now"
-          ]
-        }
+        "avg_position": 6.2,
+        "top_page": "/en/blog/is-sissu-open-in-january",
+        "blog_ranks": true
       },
       {
         "query": "weather in varkala now",
@@ -1860,7 +1820,7 @@
       },
       {
         "query": "is manali safe for solo female travellers",
-        "impressions": 64,
+        "impressions": 62,
         "clicks": 0,
         "avg_position": 9.9,
         "top_page": "/en/blog/solo-female-manali-guide",
@@ -1868,9 +1828,9 @@
       },
       {
         "query": "is kodaikanal safe for children and pregnant women to visit?",
-        "impressions": 54,
+        "impressions": 57,
         "clicks": 0,
-        "avg_position": 8.4,
+        "avg_position": 8.3,
         "top_page": "/en/with-kids/kodaikanal",
         "blog_ranks": false,
         "autocomplete": {
@@ -1879,26 +1839,8 @@
         }
       },
       {
-        "query": "hemkund sahib opening date",
-        "impressions": 49,
-        "clicks": 1,
-        "avg_position": 6.6,
-        "top_page": "/en/destination/hemkund-sahib/november",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "hemkund sahib opening date",
-            "hemkund sahib opening date and closing date",
-            "hemkund sahib opening date",
-            "hemkund sahib opening date",
-            "hemkund sahib opening date"
-          ]
-        }
-      },
-      {
         "query": "gandikota weather now",
-        "impressions": 49,
+        "impressions": 50,
         "clicks": 0,
         "avg_position": 7.2,
         "top_page": "/en/destination/gandikota",
@@ -1915,44 +1857,18 @@
         }
       },
       {
-        "query": "does it snow in kalpa in december",
-        "impressions": 46,
-        "clicks": 0,
-        "avg_position": 7.1,
-        "top_page": "/en/destination/kalpa/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "does it snow in kalpa in december",
-            "does it snow in kathmandu in december",
-            "does it snow in copenhagen in december",
-            "does it snow in kasol in december",
-            "does it snow in sikkim in december"
-          ]
-        }
-      },
-      {
-        "query": "is sissu open in january",
-        "impressions": 45,
-        "clicks": 0,
-        "avg_position": 6.2,
-        "top_page": "/en/blog/is-sissu-open-in-january",
-        "blog_ranks": true
-      },
-      {
-        "query": "is it safe to visit kalpa in december",
+        "query": "is palitana open now",
         "impressions": 44,
-        "clicks": 2,
-        "avg_position": 7.5,
-        "top_page": "/en/blog/is-kalpa-in-december-worth-it",
+        "clicks": 7,
+        "avg_position": 1.3,
+        "top_page": "/en/blog/is-palitana-open-right-now",
         "blog_ranks": true
       },
       {
         "query": "is hogenakkal falls safe for family",
-        "impressions": 42,
+        "impressions": 43,
         "clicks": 0,
-        "avg_position": 6.6,
+        "avg_position": 6.7,
         "top_page": "/en/with-kids/hogenakkal",
         "blog_ranks": false,
         "autocomplete": {
@@ -1967,24 +1883,34 @@
         }
       },
       {
-        "query": "is palitana open now",
-        "impressions": 41,
-        "clicks": 6,
-        "avg_position": 1.3,
-        "top_page": "/en/blog/is-palitana-open-right-now",
-        "blog_ranks": true
+        "query": "hemkund sahib opening date",
+        "impressions": 39,
+        "clicks": 1,
+        "avg_position": 6.6,
+        "top_page": "/en/destination/hemkund-sahib/november",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "hemkund sahib opening date",
+            "hemkund sahib opening date",
+            "hemkund sahib opening date",
+            "hemkund sahib opening date",
+            "hemkund sahib opening date and closing date"
+          ]
+        }
       },
       {
         "query": "maredumilli temperature now",
-        "impressions": 37,
+        "impressions": 36,
         "clicks": 0,
         "avg_position": 10.4,
         "top_page": "/en/destination/maredumilli/may",
         "blog_ranks": false,
         "autocomplete": {
-          "confirmed": true,
+          "confirmed": false,
           "suggestions": [
-            "maredumilli temperature now",
+            "maredumilli temp now",
             "maredumilli temperature today",
             "maredumilli climate today",
             "temperature in maredumilli",
@@ -1993,50 +1919,8 @@
         }
       },
       {
-        "query": "is nainital safe to visit in december",
-        "impressions": 32,
-        "clicks": 0,
-        "avg_position": 8.1,
-        "top_page": "/en/blog/is-nainital-in-december-worth-it",
-        "blog_ranks": true
-      },
-      {
-        "query": "is adi kailash open in december",
-        "impressions": 31,
-        "clicks": 0,
-        "avg_position": 5,
-        "top_page": "/en/destination/adi-kailash/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "is pondicherry crowded in december",
-        "impressions": 29,
-        "clicks": 0,
-        "avg_position": 6.9,
-        "top_page": "/en/blog/is-puducherry-in-december-worth-it",
-        "blog_ranks": true
-      },
-      {
-        "query": "manali snowfall in december",
-        "impressions": 29,
-        "clicks": 0,
-        "avg_position": 8.1,
-        "top_page": "/en/destination/manali/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "manali snowfall in december",
-            "manali snowfall in december",
-            "manali snowfall in december",
-            "manali snowfall in december",
-            "manali snowfall in dec"
-          ]
-        }
-      },
-      {
         "query": "gandikota temperature now",
-        "impressions": 26,
+        "impressions": 27,
         "clicks": 0,
         "avg_position": 9.4,
         "top_page": "/en/destination/gandikota",
@@ -2053,53 +1937,18 @@
         }
       },
       {
-        "query": "sissu in december first week",
-        "impressions": 24,
+        "query": "is morni hills safe",
+        "impressions": 26,
         "clicks": 0,
-        "avg_position": 8.8,
-        "top_page": "/en/destination/sissu/december",
+        "avg_position": 9.5,
+        "top_page": "/en/blog/is-morni-hills-safe-in-november",
         "blog_ranks": true
       },
       {
-        "query": "climate in nelliyampathy now",
-        "impressions": 23,
-        "clicks": 0,
-        "avg_position": 8,
-        "top_page": "/en/destination/nelliyampathy/september",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": false,
-          "suggestions": [
-            "temperature in nelliyampathy now",
-            "climate in nelliyampathy today tomorrow",
-            "climate in nelliyampathy",
-            "nelliyampathy climate today",
-            "tiruvottiyur climate today"
-          ]
-        }
-      },
-      {
-        "query": "zuluk temperature in december last week",
-        "impressions": 23,
-        "clicks": 0,
-        "avg_position": 8,
-        "top_page": "/en/destination/zuluk/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "zuluk temperature in december last week",
-            "zuluk temperature in december 1st week",
-            "zuluk temperature in december",
-            "is nathula pass open in december"
-          ]
-        }
-      },
-      {
         "query": "nelliyampathy temperature now",
-        "impressions": 22,
+        "impressions": 25,
         "clicks": 0,
-        "avg_position": 10.8,
+        "avg_position": 10.9,
         "top_page": "/en/destination/nelliyampathy/september",
         "blog_ranks": false,
         "autocomplete": {
@@ -2114,18 +1963,28 @@
         }
       },
       {
-        "query": "is morni hills safe",
-        "impressions": 21,
+        "query": "climate in nelliyampathy now",
+        "impressions": 23,
         "clicks": 0,
-        "avg_position": 10.2,
-        "top_page": "/en/blog/is-morni-hills-safe-in-november",
-        "blog_ranks": true
+        "avg_position": 8,
+        "top_page": "/en/destination/nelliyampathy/september",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": false,
+          "suggestions": [
+            "temperature in nelliyampathy now",
+            "climate in nelliyampathy today",
+            "climate in nelliyampathy today tomorrow",
+            "climate in nelliyampathy",
+            "tiruvottiyur climate today"
+          ]
+        }
       },
       {
         "query": "barot valley snowfall time",
-        "impressions": 19,
+        "impressions": 21,
         "clicks": 0,
-        "avg_position": 8,
+        "avg_position": 7.7,
         "top_page": "/en/destination/barot-valley/september",
         "blog_ranks": false,
         "autocomplete": {
@@ -2136,32 +1995,6 @@
             "barot valley temperature",
             "barot valley weather today",
             "barot valley directions"
-          ]
-        }
-      },
-      {
-        "query": "is chandratal closed in december",
-        "impressions": 19,
-        "clicks": 0,
-        "avg_position": 6,
-        "top_page": "/en/blog/is-chandratal-in-december-worth-it",
-        "blog_ranks": true
-      },
-      {
-        "query": "manali temperature in december 1st week",
-        "impressions": 18,
-        "clicks": 0,
-        "avg_position": 8.7,
-        "top_page": "/en/destination/manali/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "manali temperature in december 1st week",
-            "manali temperature in december 1st week snowfall",
-            "manali weather in december 1st week",
-            "manali temperature in december first week",
-            "manali weather in december first week snowfall"
           ]
         }
       },
@@ -2200,53 +2033,79 @@
         }
       },
       {
-        "query": "is kashmir safe for solo female travellers",
+        "query": "nathatop snowfall time",
         "impressions": 17,
         "clicks": 0,
-        "avg_position": 9.6,
-        "top_page": "/en/blog/kashmir-for-solo-female-what-matters",
-        "blog_ranks": true
-      },
-      {
-        "query": "is gokarna crowded in december",
-        "impressions": 16,
-        "clicks": 0,
-        "avg_position": 8.4,
-        "top_page": "/en/destination/gokarna/december",
+        "avg_position": 8.9,
+        "top_page": "/en/destination/patnitop/nathatop",
         "blog_ranks": false,
         "autocomplete": {
           "confirmed": true,
           "suggestions": [
-            "is gokarna crowded in december",
-            "is gokarna open now",
-            "can we visit gokarna now",
-            "is gokarna worth visiting"
+            "nathatop snowfall time",
+            "nathatop snowfall time today",
+            "nathatop snowfall time",
+            "nathatop snow time",
+            "is there snow in nathatop now"
           ]
         }
       },
       {
-        "query": "is sissu closed in december",
-        "impressions": 16,
-        "clicks": 0,
-        "avg_position": 6.6,
-        "top_page": "/en/blog/is-sissu-open-in-december",
-        "blog_ranks": true
-      },
-      {
-        "query": "kufri snowfall time",
-        "impressions": 16,
-        "clicks": 0,
-        "avg_position": 47.7,
-        "top_page": "/en/destination/kufri",
-        "blog_ranks": false
-      },
-      {
-        "query": "is it safe to visit morni hills now",
+        "query": "ellora caves kab band rahata hai",
         "impressions": 15,
         "clicks": 0,
-        "avg_position": 9.3,
-        "top_page": "/en/destination/morni-hills",
-        "blog_ranks": false
+        "avg_position": 10.9,
+        "top_page": "/hi/destination/ellora-caves",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "ellora caves kab band rahata hai",
+            "ellora caves kab band rehta hai"
+          ]
+        }
+      },
+      {
+        "query": "gandikota climate now",
+        "impressions": 15,
+        "clicks": 0,
+        "avg_position": 9.7,
+        "top_page": "/en/destination/gandikota",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "gandikota climate now",
+            "gandikota weather now",
+            "gandikota temperature now",
+            "is gandikota open now",
+            "climate in gandikota"
+          ]
+        }
+      },
+      {
+        "query": "is nandi hills safe for girls",
+        "impressions": 15,
+        "clicks": 0,
+        "avg_position": 8.9,
+        "top_page": "/en/with-kids/nandi-hills",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "is nandi hills safe for girls",
+            "is nandi hills safe",
+            "can we go to nandi hills in evening"
+          ]
+        }
+      },
+      {
+        "query": "is kashmir safe for solo female travellers",
+        "impressions": 14,
+        "clicks": 0,
+        "avg_position": 9.8,
+        "top_page": "/en/blog/kashmir-for-solo-female-what-matters",
+        "blog_ranks": true
       },
       {
         "query": "kukke weather now",
@@ -2254,7 +2113,17 @@
         "clicks": 0,
         "avg_position": 10.5,
         "top_page": "/en/destination/kukke-subramanya/july",
-        "blog_ranks": false
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "kukke weather now",
+            "kukke weather today",
+            "kukke weather today rain",
+            "kukke weather forecast 10 days",
+            "kukke subramanya weather now"
+          ]
+        }
       },
       {
         "query": "landour weather right now",
@@ -2262,38 +2131,40 @@
         "clicks": 0,
         "avg_position": 9.9,
         "top_page": "/en/destination/landour/august",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "landour weather right now",
+            "is it raining in haridwar",
+            "sark weather met office",
+            "where is it raining in delhi right now",
+            "will it rain today in harare"
+          ]
+        }
+      },
+      {
+        "query": "nelliyampathy climate now",
+        "impressions": 14,
+        "clicks": 0,
+        "avg_position": 11.4,
+        "top_page": "/en/destination/nelliyampathy/september",
         "blog_ranks": false
       },
       {
-        "query": "gandikota climate now",
+        "query": "kukke subramanya temperature now",
         "impressions": 13,
         "clicks": 0,
-        "avg_position": 9.9,
-        "top_page": "/en/destination/gandikota",
+        "avg_position": 10.5,
+        "top_page": "/en/destination/kukke-subramanya/july",
         "blog_ranks": false
       },
       {
-        "query": "is doodhpathri open in december",
+        "query": "varkala temperature now",
         "impressions": 13,
         "clicks": 0,
-        "avg_position": 9.4,
-        "top_page": "/en/destination/doodhpathri/december",
-        "blog_ranks": false
-      },
-      {
-        "query": "is ujjain crowded in december",
-        "impressions": 13,
-        "clicks": 0,
-        "avg_position": 8.9,
-        "top_page": "/en/destination/ujjain/december",
-        "blog_ranks": false
-      },
-      {
-        "query": "which is crowded during week ends old courtallam or nee courtallam",
-        "impressions": 13,
-        "clicks": 0,
-        "avg_position": 9.7,
-        "top_page": "/en/destination/courtallam",
+        "avg_position": 24.1,
+        "top_page": "/en/destination/varkala/july",
         "blog_ranks": false
       },
       {
@@ -2305,43 +2176,11 @@
         "blog_ranks": false
       },
       {
-        "query": "is nandi hills safe for girls",
+        "query": "manikaran sahib snowfall time",
         "impressions": 12,
         "clicks": 0,
-        "avg_position": 8.8,
-        "top_page": "/en/with-kids/nandi-hills",
-        "blog_ranks": false
-      },
-      {
-        "query": "kukke subramanya temperature now",
-        "impressions": 12,
-        "clicks": 0,
-        "avg_position": 10.5,
-        "top_page": "/en/destination/kukke-subramanya/july",
-        "blog_ranks": false
-      },
-      {
-        "query": "kukke subramanya weather now",
-        "impressions": 12,
-        "clicks": 0,
-        "avg_position": 10.6,
-        "top_page": "/en/destination/kukke-subramanya/july",
-        "blog_ranks": false
-      },
-      {
-        "query": "nainital weather in december first week",
-        "impressions": 12,
-        "clicks": 0,
-        "avg_position": 10.1,
-        "top_page": "/en/destination/nainital/december",
-        "blog_ranks": false
-      },
-      {
-        "query": "nelliyampathy climate now",
-        "impressions": 12,
-        "clicks": 0,
-        "avg_position": 9.4,
-        "top_page": "/en/destination/nelliyampathy/september",
+        "avg_position": 11.2,
+        "top_page": "/en/destination/manikaran",
         "blog_ranks": false
       },
       {
@@ -2353,27 +2192,19 @@
         "blog_ranks": false
       },
       {
-        "query": "ellora caves kab band rahata hai",
+        "query": "kufri snowfall time",
         "impressions": 11,
         "clicks": 0,
-        "avg_position": 10.8,
-        "top_page": "/hi/destination/ellora-caves",
+        "avg_position": 48.4,
+        "top_page": "/en/destination/kufri",
         "blog_ranks": false
       },
       {
-        "query": "is chandratal open in december",
+        "query": "kukke subramanya weather now",
         "impressions": 11,
         "clicks": 0,
-        "avg_position": 9.9,
-        "top_page": "/en/blog/is-chandratal-in-december-worth-it",
-        "blog_ranks": true
-      },
-      {
-        "query": "nathatop snowfall time",
-        "impressions": 11,
-        "clicks": 0,
-        "avg_position": 8.9,
-        "top_page": "/en/destination/patnitop/nathatop",
+        "avg_position": 10.9,
+        "top_page": "/en/destination/kukke-subramanya/july",
         "blog_ranks": false
       },
       {
@@ -2385,85 +2216,28 @@
         "blog_ranks": true
       },
       {
-        "query": "varkala temperature now",
+        "query": "is naggar castle closed",
         "impressions": 10,
         "clicks": 0,
-        "avg_position": 17.7,
-        "top_page": "/en/destination/varkala/july",
+        "avg_position": 9.7,
+        "top_page": "/en/destination/manali/naggar",
+        "blog_ranks": false
+      },
+      {
+        "query": "which is crowded during week ends old courtallam or nee courtallam",
+        "impressions": 10,
+        "clicks": 0,
+        "avg_position": 9.7,
+        "top_page": "/en/destination/courtallam",
         "blog_ranks": false
       }
     ],
     "month_verdict": [
       {
-        "query": "kalpa in december",
-        "impressions": 2472,
-        "clicks": 11,
-        "avg_position": 7.2,
-        "top_page": "/en/destination/kalpa/december",
-        "blog_ranks": true,
-        "structured_page": {
-          "page": "/en/cost/kalpa",
-          "family": "cost",
-          "position": 8.5
-        }
-      },
-      {
-        "query": "pondicherry weather in december",
-        "impressions": 1183,
-        "clicks": 1,
-        "avg_position": 9.9,
-        "top_page": "/en/destination/puducherry/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "sissu in december",
-        "impressions": 1105,
-        "clicks": 2,
-        "avg_position": 7.7,
-        "top_page": "/en/destination/sissu/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "manali weather in december",
-        "impressions": 713,
-        "clicks": 2,
-        "avg_position": 8.8,
-        "top_page": "/en/destination/manali/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "manali weather in december",
-            "manali weather in december",
-            "manali weather in december 1st week",
-            "manali weather in december snowfall",
-            "manali weather in december last week"
-          ]
-        }
-      },
-      {
-        "query": "sissu temperature in december",
-        "impressions": 586,
-        "clicks": 0,
-        "avg_position": 6.8,
-        "top_page": "/en/destination/sissu/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "sissu temperature in december",
-            "sissu temperature in december end",
-            "sissu temperature in december",
-            "sissu temperature in december",
-            "sissu temperature in december snowfall"
-          ]
-        }
-      },
-      {
         "query": "gulmarg in january",
-        "impressions": 507,
+        "impressions": 522,
         "clicks": 0,
-        "avg_position": 8.1,
+        "avg_position": 8.3,
         "top_page": "/en/destination/gulmarg/january",
         "blog_ranks": false,
         "autocomplete": {
@@ -2473,197 +2247,15 @@
             "gulmarg in january",
             "gulmarg in january",
             "gulmarg in january weather",
-            "gulmarg in january"
+            "gulmarg in january first week"
           ]
         }
-      },
-      {
-        "query": "chandratal in december",
-        "impressions": 493,
-        "clicks": 4,
-        "avg_position": 5.2,
-        "top_page": "/en/blog/is-chandratal-in-december-worth-it",
-        "blog_ranks": true
-      },
-      {
-        "query": "manali weather december",
-        "impressions": 455,
-        "clicks": 1,
-        "avg_position": 8.8,
-        "top_page": "/en/destination/manali/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "manali weather december",
-            "manali weather december",
-            "manali weather december",
-            "manali weather december end",
-            "manali weather december snowfall"
-          ]
-        }
-      },
-      {
-        "query": "sissu weather in december",
-        "impressions": 430,
-        "clicks": 3,
-        "avg_position": 7.1,
-        "top_page": "/en/destination/sissu/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "sissu weather in december",
-            "sissu weather in december",
-            "sissu weather in december",
-            "sissu weather in december snowfall",
-            "sissu weather in december"
-          ]
-        }
-      },
-      {
-        "query": "chitkul in december",
-        "impressions": 395,
-        "clicks": 2,
-        "avg_position": 6.9,
-        "top_page": "/en/blog/is-chitkul-in-december-worth-it",
-        "blog_ranks": true
-      },
-      {
-        "query": "nainital in december",
-        "impressions": 369,
-        "clicks": 3,
-        "avg_position": 9.4,
-        "top_page": "/en/blog/is-nainital-in-december-worth-it",
-        "blog_ranks": true
-      },
-      {
-        "query": "kalpa temperature in december",
-        "impressions": 327,
-        "clicks": 0,
-        "avg_position": 8.9,
-        "top_page": "/en/destination/kalpa/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "kalpa temperature in december",
-            "kalpa temperature in december end",
-            "kalpa temperature in december snowfall",
-            "kalpa weather in december",
-            "kalpa kinnaur temperature in december"
-          ]
-        }
-      },
-      {
-        "query": "chandratal lake in december",
-        "impressions": 312,
-        "clicks": 0,
-        "avg_position": 6.4,
-        "top_page": "/en/destination/chandratal/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "nainital weather in december",
-        "impressions": 296,
-        "clicks": 0,
-        "avg_position": 9.1,
-        "top_page": "/en/destination/nainital/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "manali temperature in december",
-        "impressions": 290,
-        "clicks": 0,
-        "avg_position": 8.8,
-        "top_page": "/en/destination/manali/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "manali temperature in december",
-            "manali temperature in december 1st week",
-            "manali temperature in december last week",
-            "manali temperature in december in celsius",
-            "manali temperature in december"
-          ]
-        }
-      },
-      {
-        "query": "lachung temperature in december",
-        "impressions": 289,
-        "clicks": 0,
-        "avg_position": 9.3,
-        "top_page": "/en/destination/lachung/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "lachung temperature in december",
-            "lachung temperature in december end",
-            "lachung temperature in december snowfall",
-            "lachung weather in december",
-            "lachung weather in december end"
-          ]
-        }
-      },
-      {
-        "query": "chitkul temperature in december",
-        "impressions": 285,
-        "clicks": 2,
-        "avg_position": 9.8,
-        "top_page": "/en/destination/chitkul/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "weather in pondicherry in december",
-        "impressions": 273,
-        "clicks": 1,
-        "avg_position": 10.2,
-        "top_page": "/en/destination/puducherry/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "weather in pondicherry in december",
-            "weather in pondicherry in december end",
-            "weather in pondicherry in december",
-            "weather in pondicherry in december",
-            "temperature in pondicherry in december"
-          ]
-        }
-      },
-      {
-        "query": "dhanaulti in december",
-        "impressions": 266,
-        "clicks": 0,
-        "avg_position": 4.7,
-        "top_page": "/en/destination/dhanaulti/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "dhanaulti in december",
-            "dhanaulti in december end",
-            "dhanaulti in december weather",
-            "dhanaulti in december snowfall",
-            "dhanaulti temperature in december"
-          ]
-        }
-      },
-      {
-        "query": "zuluk in december",
-        "impressions": 264,
-        "clicks": 3,
-        "avg_position": 5.8,
-        "top_page": "/en/destination/zuluk/december",
-        "blog_ranks": true
       },
       {
         "query": "nainital temperature in january",
-        "impressions": 239,
+        "impressions": 381,
         "clicks": 0,
-        "avg_position": 9.5,
+        "avg_position": 9.1,
         "top_page": "/en/destination/nainital/january",
         "blog_ranks": false,
         "autocomplete": {
@@ -2672,42 +2264,16 @@
             "nainital temperature in january",
             "nainital temperature in january",
             "nainital temperature in january",
-            "nainital temperature in january",
-            "nainital temperature in january end"
-          ]
-        }
-      },
-      {
-        "query": "sissu in january",
-        "impressions": 237,
-        "clicks": 2,
-        "avg_position": 5.7,
-        "top_page": "/en/destination/sissu/january",
-        "blog_ranks": true
-      },
-      {
-        "query": "mount abu weather in december",
-        "impressions": 236,
-        "clicks": 0,
-        "avg_position": 9,
-        "top_page": "/en/destination/mount-abu/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "mount abu weather in december",
-            "mount abu weather in december end",
-            "mount abu weather in december",
-            "mount abu weather in december",
-            "mount abu weather in december snowfall"
+            "nainital temperature in january end",
+            "nainital temperature in january"
           ]
         }
       },
       {
         "query": "nainital weather in january",
-        "impressions": 233,
+        "impressions": 343,
         "clicks": 0,
-        "avg_position": 8.5,
+        "avg_position": 8.2,
         "top_page": "/en/destination/nainital/january",
         "blog_ranks": false,
         "autocomplete": {
@@ -2717,366 +2283,634 @@
             "nainital weather in january",
             "nainital weather in january snowfall",
             "nainital weather in january",
-            "nainital weather in january"
+            "nainital weather in january end"
           ]
         }
       },
       {
-        "query": "mandi temperature in december",
-        "impressions": 232,
-        "clicks": 0,
-        "avg_position": 7.9,
-        "top_page": "/en/destination/mandi/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "mangalore weather in december",
-        "impressions": 223,
-        "clicks": 0,
-        "avg_position": 8.5,
-        "top_page": "/en/destination/mangalore/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "mangalore weather in december",
-            "mangalore weather in december",
-            "mangalore weather in december",
-            "mangalore temperature in december",
-            "is it raining in mangalore"
-          ]
-        }
-      },
-      {
-        "query": "matheran in december",
-        "impressions": 209,
-        "clicks": 1,
-        "avg_position": 9.2,
-        "top_page": "/en/destination/matheran/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "matheran in december",
-            "matheran temperature in december",
-            "matheran weather in december",
-            "matheran climate in december",
-            "matheran visit in december"
-          ]
-        }
-      },
-      {
-        "query": "zuluk temperature in december",
-        "impressions": 209,
-        "clicks": 1,
-        "avg_position": 7.2,
-        "top_page": "/en/destination/zuluk/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "dhanaulti weather in december",
-        "impressions": 192,
-        "clicks": 0,
-        "avg_position": 5.5,
-        "top_page": "/en/destination/dhanaulti/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "dhanaulti weather in december",
-            "dhanaulti weather in december",
-            "dhanaulti weather in december end",
-            "dhanaulti weather in december",
-            "dhanaulti weather in december snowfall"
-          ]
-        }
-      },
-      {
-        "query": "lakshadweep in december",
-        "impressions": 190,
-        "clicks": 0,
-        "avg_position": 8.9,
-        "top_page": "/en/explore/state/lakshadweep/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "lakshadweep in december",
-            "lakshadweep in december end",
-            "lakshadweep temperature in december",
-            "lakshadweep temp in december",
-            "lakshadweep trip in december"
-          ]
-        }
-      },
-      {
-        "query": "chitkul weather in december",
-        "impressions": 186,
-        "clicks": 0,
-        "avg_position": 8.8,
-        "top_page": "/en/destination/chitkul/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "weather in manali in december",
-        "impressions": 185,
-        "clicks": 0,
-        "avg_position": 8.8,
-        "top_page": "/en/destination/manali/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "weather in manali in december",
-            "weather in manali in december",
-            "weather in manali in december first week",
-            "weather in manali in december end",
-            "weather in manali in december snowfall"
-          ]
-        }
-      },
-      {
-        "query": "mount abu in december",
-        "impressions": 181,
-        "clicks": 1,
-        "avg_position": 8.8,
-        "top_page": "/en/destination/mount-abu/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "mount abu in december",
-            "mount abu in december weather",
-            "mount abu in december temperature",
-            "mount abu in december end",
-            "mount abu in december month"
-          ]
-        }
-      },
-      {
-        "query": "pondicherry weather december",
-        "impressions": 179,
-        "clicks": 1,
-        "avg_position": 10.1,
-        "top_page": "/en/destination/puducherry/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "adi kailash in december",
-        "impressions": 177,
-        "clicks": 1,
-        "avg_position": 5.8,
-        "top_page": "/en/destination/adi-kailash/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "pondicherry in december weather",
-        "impressions": 164,
-        "clicks": 0,
-        "avg_position": 9.3,
-        "top_page": "/en/destination/puducherry/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "lachung weather in december",
-        "impressions": 160,
-        "clicks": 1,
-        "avg_position": 6.8,
-        "top_page": "/en/destination/lachung/december",
-        "blog_ranks": false,
-        "autocomplete": {
-          "confirmed": true,
-          "suggestions": [
-            "lachung weather in december",
-            "lachung weather in december end",
-            "lachung temperature in december",
-            "lachung temperature in december end",
-            "lachung temperature in december snowfall"
-          ]
-        }
-      },
-      {
-        "query": "zuluk weather in december",
-        "impressions": 155,
-        "clicks": 1,
-        "avg_position": 6.9,
-        "top_page": "/en/destination/zuluk/december",
-        "blog_ranks": false
-      },
-      {
-        "query": "kalpa in december end",
-        "impressions": 144,
-        "clicks": 1,
-        "avg_position": 7.6,
-        "top_page": "/en/blog/is-kalpa-in-december-worth-it",
-        "blog_ranks": true
-      },
-      {
-        "query": "jodhpur in december",
-        "impressions": 133,
-        "clicks": 0,
-        "avg_position": 9,
-        "top_page": "/en/destination/jodhpur/december",
-        "blog_ranks": false
-      },
-      {
-        "query": "sissu in december end",
-        "impressions": 130,
-        "clicks": 0,
-        "avg_position": 8.9,
-        "top_page": "/en/destination/sissu/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "matheran temperature in december",
-        "impressions": 127,
-        "clicks": 0,
-        "avg_position": 7.4,
-        "top_page": "/en/destination/matheran/december",
-        "blog_ranks": false
-      },
-      {
-        "query": "pondicherry climate in december",
-        "impressions": 125,
-        "clicks": 0,
-        "avg_position": 9.1,
-        "top_page": "/en/destination/puducherry/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "dudhsagar waterfall in december",
-        "impressions": 122,
-        "clicks": 1,
-        "avg_position": 7.3,
-        "top_page": "/en/destination/dudhsagar-falls/december",
-        "blog_ranks": false
-      },
-      {
-        "query": "wayanad weather in january",
-        "impressions": 117,
-        "clicks": 0,
-        "avg_position": 6.3,
-        "top_page": "/en/destination/wayanad/january",
-        "blog_ranks": false
-      },
-      {
-        "query": "saputara in december",
-        "impressions": 116,
-        "clicks": 0,
-        "avg_position": 7.6,
-        "top_page": "/en/destination/saputara/december",
-        "blog_ranks": false
-      },
-      {
-        "query": "shimla weather in december",
-        "impressions": 115,
-        "clicks": 0,
-        "avg_position": 11.3,
-        "top_page": "/en/destination/shimla/december",
-        "blog_ranks": false
-      },
-      {
-        "query": "nagaland in december",
-        "impressions": 110,
-        "clicks": 0,
-        "avg_position": 10.3,
-        "top_page": "/en/explore/state/nagaland/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "bhandardara in december",
-        "impressions": 108,
-        "clicks": 1,
-        "avg_position": 4.2,
-        "top_page": "/en/destination/bhandardara/december",
-        "blog_ranks": false
-      },
-      {
-        "query": "mangalore in december",
-        "impressions": 108,
-        "clicks": 0,
-        "avg_position": 8.3,
-        "top_page": "/en/destination/mangalore/december",
-        "blog_ranks": false
-      },
-      {
-        "query": "vrindavan in december",
-        "impressions": 101,
+        "query": "sissu in january",
+        "impressions": 322,
         "clicks": 2,
-        "avg_position": 7.1,
-        "top_page": "/en/destination/vrindavan/december",
-        "blog_ranks": false
-      },
-      {
-        "query": "manali temperature december",
-        "impressions": 101,
-        "clicks": 0,
-        "avg_position": 7.9,
-        "top_page": "/en/destination/manali/december",
-        "blog_ranks": true
-      },
-      {
-        "query": "lachung in december",
-        "impressions": 99,
-        "clicks": 1,
-        "avg_position": 9.7,
-        "top_page": "/en/destination/lachung/december",
-        "blog_ranks": false
-      },
-      {
-        "query": "chitkul weather december",
-        "impressions": 97,
-        "clicks": 0,
-        "avg_position": 8.8,
-        "top_page": "/en/destination/chitkul/december",
+        "avg_position": 5.9,
+        "top_page": "/en/destination/sissu/january",
         "blog_ranks": true
       },
       {
         "query": "patnitop weather in january",
-        "impressions": 96,
+        "impressions": 152,
         "clicks": 0,
-        "avg_position": 6.6,
+        "avg_position": 6.8,
         "top_page": "/en/destination/patnitop/november",
-        "blog_ranks": false
-      },
-      {
-        "query": "patnitop weather in december",
-        "impressions": 95,
-        "clicks": 0,
-        "avg_position": 9.6,
-        "top_page": "/en/destination/patnitop/november",
-        "blog_ranks": false
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "patnitop weather in january",
+            "patnitop weather in january",
+            "patnitop weather in january",
+            "patnitop weather in january snowfall",
+            "patnitop weather in january snowfall"
+          ]
+        }
       },
       {
         "query": "nainital january weather",
+        "impressions": 140,
+        "clicks": 0,
+        "avg_position": 8,
+        "top_page": "/en/destination/nainital/january",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "nainital january weather",
+            "nainital weather january",
+            "nainital weather january",
+            "nainital weather january snowfall",
+            "nainital january temperature"
+          ]
+        }
+      },
+      {
+        "query": "wayanad weather in january",
+        "impressions": 130,
+        "clicks": 0,
+        "avg_position": 6.6,
+        "top_page": "/en/destination/wayanad/january",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "wayanad weather in january",
+            "wayanad weather in january",
+            "wayanad weather in january",
+            "wayanad weather in january",
+            "wayanad temperature in january"
+          ]
+        }
+      },
+      {
+        "query": "sissu in february",
+        "impressions": 124,
+        "clicks": 1,
+        "avg_position": 6.2,
+        "top_page": "/en/destination/sissu/february",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "sissu in february",
+            "sissu temperature in february",
+            "sissu weather in february",
+            "sissu open in february",
+            "sissu temperature in february"
+          ]
+        }
+      },
+      {
+        "query": "wayanad in january",
+        "impressions": 108,
+        "clicks": 0,
+        "avg_position": 6.6,
+        "top_page": "/en/destination/wayanad/january",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "wayanad in january",
+            "wayanad weather in january",
+            "wayanad temperature in january",
+            "wayanad weather in january",
+            "wayanad climate in january"
+          ]
+        }
+      },
+      {
+        "query": "patnitop in february",
+        "impressions": 104,
+        "clicks": 0,
+        "avg_position": 6.6,
+        "top_page": "/en/destination/patnitop/february",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "patnitop in february",
+            "patnitop temperature in february",
+            "patnitop weather in february",
+            "patnitop weather in february",
+            "patnitop weather in february"
+          ]
+        }
+      },
+      {
+        "query": "pondicherry in january",
+        "impressions": 104,
+        "clicks": 0,
+        "avg_position": 8.9,
+        "top_page": "/en/explore/state/puducherry/january",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "pondicherry in january",
+            "pondicherry in january weather",
+            "pondicherry temperature in january",
+            "pondicherry weather in january",
+            "pondicherry climate in january"
+          ]
+        }
+      },
+      {
+        "query": "sissu temperature in january",
+        "impressions": 104,
+        "clicks": 0,
+        "avg_position": 8.5,
+        "top_page": "/en/destination/sissu/january",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "sissu temperature in january",
+            "sissu temperature in january",
+            "sissu temperature in january",
+            "sissu weather in january",
+            "sissu weather in january"
+          ]
+        }
+      },
+      {
+        "query": "nainital january temperature",
+        "impressions": 99,
+        "clicks": 0,
+        "avg_position": 8.6,
+        "top_page": "/en/destination/nainital/january",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "nainital january temperature",
+            "nainital temperature january",
+            "nainital temperature january",
+            "nainital temperature january",
+            "nainital temperature january"
+          ]
+        }
+      },
+      {
+        "query": "temperature in nainital in january",
+        "impressions": 98,
+        "clicks": 0,
+        "avg_position": 9,
+        "top_page": "/en/destination/nainital/january",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "temperature in nainital in january",
+            "temperature in nainital in january",
+            "temperature in nainital in january",
+            "weather in nainital in january",
+            "weather in nainital in january"
+          ]
+        }
+      },
+      {
+        "query": "darjeeling weather in february",
+        "impressions": 96,
+        "clicks": 2,
+        "avg_position": 6.6,
+        "top_page": "/en/destination/darjeeling/february",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "darjeeling weather in february",
+            "darjeeling weather in february snowfall",
+            "darjeeling weather in february",
+            "darjeeling weather in february last week",
+            "darjeeling weather in february"
+          ]
+        }
+      },
+      {
+        "query": "nainital in january weather",
         "impressions": 94,
         "clicks": 0,
-        "avg_position": 8.2,
+        "avg_position": 7.8,
+        "top_page": "/en/destination/nainital/january",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "nainital in january weather",
+            "nainital in january weather snowfall",
+            "nainital in january temperature",
+            "nainital weather january",
+            "nainital weather january"
+          ]
+        }
+      },
+      {
+        "query": "munsiyari weather in january",
+        "impressions": 92,
+        "clicks": 0,
+        "avg_position": 8.9,
+        "top_page": "/en/destination/munsiyari/january",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "munsiyari weather in january",
+            "munsiyari weather in january",
+            "munsiyari weather in january",
+            "munsiyari temperature in january",
+            "munsiyari temperature in january"
+          ]
+        }
+      },
+      {
+        "query": "nainital temperature january",
+        "impressions": 90,
+        "clicks": 0,
+        "avg_position": 8.9,
+        "top_page": "/en/destination/nainital/january",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "nainital temperature january",
+            "nainital temperature january",
+            "nainital temperature january",
+            "nainital temperature january",
+            "nainital temperature january"
+          ]
+        }
+      },
+      {
+        "query": "jibhi in february",
+        "impressions": 80,
+        "clicks": 1,
+        "avg_position": 7.9,
+        "top_page": "/en/destination/jibhi/february",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "jibhi in february",
+            "jibhi in february weather",
+            "jibhi temperature in february",
+            "jibhi temperature in february",
+            "jibhi temperature in february"
+          ]
+        }
+      },
+      {
+        "query": "srinagar in march",
+        "impressions": 79,
+        "clicks": 0,
+        "avg_position": 9.9,
+        "top_page": "/en/destination/srinagar/march",
+        "blog_ranks": true
+      },
+      {
+        "query": "zuluk temperature in january",
+        "impressions": 79,
+        "clicks": 0,
+        "avg_position": 8.8,
+        "top_page": "/en/destination/zuluk/january",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "zuluk temperature in january",
+            "zuluk temperature in january",
+            "zuluk temperature in january",
+            "zuluk weather in january",
+            "zuluk weather in january"
+          ]
+        }
+      },
+      {
+        "query": "nainital weather january",
+        "impressions": 78,
+        "clicks": 2,
+        "avg_position": 8.5,
+        "top_page": "/en/destination/nainital/january",
+        "blog_ranks": false,
+        "autocomplete": {
+          "confirmed": true,
+          "suggestions": [
+            "nainital weather january",
+            "nainital weather january",
+            "nainital weather january",
+            "nainital weather january",
+            "nainital weather january snowfall"
+          ]
+        }
+      },
+      {
+        "query": "rann of kutch weather in january",
+        "impressions": 73,
+        "clicks": 0,
+        "avg_position": 9.2,
+        "top_page": "/en/destination/rann-of-kutch/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "nainital in january",
+        "impressions": 72,
+        "clicks": 0,
+        "avg_position": 12.3,
         "top_page": "/en/destination/nainital/january",
         "blog_ranks": false
       },
       {
-        "query": "sissu in february",
-        "impressions": 93,
-        "clicks": 1,
+        "query": "weather in rann of kutch in january",
+        "impressions": 71,
+        "clicks": 0,
+        "avg_position": 10,
+        "top_page": "/en/destination/rann-of-kutch/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "kalimpong in january",
+        "impressions": 69,
+        "clicks": 0,
+        "avg_position": 4.3,
+        "top_page": "/en/destination/kalimpong/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "munsiyari in january",
+        "impressions": 69,
+        "clicks": 0,
+        "avg_position": 5.6,
+        "top_page": "/en/destination/munsiyari/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "wayanad temperature in january",
+        "impressions": 68,
+        "clicks": 0,
+        "avg_position": 3.1,
+        "top_page": "/en/destination/wayanad/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "weather in nainital in january",
+        "impressions": 63,
+        "clicks": 0,
+        "avg_position": 8.5,
+        "top_page": "/en/destination/nainital/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "haridwar in january",
+        "impressions": 62,
+        "clicks": 0,
+        "avg_position": 8.4,
+        "top_page": "/hi/destination/haridwar/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "patnitop temperature in january",
+        "impressions": 60,
+        "clicks": 0,
+        "avg_position": 7.5,
+        "top_page": "/en/destination/patnitop/november",
+        "blog_ranks": false
+      },
+      {
+        "query": "shillong temperature in february",
+        "impressions": 57,
+        "clicks": 0,
+        "avg_position": 9.7,
+        "top_page": "/en/destination/shillong/february",
+        "blog_ranks": false
+      },
+      {
+        "query": "chandratal in january",
+        "impressions": 55,
+        "clicks": 0,
+        "avg_position": 7.2,
+        "top_page": "/en/destination/chandratal/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "haridwar temperature in february",
+        "impressions": 54,
+        "clicks": 0,
+        "avg_position": 7.9,
+        "top_page": "/en/destination/haridwar/february",
+        "blog_ranks": false
+      },
+      {
+        "query": "mount abu in february",
+        "impressions": 51,
+        "clicks": 0,
+        "avg_position": 5.1,
+        "top_page": "/en/destination/mount-abu/february",
+        "blog_ranks": false
+      },
+      {
+        "query": "patnitop in january",
+        "impressions": 51,
+        "clicks": 0,
+        "avg_position": 9,
+        "top_page": "/en/festivals/patnitop-winter-carnival",
+        "blog_ranks": false
+      },
+      {
+        "query": "sissu weather in january",
+        "impressions": 51,
+        "clicks": 0,
+        "avg_position": 8.4,
+        "top_page": "/en/destination/sissu/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "chakrata in february",
+        "impressions": 50,
+        "clicks": 0,
+        "avg_position": 5.8,
+        "top_page": "/en/destination/chakrata/february",
+        "blog_ranks": false
+      },
+      {
+        "query": "kanatal in january",
+        "impressions": 50,
+        "clicks": 0,
+        "avg_position": 7.9,
+        "top_page": "/en/destination/kanatal/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "pondicherry in february",
+        "impressions": 47,
+        "clicks": 0,
+        "avg_position": 8.7,
+        "top_page": "/en/destination/puducherry/february",
+        "blog_ranks": false
+      },
+      {
+        "query": "ziro valley in january",
+        "impressions": 45,
+        "clicks": 0,
+        "avg_position": 6.2,
+        "top_page": "/en/destination/ziro-valley/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "january me shimla ka mausam",
+        "impressions": 43,
+        "clicks": 0,
+        "avg_position": 7.8,
+        "top_page": "/hi/destination/shimla/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "jim corbett in january",
+        "impressions": 43,
+        "clicks": 0,
+        "avg_position": 8.8,
+        "top_page": "/en/destination/corbett-national-park/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "shimla in january",
+        "impressions": 43,
+        "clicks": 0,
+        "avg_position": 11.1,
+        "top_page": "/hi/destination/shimla/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "amritsar in january",
+        "impressions": 42,
+        "clicks": 0,
+        "avg_position": 9.7,
+        "top_page": "/en/destination/amritsar/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "chandratal lake in january",
+        "impressions": 42,
+        "clicks": 0,
+        "avg_position": 4.6,
+        "top_page": "/en/destination/chandratal/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "gurudongmar lake in march",
+        "impressions": 42,
+        "clicks": 0,
+        "avg_position": 7.5,
+        "top_page": "/en/destination/gurudongmar-lake/march",
+        "blog_ranks": false
+      },
+      {
+        "query": "january nainital temperature",
+        "impressions": 42,
+        "clicks": 0,
+        "avg_position": 7.9,
+        "top_page": "/en/destination/nainital/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "nainital temp in january",
+        "impressions": 41,
+        "clicks": 0,
+        "avg_position": 8.8,
+        "top_page": "/en/destination/nainital/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "darjeeling temperature in february",
+        "impressions": 38,
+        "clicks": 0,
+        "avg_position": 6.2,
+        "top_page": "/en/destination/darjeeling/february",
+        "blog_ranks": false
+      },
+      {
+        "query": "munsiyari in january weather",
+        "impressions": 38,
+        "clicks": 0,
+        "avg_position": 6.4,
+        "top_page": "/en/destination/munsiyari/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "patnitop in march",
+        "impressions": 38,
+        "clicks": 0,
+        "avg_position": 4.5,
+        "top_page": "/en/destination/patnitop/march",
+        "blog_ranks": false
+      },
+      {
+        "query": "sissu temperature in february",
+        "impressions": 38,
+        "clicks": 0,
         "avg_position": 6.4,
         "top_page": "/en/destination/sissu/february",
         "blog_ranks": false
       },
       {
-        "query": "wayanad in january",
-        "impressions": 93,
+        "query": "mount abu in january",
+        "impressions": 37,
         "clicks": 0,
-        "avg_position": 6.1,
-        "top_page": "/en/destination/wayanad/january",
+        "avg_position": 10.5,
+        "top_page": "/hi/destination/mount-abu/january",
         "blog_ranks": false
       },
       {
-        "query": "tadoba in december",
-        "impressions": 92,
+        "query": "dhanaulti in february",
+        "impressions": 36,
+        "clicks": 0,
+        "avg_position": 6.6,
+        "top_page": "/en/destination/dhanaulti/february",
+        "blog_ranks": false
+      },
+      {
+        "query": "binsar in january",
+        "impressions": 35,
+        "clicks": 0,
+        "avg_position": 5.5,
+        "top_page": "/en/destination/binsar/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "best places to visit in march in india for couples",
+        "impressions": 34,
+        "clicks": 0,
+        "avg_position": 8.7,
+        "top_page": "/en/best/march-for-couples-in-india",
+        "blog_ranks": false
+      },
+      {
+        "query": "temperature of nainital in january",
+        "impressions": 33,
+        "clicks": 1,
+        "avg_position": 8.1,
+        "top_page": "/en/destination/nainital/january",
+        "blog_ranks": false
+      },
+      {
+        "query": "zuluk in february",
+        "impressions": 33,
+        "clicks": 1,
+        "avg_position": 4.7,
+        "top_page": "/en/destination/zuluk/february",
+        "blog_ranks": false
+      },
+      {
+        "query": "patnitop weather january",
+        "impressions": 33,
         "clicks": 0,
         "avg_position": 9.1,
-        "top_page": "/en/destination/tadoba/december",
+        "top_page": "/en/destination/patnitop/november",
         "blog_ranks": false
       }
     ]
