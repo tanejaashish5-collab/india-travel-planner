@@ -38,7 +38,7 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-07",
     "PdMu0_evening": "2026-12-07",
-    "PdMu0_carousel": "2026-12-06"
+    "PdMu0_carousel": "2026-12-07"
   },
   "last_sync": "2026-12-07T16:33:23.289963+00:00",
   "posted_destinations": [
@@ -172,6 +172,10 @@
     },
     {
       "destination_id": "murud-janjira",
+      "date": "2026-12-07"
+    },
+    {
+      "destination_id": "dhanaulti",
       "date": "2026-12-07"
     }
   ],
@@ -13133,6 +13137,15 @@
       "format": "v4_dw_architecture_detail_deep_dive",
       "has_media": true,
       "media_id": "v4_dw_architecture_detail_deep_dive-murud-janjira_01_cover.png"
+    },
+    {
+      "timestamp": "2026-12-07T21:00:20.023596+00:00",
+      "date": "2026-12-07",
+      "platform": "facebook",
+      "post_id": "FtapP",
+      "destination": "dhanaulti",
+      "format": "carousel.comparison",
+      "media_id": "carousel_comparison_2026-12-07"
     }
   ],
   "theme_usage": {
@@ -13538,6 +13551,11 @@
         "2026-05-27",
         "2026-10-06"
       ],
+      "v4_dw_architecture_detail_deep_dive": [
+        "2026-05-28",
+        "2026-09-05",
+        "2026-12-07"
+      ],
       "v2_route_animated_map": [
         "2026-05-29",
         "2026-11-06"
@@ -13738,9 +13756,6 @@
         "2026-09-01",
         "2026-10-20",
         "2026-12-01"
-      ],
-      "v4_dw_architecture_detail_deep_dive": [
-        "2026-12-07"
       ]
     },
     "reels": {
