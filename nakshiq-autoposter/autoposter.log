@@ -36252,3 +36252,15 @@ Date range: 2026-04-15 → 2026-12-06
 2026-12-07 18:35:55  INFO          Media ready: TAia9 (24,742,718 bytes · jodhpur__guide_m12.mp4)
 2026-12-07 18:36:04  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
 2026-12-07 12:15:16  INFO      LEGACY REELS OFF (nakshiq-autoposter/LEGACY_REELS_OFF) — --yt-short stands down
+2026-12-08 01:35:12  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-08 01:35:12  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-08 01:37:03  INFO          Requesting upload URL for mawphlang__map_reveal__instagram.mp4 (17,961,457 bytes, video/mp4)
+2026-12-08 01:37:06  INFO          Uploading to R2 (timeout=300s)...
+2026-12-08 01:37:19  INFO          R2 PUT OK. Confirming...
+2026-12-08 01:37:22  INFO          Media ready: Rbv5S (17,961,457 bytes · mawphlang__map_reveal__instagram.mp4)
+2026-12-08 01:37:38  WARNING   [instagram/nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText.", 'Could not inspect video https://media.outstand.so/0XeFVbIRO5o8Z8lwNljn3LJiuLULfLa1/050a5ce5-9468-409f-9f9e-79ef6578674f.mp4: Container returned 500: Error proxying request to container: Container is taking too long to accept the connection; the application could be overwhelmed with load. It will be published as-is.']
+2026-12-08 01:40:00  INFO          Requesting upload URL for mawphlang__map_reveal__youtube.mp4 (17,965,031 bytes, video/mp4)
+2026-12-08 01:40:03  INFO          Uploading to R2 (timeout=300s)...
+2026-12-08 01:40:14  INFO          R2 PUT OK. Confirming...
+2026-12-08 01:40:17  INFO          Media ready: Zt2A0 (17,965,031 bytes · mawphlang__map_reveal__youtube.mp4)
+2026-12-08 01:40:31  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText.", 'Could not inspect video https://media.outstand.so/0XeFVbIRO5o8Z8lwNljn3LJiuLULfLa1/f173fdb7-11ae-4184-a9c2-934c81aadc6a.mp4: Container returned 500: Error proxying request to container: Container is taking too long to accept the connection; the application could be overwhelmed with load. It will be published as-is.']
