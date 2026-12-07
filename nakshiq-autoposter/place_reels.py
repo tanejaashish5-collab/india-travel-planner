@@ -283,6 +283,45 @@ def ref_photo(slug: str) -> dict | None:
     return None
 
 
+def ref_photo2(slug: str) -> dict | None:
+    """A SECOND real Commons photo of the place, different from every photo already behind its clips
+    (opener, two_months), for the second opener: the filler that keeps the daily 350 Veo credits in use
+    once every place has its first opener (runway fell to 144 places on 2026-12-07). Same title rules as
+    ref_photo; cached as ref2.jpg; a cached pick that is rejected since, or that another storyboard of
+    the place now uses, is dropped and re-picked."""
+    import guide_reel as GR
+    dest = PHOTOS / slug / "ref2.jpg"
+    meta = dest.with_suffix(".json")
+    own = CLIPS / f"{slug}__opener2__photo.json"
+    used = {(_load(f, {}) or {}).get("title") for f in CLIPS.glob(f"{slug}__*__photo.json") if f != own}
+    used.discard(None)
+    # Not the same photo series either ("Kalimpong View 1" vs "View 3" is near the same frame)
+    stem = lambda t: re.sub(r"[\s_,-]*\(?\d{1,6}\)?\s*\.(jpe?g|png|tiff?|webp)$", "", t, flags=re.I).strip().lower()
+    stems = {stem(t) for t in used}
+    fresh = lambda t: stem(t) not in stems
+    if dest.exists() and meta.exists():
+        got = _load(meta, None)
+        t = re.sub(r"\.(jpe?g|png|tiff?|webp)$", "", (got or {}).get("title") or "", flags=re.I)
+        rejected = json.loads(GR.REJECT.read_text()).get("titles", []) if GR.REJECT.exists() else []
+        if not ((got or {}).get("title") in rejected or not fresh((got or {}).get("title") or "")
+                or ARTWORK.search(t)):
+            return got
+        for f in (dest, meta):
+            f.unlink(missing_ok=True)
+    nm = name(slug)
+    state = ((data().get("geo") or {}).get(slug) or {}).get("state_name") or ""
+    base = scenery_title(nm, state)
+    wide = lambda t: base(t) and bool(LANDSCAPE.search(t)) and not BUILDING.search(t) and fresh(t)
+    plain = lambda t: base(t) and not BUILDING.search(t) and fresh(t)
+    for ok in (wide, plain):
+        for q in (nm, f"{nm} {state}".strip()):
+            got = GR.commons_photo(q, nm, dest, set(used), date.today().month, need_month=False, max_gap=12,
+                                   title_ok=ok)
+            if got:
+                return got
+    return None
+
+
 LANDSCAPE = re.compile(r"\b(view|views|valley|landscape|panorama|panoramic|mountains?|hills?|peaks?|range|lake|river|"
                        r"forest|meadow|snow|sunset|sunrise|glacier|scenery|skyline|clouds?|beach|coast|backwaters?)\b", re.I)
 BUILDING = re.compile(r"\b(hotel|resort|guest ?house|homestay|cottage|lodge|room|restaurant|cafe|shop|store|office|school|"
@@ -814,7 +853,7 @@ def queue_tiny(slug: str) -> int:
 
 
 def _photo_ref(sb: str, slug: str) -> str:
-    c = ref_photo(slug)
+    c = ref_photo2(slug) if sb.endswith("__opener2") else ref_photo(slug)
     if not c:
         raise Refuse("no real Commons photo of the place to build from")
     photo = f"{sb}__photo.jpg"
@@ -886,20 +925,20 @@ def queue_two(slug: str, today: date) -> int:
     return len(new)
 
 
-def opener_sb(slug: str) -> str:
-    return f"{slug}__opener"
+def opener_sb(slug: str, n: int = 1) -> str:
+    return f"{slug}__opener" + ("" if n == 1 else str(n))
 
 
-def queue_opener(slug: str, today: date, dry: bool = False) -> int:
+def queue_opener(slug: str, today: date, dry: bool = False, n: int = 1) -> int:
     """One 8 s Veo clip of the real place, from a free still that recreates a real Commons photo in
     9:16 (10 credits). Founder 2026-11-05 picked these to use the daily Veo credits once two_months
     runs out: AI openers with no reference kept showing the wrong place (Darjeeling, Gokarna, Shillong,
     Munnar, Jodhpur, Tawang, Jaisalmer), so every place gets a real-looking opener ready for its reel."""
     if not dry and _cowork_window():
         raise SystemExit("15:30-21:00 local: Cowork is generating off the task file; not touching the queue")
-    sb = opener_sb(slug)
+    sb = opener_sb(slug, n)    # n=2: the second opener, from a different Commons photo (2026-12-07)
     if dry:
-        if not ref_photo(slug):
+        if not (ref_photo2(slug) if n == 2 else ref_photo(slug)):
             raise Refuse("no real Commons photo of the place to build from")
         photo = f"{sb}__photo.jpg"
     else:

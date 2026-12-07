@@ -93,10 +93,14 @@ def main(argv: list[str]) -> int:
     # also take the last 10 credits a run of 20s cannot (11-05 stopped at 340). tiny_world dropped 11-03.
     # A place that refuses (no usable Commons photo, no filmable note) is skipped; the next takes its turn.
     busy_two, busy_open = taken(rows, led, "__two_months"), taken(rows, led, "__opener")
+    busy_open2 = taken(rows, led, "__opener2")
     rest = [s for s in sorted((P.data().get("months") or {})) if s not in set(pool)]
+    # 2026-12-07: once a place has its first opener, a second from a DIFFERENT Commons photo is the next
+    # filler (first openers fell to 144 places left, about 4 days). Only after every first opener.
     order = ([("two_months", s) for s in pool if s not in busy_two]
-             + [("opener", s) for s in pool + rest if s not in busy_open])
-    cost = {"two_months": 20, "opener": 10}
+             + [("opener", s) for s in pool + rest if s not in busy_open]
+             + [("opener2", s) for s in pool + rest if s in busy_open and s not in busy_open2])
+    cost = {"two_months": 20, "opener": 10, "opener2": 10}
     if a.dry:
         print(f"[veo_fill] DRY wants {budget} credits (two_months room {two_room}); first in line: {order[:12]}")
         return 0
@@ -107,7 +111,8 @@ def main(argv: list[str]) -> int:
         if cost[fmt] > budget or (fmt == "two_months" and two_added >= two_room):
             continue
         try:
-            n = P.queue_two(slug, today) if fmt == "two_months" else P.queue_opener(slug, today)
+            n = (P.queue_two(slug, today) if fmt == "two_months"
+                 else P.queue_opener(slug, today, n=2 if fmt == "opener2" else 1))
         except P.Refuse as e:
             refused.append(f"{fmt}:{slug} ({e})")
             continue

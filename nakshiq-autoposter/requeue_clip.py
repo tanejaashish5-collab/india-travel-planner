@@ -60,7 +60,8 @@ if photo:    # pick every new photo BEFORE touching anything, so a place with no
         sb, slug = by[c]["storyboard"], by[c]["slug"]
         if sb in picked:
             continue
-        old = [place_reels.PHOTOS / slug / "ref.jpg", place_reels.PHOTOS / slug / "ref.json",
+        ref = "ref2" if sb.endswith("__opener2") else "ref"    # the second opener caches its own photo
+        old = [place_reels.PHOTOS / slug / f"{ref}.jpg", place_reels.PHOTOS / slug / f"{ref}.json",
                V / "clips" / f"{sb}__photo.jpg", V / "clips" / f"{sb}__photo.json"]
         keep = D / f"_photo_{sb}"
         keep.mkdir(exist_ok=True)
@@ -70,7 +71,8 @@ if photo:    # pick every new photo BEFORE touching anything, so a place with no
         try:
             place_reels._photo_ref(sb, slug)
             picked.add(sb)
-            print(f"[requeue] {sb}: new photo {(place_reels.ref_photo(slug) or {}).get('title')}")
+            got = json.loads((V / "clips" / f"{sb}__photo.json").read_text())
+            print(f"[requeue] {sb}: new photo {got.get('title')}")
         except place_reels.Refuse as e:
             for f in old:    # put the old photo back; this storyboard stays as it was
                 if (keep / f.name).exists():
@@ -103,7 +105,7 @@ for c in clips:
         archive(kf["clip"])
         kf["status"] = "pending"
         note += f"; still {kf['clip']} archived, pending (0 credits)"
-        if str(row.get("storyboard", "")).endswith("__opener"):
+        if str(row.get("storyboard", "")).endswith(("__opener", "__opener2")):
             kf["prompt"], row["prompt"], row["crowd"] = place_reels.opener_prompts(row["slug"], now.date())
             note += ", prompts refreshed"
     print(f"[requeue] {c}: clip archived to {D.name}/, {note}")
