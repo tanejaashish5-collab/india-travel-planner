@@ -36,20 +36,12 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-06",
-    "PdMu0_evening": "2026-12-06",
+    "PdMu0": "2026-12-07",
+    "PdMu0_evening": "2026-12-07",
     "PdMu0_carousel": "2026-12-06"
   },
-  "last_sync": "2026-12-06T22:00:05.595592+00:00",
+  "last_sync": "2026-12-07T16:33:23.289963+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "dwarka",
-      "date": "2026-11-22"
-    },
-    {
-      "destination_id": "kuttanad",
-      "date": "2026-11-22"
-    },
     {
       "destination_id": "bengaluru",
       "date": "2026-11-23"
@@ -177,6 +169,10 @@
     {
       "destination_id": "lothal",
       "date": "2026-12-06"
+    },
+    {
+      "destination_id": "murud-janjira",
+      "date": "2026-12-07"
     }
   ],
   "posted_formats": {
@@ -204,7 +200,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "collection_series",
       "score_card",
       "score_card",
       "data_carousel",
@@ -224,7 +219,8 @@
       "score_card",
       "data_carousel",
       "score_card",
-      "score_card"
+      "score_card",
+      "v4_dw_architecture_detail_deep_dive"
     ]
   },
   "post_log": [
@@ -13099,6 +13095,44 @@
       "destination": "lothal",
       "format": "carousel.window",
       "media_id": "carousel_window_2026-12-06"
+    },
+    {
+      "timestamp": "2026-12-07T07:36:15.912422+00:00",
+      "date": "2026-12-07",
+      "platform": "youtube",
+      "post_id": "diEdv",
+      "destination": "jodhpur",
+      "format": "scenario_guide",
+      "media_id": "TAia9"
+    },
+    {
+      "timestamp": "2026-12-07T14:38:28.556666+00:00",
+      "date": "2026-12-07",
+      "platform": "instagram",
+      "post_id": "1WDJO",
+      "destination": "mawphlang",
+      "format": "scenario_map_reveal",
+      "media_id": "Rbv5S"
+    },
+    {
+      "timestamp": "2026-12-07T14:40:40.124095+00:00",
+      "date": "2026-12-07",
+      "platform": "youtube",
+      "post_id": "xK0Ml",
+      "destination": "mawphlang",
+      "format": "scenario_map_reveal",
+      "media_id": "Zt2A0"
+    },
+    {
+      "timestamp": "2026-12-07T16:34:36.583290+00:00",
+      "date": "2026-12-07",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "WgMvD",
+      "destination": "murud-janjira",
+      "format": "v4_dw_architecture_detail_deep_dive",
+      "has_media": true,
+      "media_id": "v4_dw_architecture_detail_deep_dive-murud-janjira_01_cover.png"
     }
   ],
   "theme_usage": {
@@ -13284,9 +13318,6 @@
         "2026-09-06",
         "2026-09-30"
       ],
-      "kishtwar": [
-        "2026-09-07"
-      ],
       "ranthambore": [
         "2026-09-29"
       ],
@@ -13453,6 +13484,12 @@
       ],
       "raigad-fort": [
         "2026-12-06"
+      ],
+      "dakor": [
+        "2026-12-07"
+      ],
+      "murud-janjira": [
+        "2026-12-07"
       ]
     },
     "morning_formats": {
@@ -13701,6 +13738,9 @@
         "2026-09-01",
         "2026-10-20",
         "2026-12-01"
+      ],
+      "v4_dw_architecture_detail_deep_dive": [
+        "2026-12-07"
       ]
     },
     "reels": {
@@ -13772,9 +13812,6 @@
       "chopta": [
         "2026-09-05",
         "2026-09-24"
-      ],
-      "kishtwar": [
-        "2026-09-07"
       ],
       "ranthambore": [
         "2026-09-29"
@@ -13904,6 +13941,9 @@
       ],
       "neemrana": [
         "2026-12-06"
+      ],
+      "murud-janjira": [
+        "2026-12-07"
       ]
     },
     "audience_tags": {
@@ -13928,7 +13968,8 @@
         "2026-11-09",
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "families": [
         "2026-05-23",
@@ -14095,9 +14136,6 @@
       ]
     },
     "festivals": {
-      "be940991-410a-4a77-9c71-e41c890a71a4": [
-        "2026-09-07"
-      ],
       "40eff7cb-9008-4fb2-8060-d7638b17880d": [
         "2026-10-13"
       ],
@@ -14241,7 +14279,7 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "raigad-fort",
+    "shared_best": "dakor",
     "collection": "best-dhabas-on-highways"
   },
   "manual_skip_dests": {},

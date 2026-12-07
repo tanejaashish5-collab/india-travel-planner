@@ -36264,3 +36264,70 @@ Date range: 2026-04-15 → 2026-12-06
 2026-12-08 01:40:14  INFO          R2 PUT OK. Confirming...
 2026-12-08 01:40:17  INFO          Media ready: Zt2A0 (17,965,031 bytes · mawphlang__map_reveal__youtube.mp4)
 2026-12-08 01:40:31  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText.", 'Could not inspect video https://media.outstand.so/0XeFVbIRO5o8Z8lwNljn3LJiuLULfLa1/f173fdb7-11ae-4184-a9c2-934c81aadc6a.mp4: Container returned 500: Error proxying request to container: Container is taking too long to accept the connection; the application could be overwhelmed with load. It will be published as-is.']
+2026-12-07 16:32:06  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-07 16:32:06  INFO      ════════════════════════════════════════════════════════════
+2026-12-07 16:32:06  INFO      Nakshiq Autoposter · EVENING · 2026-12-07 · weekday=0
+2026-12-07 16:32:06  INFO      ════════════════════════════════════════════════════════════
+2026-12-07 16:32:06  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-07 16:33:23  INFO      Synced → 20 destinations · 100 traps · 4 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-07 16:33:23  INFO      brand_stamp: registered 433 destinations for overlay lookup
+2026-12-07 16:33:26  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-07 16:33:26  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-07 16:33:26  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-07 16:33:46  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-07 16:33:46  INFO      Evening format (balance→verification): v4_dw_architecture_detail_deep_dive [0% vs target 35%] (0/15 never featured)
+2026-12-07 16:33:46  INFO      Formats — IG: v4_dw_architecture_detail_deep_dive  ·  FB: v4_dw_architecture_detail_deep_dive  ·  Story: festival_alert  ·  Audience: backpackers
+2026-12-07 16:33:46  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 47
+2026-12-07 16:33:46  INFO      Audience filter 'backpackers' → no matches, using full pool.
+2026-12-07 16:33:46  INFO      Fingerprint dedup snapshot — 42 dests in 7d · 110 (dest,fmt) pairs in 30d · 261 media in 60d
+2026-12-07 16:33:46  INFO      Festival locked: Adivasi Mela (94/96 active festivals never featured)
+2026-12-07 16:33:49  INFO      Shared best destination locked: Dakor
+2026-12-07 16:33:49  INFO      Carousel locked (v4_dw_architecture_detail_deep_dive): dakor
+2026-12-07 16:33:49  INFO      [facebook/Nakshiq] Generating v4_dw_architecture_detail_deep_dive post...
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: darjeeling has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: coorg has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: shimla has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: gangtok has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: kalimpong has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: achabal has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: hampi has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: tungnath has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: madurai.mp4 in 60-day media window — SKIPPING
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: mussoorie has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: gurez-valley has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: munnar has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: anandpur-sahib has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: nainital has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: mathura has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: chopta has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: munsiyari has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: kasol has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: pahalgam has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: leh has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-07 16:33:49  INFO      v4_dw_architecture_detail_deep_dive: ozar.mp4 in 60-day media window — SKIPPING
+2026-12-07 16:33:49  INFO      [facebook/Nakshiq] Caption ready (605 chars, dest=murud-janjira)
+2026-12-07 16:33:55  INFO      [facebook/Nakshiq] dynamic render: 5 slide(s) for v4_dw_architecture_detail_deep_dive → uploading...
+2026-12-07 16:33:55  INFO          Requesting upload URL for v4_dw_architecture_detail_deep_dive-murud-janjira_01_cover.png (1,481,830 bytes, image/png)
+2026-12-07 16:33:57  INFO          Uploading to R2 (timeout=120s)...
+2026-12-07 16:33:58  INFO          R2 PUT OK. Confirming...
+2026-12-07 16:34:00  INFO          Media ready: Ad3Xz (1,481,830 bytes · v4_dw_architecture_detail_deep_dive-murud-janjira_01_cover.png)
+2026-12-07 16:34:00  INFO          Requesting upload URL for v4_dw_architecture_detail_deep_dive-murud-janjira_02.png (1,505,783 bytes, image/png)
+2026-12-07 16:34:02  INFO          Uploading to R2 (timeout=120s)...
+2026-12-07 16:34:04  INFO          R2 PUT OK. Confirming...
+2026-12-07 16:34:06  INFO          Media ready: xlLSe (1,505,783 bytes · v4_dw_architecture_detail_deep_dive-murud-janjira_02.png)
+2026-12-07 16:34:06  INFO          Requesting upload URL for v4_dw_architecture_detail_deep_dive-murud-janjira_03.png (1,521,586 bytes, image/png)
+2026-12-07 16:34:08  INFO          Uploading to R2 (timeout=120s)...
+2026-12-07 16:34:09  INFO          R2 PUT OK. Confirming...
+2026-12-07 16:34:11  INFO          Media ready: RbvFc (1,521,586 bytes · v4_dw_architecture_detail_deep_dive-murud-janjira_03.png)
+2026-12-07 16:34:11  INFO          Requesting upload URL for v4_dw_architecture_detail_deep_dive-murud-janjira_04.png (1,544,993 bytes, image/png)
+2026-12-07 16:34:12  INFO          Uploading to R2 (timeout=120s)...
+2026-12-07 16:34:13  INFO          R2 PUT OK. Confirming...
+2026-12-07 16:34:15  INFO          Media ready: Wvhrm (1,544,993 bytes · v4_dw_architecture_detail_deep_dive-murud-janjira_04.png)
+2026-12-07 16:34:15  INFO          Requesting upload URL for v4_dw_architecture_detail_deep_dive-murud-janjira_05_cta.png (45,644 bytes, image/png)
+2026-12-07 16:34:16  INFO          Uploading to R2 (timeout=120s)...
+2026-12-07 16:34:17  INFO          R2 PUT OK. Confirming...
+2026-12-07 16:34:19  INFO          Media ready: GWKmA (45,644 bytes · v4_dw_architecture_detail_deep_dive-murud-janjira_05_cta.png)
+2026-12-07 16:34:19  INFO      [facebook/Nakshiq] Publishing 5-slide carousel...
+2026-12-07 16:34:36  INFO      [facebook/Nakshiq] ✅ Published · Outstand=WgMvD · Platform=1040562729145369_122131597142700092
+2026-12-07 16:34:36  INFO      State saved. Run complete.
+2026-12-07 16:34:36  INFO      ════════════════════════════════════════════════════════════
