@@ -456,13 +456,77 @@ def crowded(slug: str, m: int, note: str) -> bool:
     return m in ((((data().get("crowd") or {}).get(slug)) or {}).get("peak_months") or [])
 
 
+# 2026-12-08: the 12-02 month notes say "well outside the monsoon months", "about 1 mm of rain",
+# "about 43 mm of rain"; the bare rain|monsoon cue turned all three Januaries into "heavy monsoon
+# rain pouring down" (Lansdowne, Mahabaleshwar, Mandi kf1, made 12-08). A rain amount or a negated
+# mention is not a look; a monthly total of 200 mm or more is.
+NOT_SEEN = [
+    r"\b(about|around|roughly|nearly|near|only|just|under|below|less than|barely)?\s*~?\d[\d,]*(\.\d+)?\s*mm\b( of (rain|rainfall|precipitation))?",
+    r"\b(well |safely |long )?(outside|after|before|beyond|past|post|pre|end of|tail of|clear of|free of)[- ]?(the )?"
+    r"(main |south-?west |north-?east |retreating |summer |winter )?monsoons?( months| season| rains?)?",
+    r"\b(no|little|scant|scarce|minimal|negligible|hardly any|rare|rarely|light|occasional|few|odd|brief)\s+"
+    r"(rain|rains|rainfall|showers?|monsoon|drizzle)",
+    r"\brain[- ]?(free|shadow)\b",
+    r"\bhot[- ]springs?\b|\b(before|ahead of) the (heat|hot season|summer)\b|\bheat (eases|is gone|is over)\b|\bnot (too )?hot\b",
+    r"\b(winter )?snow (is |has )?(mostly |largely |all |now )?(over|gone|melted|melting|cleared|thawed)\b|\b(no|little) snow\b",
+    r"\b(the )?(hot season|heat|summer|monsoon|rains)( months)?( is| are| stays)? (still )?(a month or two |weeks |months )?(away|ahead|to come)\b",
+]
+
+
+def _visible(note: str) -> str:
+    mm = [float(x.replace(",", "")) for x in re.findall(r"(\d[\d,]*(?:\.\d+)?)\s*mm\b", note)]
+    for p in NOT_SEEN:
+        note = re.sub(p, " ", note, flags=re.I)
+    return note + (" heavy rain" if mm and max(mm) >= 200 else "")
+
+
+# The bare word is not enough: "rain is down to about 77 mm", "the final dry month before the rain",
+# "almost rain-free" all matched. Rain is drawn only when the note says it is heavy (or 200 mm+).
+RAIN_SEEN = (r"heavy (rain|rains|showers|monsoon|downpours?)|downpour|torrential|lashing|(?<!winter's )wettest(?! winter)|cloudburst|"
+             r"monsoon (is )?(at its )?(peak|in full|rains|arrives|sets in|breaks|downpours?)|"
+             r"(peak|full|height of the|height of|mid-|core|heart of the|heart of|deep) ?monsoon|"
+             r"rains? (falls? )?(every day|daily|most days|almost daily|on most days)|rainy season|very wet|"
+             r"(is|stays|turns|gets) (very |really )?wet\b|wet season|peak of the monsoon|deep in the monsoon|into the monsoon|(is|are|stays) in the monsoon|"
+             r"still monsoon|monsoon rains?\b|for the monsoon|heaviest rain|(rain|rains) (is |are |stays |remain )?(still )?heavy|"
+             r"still heavy|(start|starts|bring|brings) the (monsoon|rains)|the rains (arrive|begin|start|set in)|"
+             r"(rain|rains) (can )?floods?|flooded|waterlogged")
+DRY_NOTE = re.compile(r"\bdry|driest|rain[- ]free|eases?\b|easing|down to|falls? (away|to)|before the (rain|monsoon)|"
+                      r"little rain|nil|withdraw|well behind|(monsoon|rains?) (is |are )?(over|behind|gone|done)", re.I)
+
+
+# Same over-reading for snow (2026-12-08): "snow is possible but not certain", "late snow can still
+# sit at Tosh", "snow often blocks the upper road" each asked for deep snow over the town itself.
+SNOW_HEDGE = re.compile(r"possible|not certain|cannot be counted|can't be counted|not every|few spells|occasional|"
+                        r"\bover\b|upper|at the (peak|shrine|top)|on the (passes|peak|ridge)|up high|higher|road|late snow|"
+                        r"varies|stand-in|nearby|away|may or may not|may not|tapers?|rain or snow|\bpeak\b", re.I)
+
+
+def snowy(note: str) -> bool:
+    """Snow over the place itself: a sentence names snow (the CUES snow pattern) and does not hedge it."""
+    pat = CUES[4][0]
+    return any(re.search(pat, x, re.I) and not SNOW_HEDGE.search(x)
+               for x in re.split(r"(?<=[.!?;])\s+", _visible(note)))
+
+
+def rainy(note: str, m: int) -> bool:
+    """Heavy rain a camera should show: said outright, 150 mm+, or a plain rain/monsoon mention in
+    June to September that no dry word or small total undercuts."""
+    seen = _visible(note)
+    if re.search(RAIN_SEEN, seen, re.I):
+        return True
+    mm = [float(x.replace(",", "")) for x in re.findall(r"(\d[\d,]*(?:\.\d+)?)\s*mm\b", note)]
+    return (6 <= m <= 9 and bool(re.search(CUES[0][0], seen, re.I)) and not DRY_NOTE.search(note)
+            and (not mm or max(mm) >= 100))
+
+
 def scene(slug: str, m: int) -> dict | None:
     """What a month's clip must show, built only from that month's note. None when the note names
     nothing a camera can see (then the month cannot be shown honestly)."""
     note = month_note(slug, m)
+    seen = _visible(note)
     looks, motion, sound = [], "", ""
-    for pat, look, mo, so in CUES:
-        if re.search(pat, note, re.I):
+    for i, (pat, look, mo, so) in enumerate(CUES):
+        if (rainy(note, m) if i == 0 else snowy(note) if i == 4 else re.search(pat, seen, re.I)):
             looks.append(look)
             motion = motion or mo
             sound = sound or so
