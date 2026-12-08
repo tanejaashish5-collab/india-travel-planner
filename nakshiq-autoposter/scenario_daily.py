@@ -501,6 +501,11 @@ def publish(dry: bool = False, kind: str = "story") -> int:
             if posted:
                 published += 1
                 continue
+            import cost_gate as _cg
+            if _cg._DOWN:      # 12-08/12-09: a ledger blip sent an old cast reel out instead of the voiced one
+                _log(f"{plat}: voiced reels ready but the cost ledger is down after retries ({_cg._DOWN[0]}) — "
+                     "skipping the slot; the next :35 run tries again, no fallback reel")
+                continue
             _log(f"{plat}: voiced reels ready but none posted — falling back to the rotation")
         # FORMAT ROTATION (founder 2026-10-15: "every week we go through all these different
         # format once"). place_reels.slot() names today's format; off until ROTATION_START exists.

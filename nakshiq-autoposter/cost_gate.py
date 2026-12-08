@@ -17,9 +17,12 @@ before this gate existed) is held, and an unreachable database means "do not pos
 """
 from __future__ import annotations
 
+import http.client
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -48,15 +51,36 @@ def _rest(path: str, body: dict | None = None):
     key = (os.environ.get("SUPABASE_SERVICE_ROLE_KEY") or "").strip()
     if not url or not key:
         raise RuntimeError("NEXT_PUBLIC_SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY not in the environment")
-    req = urllib.request.Request(f"{url}/rest/v1/{path}", data=json.dumps(body).encode() if body is not None else None,
-                                 headers={"apikey": key, "Authorization": f"Bearer {key}",
-                                          "Content-Type": "application/json"}, method="POST" if body is not None else "GET")
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.loads(r.read())
+    if _DOWN:
+        raise RuntimeError(f"ledger still down after retries ({_DOWN[0]})")
+    last: Exception | None = None
+    for i, wait in enumerate((0, 4, 12)):
+        if wait:
+            time.sleep(wait)
+        req = urllib.request.Request(f"{url}/rest/v1/{path}", data=json.dumps(body).encode() if body is not None else None,
+                                     headers={"apikey": key, "Authorization": f"Bearer {key}",
+                                              "Content-Type": "application/json"}, method="POST" if body is not None else "GET")
+        try:
+            with urllib.request.urlopen(req, timeout=15) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code < 500 and e.code != 429:          # a real 4xx is our bug, not a blip: do not retry
+                raise
+            last = e
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException, OSError) as e:
+            last = e
+    _DOWN.append(str(last)[:120])                      # circuit breaker: later reels in this run fail fast
+    raise last                                         # type: ignore[misc]
+
+
+_DOWN: list[str] = []                                  # set once every retry of one call has failed
+_LEDGER_CACHE: dict[str, set[int]] = {}                # one fetch per destination per run (IG + YT share it)
 
 
 def ledger_values(slug: str) -> set[int]:
     """Every rupee value the site can show for this destination today."""
+    if slug in _LEDGER_CACHE:
+        return _LEDGER_CACHE[slug]
     vals: set[int] = set()
     for r in _rest(f"destination_costs?destination_id=eq.{slug}&select=typical_inr,range_low_inr,range_high_inr"):
         vals.update(int(v) for v in r.values() if v)
@@ -67,6 +91,7 @@ def ledger_values(slug: str) -> set[int]:
         vals.update(int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", str((r.get("sleep") or {}).get("price_range_inr") or "")))
     for r in _rest(f"local_eateries?destination_id=eq.{slug}&select=price_per_head_inr"):
         vals.update(int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", str(r.get("price_per_head_inr") or "")))
+    _LEDGER_CACHE[slug] = vals
     return vals
 
 
