@@ -36372,3 +36372,40 @@ Date range: 2026-04-15 → 2026-12-06
 2026-12-07 21:00:20  INFO      [facebook/Nakshiq] ✅ carousel published (comparison) · post_id=FtapP
 2026-12-07 21:00:20  INFO      Carousel run complete (fmt=comparison, posted=True).
 2026-12-07 21:00:20  INFO      ════════════════════════════════════════════════════════════
+2026-12-08 03:38:51  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-08 03:38:51  INFO      ════════════════════════════════════════════════════════════
+2026-12-08 03:38:51  INFO      Nakshiq Autoposter · EVENING · 2026-12-08 · weekday=1
+2026-12-08 03:38:51  INFO      ════════════════════════════════════════════════════════════
+2026-12-08 03:38:51  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-08 03:39:38  INFO      Synced → 20 destinations · 100 traps · 4 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-08 03:39:38  INFO      brand_stamp: registered 433 destinations for overlay lookup
+2026-12-08 03:39:41  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-08 03:39:41  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-08 03:39:41  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-08 03:39:57  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-08 03:39:57  INFO      [diversity] feed: 37 → 28 options · cooldown dropped 9 (carousel, pillar:scenario_guide, pillar:scenario_map_reveal, pillar:verification seen <2d)
+2026-12-08 03:39:57  INFO      Evening format (balance→discovery): v3_tl_editorial_listicle [0% vs target 25%] (0/15 never featured)
+2026-12-08 03:39:57  INFO      Formats — IG: v3_tl_editorial_listicle  ·  FB: v3_tl_editorial_listicle  ·  Story: collection_spotlight
+2026-12-08 03:39:57  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 47
+2026-12-08 03:39:57  INFO      Fingerprint dedup snapshot — 42 dests in 7d · 108 (dest,fmt) pairs in 30d · 259 media in 60d
+2026-12-08 03:39:57  INFO      Collection locked: Mahabharata Trail — Walking the Epic (68/100 never featured)
+2026-12-08 03:39:59  INFO      Shared best destination locked: Nashik
+2026-12-08 03:39:59  INFO      Carousel locked (v3_tl_editorial_listicle): nashik
+2026-12-08 03:39:59  INFO      Carousel locked (collection_spotlight): no valid images found
+2026-12-08 03:39:59  INFO      [facebook/Nakshiq] Generating v3_tl_editorial_listicle post...
+2026-12-08 03:39:59  INFO      v3_tl_editorial_listicle: darjeeling.mp4 in 60-day media window — SKIPPING
+2026-12-08 03:39:59  INFO      v3_tl_editorial_listicle: madurai.mp4 in 60-day media window — SKIPPING
+2026-12-08 03:39:59  INFO      v3_tl_editorial_listicle: mathura.mp4 in 60-day media window — SKIPPING
+2026-12-08 03:39:59  INFO      v3_tl_editorial_listicle: munsiyari.mp4 in 60-day media window — SKIPPING
+2026-12-08 03:39:59  INFO      v3_tl_editorial_listicle: ozar.mp4 in 60-day media window — SKIPPING
+2026-12-08 03:39:59  INFO      v3_tl_editorial_listicle: colva-benaulim.mp4 in 60-day media window — SKIPPING
+2026-12-08 03:39:59  INFO      [facebook/Nakshiq] Caption ready (415 chars, dest=raigad-fort)
+2026-12-08 03:39:59  INFO      [facebook/Nakshiq] dynamic render: 1 slide(s) for v3_tl_editorial_listicle → uploading...
+2026-12-08 03:39:59  INFO          Requesting upload URL for v3_tl_editorial_listicle-raigad-fort.png (78,694 bytes, image/png)
+2026-12-08 03:40:01  INFO          Uploading to R2 (timeout=120s)...
+2026-12-08 03:40:02  INFO          R2 PUT OK. Confirming...
+2026-12-08 03:40:04  INFO          Media ready: GW9Bv (78,694 bytes · v3_tl_editorial_listicle-raigad-fort.png)
+2026-12-08 03:40:04  INFO      [facebook/Nakshiq] Publishing 1-slide carousel...
+2026-12-08 03:40:18  INFO      [facebook/Nakshiq] ✅ Published · Outstand=7vMpw · Platform=1040562729145369_122131643246700092
+2026-12-08 03:40:18  INFO      State saved. Run complete.
+2026-12-08 03:40:18  INFO      ════════════════════════════════════════════════════════════

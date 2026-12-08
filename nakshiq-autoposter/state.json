@@ -36,20 +36,12 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-07",
-    "PdMu0_evening": "2026-12-07",
+    "PdMu0": "2026-12-08",
+    "PdMu0_evening": "2026-12-08",
     "PdMu0_carousel": "2026-12-07"
   },
-  "last_sync": "2026-12-07T16:33:23.289963+00:00",
+  "last_sync": "2026-12-08T03:39:38.360738+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "bengaluru",
-      "date": "2026-11-23"
-    },
-    {
-      "destination_id": "chennai",
-      "date": "2026-11-23"
-    },
     {
       "destination_id": "mumbai",
       "date": "2026-11-24"
@@ -177,6 +169,10 @@
     {
       "destination_id": "dhanaulti",
       "date": "2026-12-07"
+    },
+    {
+      "destination_id": "raigad-fort",
+      "date": "2026-12-08"
     }
   ],
   "posted_formats": {
@@ -205,7 +201,6 @@
     ],
     "PdMu0": [
       "score_card",
-      "score_card",
       "data_carousel",
       "v2_tourist_trap_split",
       "score_card",
@@ -224,7 +219,8 @@
       "data_carousel",
       "score_card",
       "score_card",
-      "v4_dw_architecture_detail_deep_dive"
+      "v4_dw_architecture_detail_deep_dive",
+      "v3_tl_editorial_listicle"
     ]
   },
   "post_log": [
@@ -13146,6 +13142,17 @@
       "destination": "dhanaulti",
       "format": "carousel.comparison",
       "media_id": "carousel_comparison_2026-12-07"
+    },
+    {
+      "timestamp": "2026-12-08T03:40:18.615474+00:00",
+      "date": "2026-12-08",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "7vMpw",
+      "destination": "raigad-fort",
+      "format": "v3_tl_editorial_listicle",
+      "has_media": true,
+      "media_id": "v3_tl_editorial_listicle-raigad-fort.png"
     }
   ],
   "theme_usage": {
@@ -13496,13 +13503,17 @@
         "2026-12-05"
       ],
       "raigad-fort": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-08"
       ],
       "dakor": [
         "2026-12-07"
       ],
       "murud-janjira": [
         "2026-12-07"
+      ],
+      "nashik": [
+        "2026-12-08"
       ]
     },
     "morning_formats": {
@@ -13756,6 +13767,9 @@
         "2026-09-01",
         "2026-10-20",
         "2026-12-01"
+      ],
+      "v3_tl_editorial_listicle": [
+        "2026-12-08"
       ]
     },
     "reels": {
@@ -13959,6 +13973,9 @@
       ],
       "murud-janjira": [
         "2026-12-07"
+      ],
+      "raigad-fort": [
+        "2026-12-08"
       ]
     },
     "audience_tags": {
@@ -14143,6 +14160,9 @@
       ],
       "luxury-heritage-stays": [
         "2026-12-01"
+      ],
+      "mahabharata-trail": [
+        "2026-12-08"
       ]
     },
     "collection_carousel_dests:best-honeymoon": {
@@ -14280,7 +14300,8 @@
       "sarahan": [
         "2026-10-22"
       ]
-    }
+    },
+    "collection_carousel_dests:mahabharata-trail": {}
   },
   "infographic": {
     "last_topic_idx": 1,
@@ -14294,8 +14315,8 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "dakor",
-    "collection": "best-dhabas-on-highways"
+    "shared_best": "nashik",
+    "collection": "mahabharata-trail"
   },
   "manual_skip_dests": {},
   "data_carousel_floor_last": "2026-12-04",
