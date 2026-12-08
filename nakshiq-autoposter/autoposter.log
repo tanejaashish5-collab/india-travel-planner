@@ -36479,3 +36479,56 @@ Date range: 2026-04-15 → 2026-12-08
 2026-12-09 01:39:53  INFO          R2 PUT OK. Confirming...
 2026-12-09 01:39:56  INFO          Media ready: lkZaE (56,305,943 bytes · shimla__friends_swap__hi.mp4)
 2026-12-09 01:40:04  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-08 16:10:26  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-08 16:10:26  INFO      ════════════════════════════════════════════════════════════
+2026-12-08 16:10:26  INFO      Nakshiq Autoposter · EVENING · 2026-12-08 · weekday=1
+2026-12-08 16:10:26  INFO      ════════════════════════════════════════════════════════════
+2026-12-08 16:10:26  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-08 16:11:28  INFO      Synced → 20 destinations · 100 traps · 4 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-08 16:11:28  INFO      brand_stamp: registered 433 destinations for overlay lookup
+2026-12-08 16:11:31  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-08 16:11:31  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-08 16:11:31  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-08 16:11:46  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-08 16:11:46  INFO      [diversity] feed: 37 → 16 options · cooldown dropped 21 (carousel, pillar:discovery, pillar:scenario_friends_swap, pillar:scenario_guide, pillar:scenario_map_reveal, pillar:verification seen <2d)
+2026-12-08 16:11:46  INFO      Evening format (balance→verification): infographic [12% vs target 35%] (0/15 never featured)
+2026-12-08 16:11:46  INFO      Formats — IG: infographic  ·  FB: infographic  ·  Story: collection_spotlight
+2026-12-08 16:11:46  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 49
+2026-12-08 16:11:46  INFO      Delegating evening slot → infographic visual pipeline
+2026-12-08 16:11:46  INFO      ════════════════════════════════════════════════════════════
+2026-12-08 16:11:46  INFO      Nakshiq Autoposter · INFOGRAPHIC · 2026-12-08 · weekday=1
+2026-12-08 16:11:46  INFO      ════════════════════════════════════════════════════════════
+2026-12-08 16:11:49  INFO      Generated 5 slides: topic=hidden_gems, theme=datacard
+2026-12-08 16:11:49  INFO          Requesting upload URL for infographic_infographic_hidden_gems_datacard_01_cover.jpg (102,488 bytes, image/jpeg)
+2026-12-08 16:11:51  INFO          Uploading to R2 (timeout=120s)...
+2026-12-08 16:11:52  INFO          R2 PUT OK. Confirming...
+2026-12-08 16:11:55  INFO          Media ready: aunQo (102,488 bytes · infographic_infographic_hidden_gems_datacard_01_cover.jpg)
+2026-12-08 16:11:55  INFO        Uploaded: infographic_hidden_gems_datacard_01_cover.jpg (100 KB)
+2026-12-08 16:11:55  INFO          Requesting upload URL for infographic_infographic_hidden_gems_datacard_02_ajanta-caves.jpg (271,550 bytes, image/jpeg)
+2026-12-08 16:11:57  INFO          Uploading to R2 (timeout=120s)...
+2026-12-08 16:11:58  INFO          R2 PUT OK. Confirming...
+2026-12-08 16:12:00  INFO          Media ready: vBLbf (271,550 bytes · infographic_infographic_hidden_gems_datacard_02_ajanta-caves.jpg)
+2026-12-08 16:12:00  INFO        Uploaded: infographic_hidden_gems_datacard_02_ajanta-caves.jpg (265 KB)
+2026-12-08 16:12:00  INFO          Requesting upload URL for infographic_infographic_hidden_gems_datacard_03_alwar.jpg (234,159 bytes, image/jpeg)
+2026-12-08 16:12:02  INFO          Uploading to R2 (timeout=120s)...
+2026-12-08 16:12:03  INFO          R2 PUT OK. Confirming...
+2026-12-08 16:12:05  INFO          Media ready: n3FAi (234,159 bytes · infographic_infographic_hidden_gems_datacard_03_alwar.jpg)
+2026-12-08 16:12:05  INFO        Uploaded: infographic_hidden_gems_datacard_03_alwar.jpg (228 KB)
+2026-12-08 16:12:05  INFO          Requesting upload URL for infographic_infographic_hidden_gems_datacard_04_aurangabad.jpg (202,226 bytes, image/jpeg)
+2026-12-08 16:12:07  INFO          Uploading to R2 (timeout=120s)...
+2026-12-08 16:12:07  INFO          R2 PUT OK. Confirming...
+2026-12-08 16:12:09  INFO          Media ready: zgsHz (202,226 bytes · infographic_infographic_hidden_gems_datacard_04_aurangabad.jpg)
+2026-12-08 16:12:09  INFO        Uploaded: infographic_hidden_gems_datacard_04_aurangabad.jpg (197 KB)
+2026-12-08 16:12:09  INFO          Requesting upload URL for infographic_infographic_hidden_gems_datacard_06_cta.jpg (51,868 bytes, image/jpeg)
+2026-12-08 16:12:11  INFO          Uploading to R2 (timeout=120s)...
+2026-12-08 16:12:11  INFO          R2 PUT OK. Confirming...
+2026-12-08 16:12:13  INFO          Media ready: XQTCi (51,868 bytes · infographic_infographic_hidden_gems_datacard_06_cta.jpg)
+2026-12-08 16:12:13  INFO        Uploaded: infographic_hidden_gems_datacard_06_cta.jpg (50 KB)
+2026-12-08 16:12:13  INFO      All slides uploaded: 5 media objects
+2026-12-08 16:12:16  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-08 16:12:16  INFO      [facebook/Nakshiq] Publishing infographic carousel: hidden_gems/datacard...
+2026-12-08 16:12:16  INFO          Caption sanitizer: stripped 1 banned tags: ['#incredibleindia']
+2026-12-08 16:12:21  INFO      [facebook/Nakshiq] Infographic carousel posted successfully!
+2026-12-08 16:12:21  INFO      Infographic state updated: topic=hidden_gems, theme=datacard
+2026-12-08 16:12:21  INFO      State saved. Infographic run complete.
+2026-12-08 16:12:21  INFO      ════════════════════════════════════════════════════════════
