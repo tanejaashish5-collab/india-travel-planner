@@ -38,7 +38,7 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-08",
     "PdMu0_evening": "2026-12-08",
-    "PdMu0_carousel": "2026-12-07",
+    "PdMu0_carousel": "2026-12-08",
     "PdMu0_infographic": "2026-12-08"
   },
   "last_sync": "2026-12-08T16:11:28.135166+00:00",
@@ -173,6 +173,10 @@
     },
     {
       "destination_id": "raigad-fort",
+      "date": "2026-12-08"
+    },
+    {
+      "destination_id": "mangalore",
       "date": "2026-12-08"
     }
   ],
@@ -13172,6 +13176,15 @@
       "destination": "shimla",
       "format": "scenario_friends_swap",
       "media_id": "lkZaE"
+    },
+    {
+      "timestamp": "2026-12-08T19:44:44.034513+00:00",
+      "date": "2026-12-08",
+      "platform": "facebook",
+      "post_id": "Cq1gP",
+      "destination": "mangalore",
+      "format": "carousel.festival",
+      "media_id": "carousel_festival_2026-12-08"
     }
   ],
   "theme_usage": {
@@ -14379,7 +14392,15 @@
       "Mussoorie Winterline Carnival",
       "Hornbill Festival",
       "Feast of St Francis Xavier",
-      "Sunburn Festival"
+      "Sunburn Festival",
+      "Kambala (Buffalo Race)",
+      "Siddheshwara Jatre",
+      "Kochi-Muziris Biennale",
+      "Cochin Carnival",
+      "Wayanad Food Festival",
+      "Varkala Sivagiri Pilgrimage",
+      "Kovalam Literary Festival",
+      "Margazhi Music Season"
     ],
     "collection": [
       "dwadasa-jyotirlinga",
