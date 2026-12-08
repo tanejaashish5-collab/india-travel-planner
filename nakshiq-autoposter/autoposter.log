@@ -36463,3 +36463,19 @@ Date range: 2026-04-15 → 2026-12-06
 Date range: 2026-04-15 → 2026-12-08
 2026-12-08 06:10:31  INFO      ════════════════════════════════════════════════════════════
 2026-12-08 13:49:40  INFO      LEGACY REELS OFF (nakshiq-autoposter/LEGACY_REELS_OFF) — --yt-short stands down
+2026-12-09 01:35:24  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-09 01:35:24  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-09 01:35:57  INFO          Requesting upload URL for shimla__friends_swap__hi.mp4 (56,305,943 bytes, video/mp4)
+2026-12-09 01:36:00  INFO          Uploading to R2 (timeout=300s)...
+2026-12-09 01:36:26  INFO          R2 PUT OK. Confirming...
+2026-12-09 01:36:29  INFO          Media ready: pzyrX (56,305,943 bytes · shimla__friends_swap__hi.mp4)
+2026-12-09 01:36:30  INFO          Requesting upload URL for shimla__friends_swap__cover.jpg (415,803 bytes, image/jpeg)
+2026-12-09 01:36:33  INFO          Uploading to R2 (timeout=120s)...
+2026-12-09 01:36:35  INFO          R2 PUT OK. Confirming...
+2026-12-09 01:36:39  INFO          Media ready: 7OUQy (415,803 bytes · shimla__friends_swap__cover.jpg)
+2026-12-09 01:36:48  WARNING   [instagram/nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-09 01:39:22  INFO          Requesting upload URL for shimla__friends_swap__hi.mp4 (56,305,943 bytes, video/mp4)
+2026-12-09 01:39:25  INFO          Uploading to R2 (timeout=300s)...
+2026-12-09 01:39:53  INFO          R2 PUT OK. Confirming...
+2026-12-09 01:39:56  INFO          Media ready: lkZaE (56,305,943 bytes · shimla__friends_swap__hi.mp4)
+2026-12-09 01:40:04  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
