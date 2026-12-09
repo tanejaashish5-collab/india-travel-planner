@@ -1,0 +1,223 @@
+{
+ "id": "aizawl__window",
+ "slug": "aizawl",
+ "format": "window",
+ "series": "window",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 8 draft (round 3 after two review rounds)",
+ "vo": {
+  "hi": [
+   "आइज़ोल में क्रिसमस से पहले, मुख्य बाज़ार की करीब तीन किलोमीटर लंबी सड़क दिन में गाड़ियों के लिए बंद कर दी जाती है, ताकि ख़रीदारी की भीड़ आराम से चल सके।",
+   "फिर क्रिसमस ईव की रात शहर भर के चर्चों में प्रार्थना होती है, लोग मिलकर गाते हैं, और सड़कें रोशनी से सजी रहती हैं।",
+   "क्रिसमस पर लोग चर्च जाते हैं और अगले दिन मोहल्लों में दावत होती है, तो ज़्यादातर दुकानें बंद रहती हैं, और सत्ताईस को रविवार है, जब आइज़ोल वैसे भी आराम करता है।",
+   "तो ख़रीदारी क्रिसमस ईव तक निपटा लीजिए, ऐसा होटल चुनिए जहाँ खाना मिलता हो, और दूसरे राज्यों से आ रहे हैं तो इनर लाइन परमिट पहले ऑनलाइन बनवा लीजिए।",
+   "पिछले साल क्रिसमस ईव पर आइज़ोल के सारे होटल और होमस्टे भर गए थे, इसलिए अगर अभी तक कमरा नहीं मिला है, तो जनवरी में जाइए, जब दिन सूखे रहते हैं और अच्छा कमरा करीब सवा दो हज़ार का है।",
+   "उस दोस्त को टैग कीजिए जो क्रिसमस किसी नई जगह पर मनाना चाहता है।"
+  ]
+ },
+ "en_gloss": [
+  "In Aizawl before Christmas, about three kilometres of the main market road are closed to vehicles during the day, so the shopping crowds can move freely.",
+  "Then on Christmas Eve night churches across the city hold prayers, people sing together, and the streets are lit up.",
+  "On Christmas people go to church and the next day there are neighbourhood feasts, so most shops stay shut, and the 27th is a Sunday, when Aizawl rests anyway.",
+  "So finish your shopping by Christmas Eve, pick a hotel that serves meals, and if you're coming from another state, get the Inner Line Permit online in advance.",
+  "Last Christmas Eve every hotel and homestay in Aizawl was full, so if you haven't found a room, go in January, when the days are dry and a good room is about 2,250.",
+  "Tag the friend who wants to spend next Christmas somewhere different."
+ ],
+ "closer_kind": "tag",
+ "scenes": [
+  {
+   "bg": "photo:Aizawl market|aizawl bazar",
+   "hook": "Why is Aizawl's market<br><em>car-free before Christmas?</em>"
+  },
+  {
+   "kicker": "Before Christmas",
+   "lines": [
+    "<em>No-vehicle zone</em>: Chanmari to Zodin Square, about 3 km",
+    "Last year: 23, 24 and 31 Dec, 10:30 am to 4:30 pm",
+    "Check this year's notice from Aizawl traffic police",
+    "Christmas Eve night: church services, lit-up streets"
+   ],
+   "bg": "photo:Aizawl at night|aizawl night"
+  },
+  {
+   "kicker": "25 to 27 December 2026",
+   "lines": [
+    "Fri 25: Christmas, church",
+    "Sat 26: neighbourhood feasts",
+    "Sun 27: Aizawl's Sunday rest",
+    "Most shops shut"
+   ],
+   "bg": "photo:Aizawl City in 2023|aizawl city"
+  },
+  {
+   "kicker": "Plan around it",
+   "lines": [
+    "Shop by Christmas Eve",
+    "Pick a hotel that serves meals",
+    "Inner Line Permit for every Indian from outside Mizoram: ilp.mizoram.gov.in"
+   ],
+   "bg": "photo:Chaltlang veng view Aizawl|chaltlang"
+  },
+  {
+   "kicker": "A good room in Aizawl, January",
+   "big": "₹2,250",
+   "sub": "Christmas Eve 2025: every hotel and homestay in Aizawl sold out (Mizoram Tourism). January: dry days, nights around 11°C.",
+   "bg": "photo:Melthum veng Aizawl|melthum"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "Aizawl mein *Christmas se pehle*,",
+    "main bazaar ki kareeb *3 kilometre* lambi sadak",
+    "*din mein gaadiyon ke liye band* kar di jaati hai,",
+    "taaki *khareedari ki bheed* aaraam se chal sake."
+   ],
+   [
+    "Phir *Christmas Eve ki raat*",
+    "shehar bhar ke *churchon mein prarthana* hoti hai,",
+    "log *milkar gaate* hain,",
+    "aur sadkein *roshni se saji* rehti hain."
+   ],
+   [
+    "Christmas par log *church* jaate hain",
+    "aur agle din *mohallon mein daawat* hoti hai,",
+    "to *zyaadatar dukaanein band* rehti hain,",
+    "aur *27 ko Ravivaar* hai,",
+    "jab Aizawl waise bhi *aaraam* karta hai."
+   ],
+   [
+    "To *khareedari Christmas Eve tak* nipta lijiye,",
+    "aisa hotel chuniye jahan *khaana milta* ho,",
+    "aur doosre rajyon se aa rahe hain to",
+    "*Inner Line Permit* pehle online",
+    "banwa lijiye."
+   ],
+   [
+    "Pichhle saal *Christmas Eve* par",
+    "Aizawl ke *saare hotel aur homestay bhar* gaye the,",
+    "isliye agar abhi tak kamra nahi mila hai,",
+    "to *January* mein jaaiye, jab *din sookhe* rehte hain",
+    "aur achha kamra kareeb *₹2,250* ka hai."
+   ],
+   [
+    "Us dost ko *tag* kijiye",
+    "jo *Christmas*",
+    "*kisi nayi jagah* par manana chahta hai."
+   ]
+  ],
+  "en": [
+   [
+    "In Aizawl, *before Christmas*,",
+    "about *3 km* of the main market road",
+    "is *closed to vehicles by day*,",
+    "so the *shopping crowds* can move freely."
+   ],
+   [
+    "Then on *Christmas Eve night*",
+    "churches across the city *hold prayers*,",
+    "people *sing together*,",
+    "and the streets are *lit up*."
+   ],
+   [
+    "On Christmas people go to *church*",
+    "and the next day there are *neighbourhood feasts*,",
+    "so *most shops stay shut*,",
+    "and the *27th is a Sunday*,",
+    "when Aizawl *rests* anyway."
+   ],
+   [
+    "So *finish your shopping by Christmas Eve*,",
+    "pick a hotel that *serves meals*,",
+    "and if you're coming from another state,",
+    "get the *Inner Line Permit*",
+    "online in advance."
+   ],
+   [
+    "Last *Christmas Eve*,",
+    "*every hotel and homestay* in Aizawl was full,",
+    "so if you haven't found a room,",
+    "go in *January*, when the *days are dry*",
+    "and a good room is about *₹2,250*."
+   ],
+   [
+    "*Tag* the friend",
+    "who wants to spend *Christmas*",
+    "*somewhere new*."
+   ]
+  ]
+ },
+ "title": "Christmas week in Aizawl: what to plan around | NakshIQ",
+ "caption_lead": "Christmas week in Aizawl, and what to plan around. Before Christmas the district administration makes the main market road from Chanmari to Zodin Square, about 3 km, a daytime no-vehicle zone; last year it ran on 23, 24 and 31 December, 10:30 am to 4:30 pm, so check this year's notice from Aizawl traffic police. Christmas Eve night brings church services and lit-up streets. On 25 December people go to church, 26 December is for neighbourhood feasts and 27 December is a Sunday, so most shops stay shut: shop by Christmas Eve and choose a hotel that serves meals. Every Indian from outside Mizoram needs an Inner Line Permit (ilp.mizoram.gov.in). Last Christmas Eve every hotel and homestay in Aizawl sold out (Mizoram Tourism), so if you have no room yet, January is the better bet: dry days, and a good room is about ₹2,250 a night.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "peak",
+   "value": 2250
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Before Christmas, about 3 km of the main market road (Chanmari to Zodin Square) is a daytime no-vehicle zone (L1, hook). Card: 'last year 23, 24, 31 Dec, 10:30 am to 4:30 pm; check this year's notice' (no stale 2026 statement)",
+   "source": "2025 order (announced 12-13 Dec 2025 by the Aizawl district administration / Core Committee on Traffic Management): NE News https://nenews.in/mizoram/mizoram-govt-plans-to-table-firecrackers-regulation-bill-in-upcoming-budget-session/37682/ and Northeast Today https://northeasttoday.in/northeast/mizoram-government-to-table-bill-on-firecracker-regulation-during-festivals/ ('a nearly three-kilometre stretch from Chanmari to Zodin Square ... December 23, 24 and 31 from 10.30 am to 4.30 pm'); The Aizawl Post (Mizo) https://theaizawlpost.org/amp/no-vehicle-zone-ti-leh-dawn-2/ (set up every year for Christmas and New Year); DIPR 2023 notice https://dipr.mizoram.gov.in/post/kumin-no-vehicle-zone-siam-tur-chungchanga-sr-traffic-sp-thuchhuah (same stretch, 10 am to 4 pm); NE Now 20 Dec 2017 https://nenow.in/north-east-news/mizoram/strict-traffic-rules-to-be-enforced-in-aizawl-no-vehicle-zone-to-be-clamped.html (zone on 22, 23 and 30 Dec 2017, fetched); Assam Tribune older report (23 and 24 Dec)",
+   "status": "search snippets for 2023-2025, NE Now 2017 fetched. No 2026 order found as of 9 Dec 2026, so the voice says 'for several years' and the card and caption say the 2026 dates are not out"
+  },
+  {
+   "claim": "Christmas Eve night: church services across the city, singing, decorated / lit streets (L2)",
+   "source": "Northeast Live 24 Dec 2025 (churches held Christmas Eve services); Assam Tribune 24 Dec 2025 ('all streets in Aizawl had been decked up', per reviewer 1); AIR https://www.newsonair.gov.in/mizoram-gears-up-for-christmas-celebration-with-joy-unity-generosity ('Decorations of churches, roads, towns, and villages are in place'); myquicktrippers.com/blog/aizawl-in-december ('Zaikhawm, the congregational singing service', 'the lit-up streets')",
+   "status": "fetched (AIR, myquicktrippers)"
+  },
+  {
+   "claim": "Christmas Day church, next day community feasts (L3)",
+   "source": "AIR https://www.newsonair.gov.in/mizoram-gears-up-for-christmas-celebration-with-joy-unity-generosity : 'Christmas is celebrated for two days across the state', 'community feasts are organised on the second day'; myquicktrippers 'Urlawk zan, with special evening services'",
+   "status": "fetched"
+  },
+  {
+   "claim": "Most shops shut on 25 and 26 Dec (L3, single hedge 'ज़्यादातर')",
+   "source": "myquicktrippers (23 Nov 2026): 'most shops shut on Christmas Day (Friday, 25 December 2026) and stay quiet through the feast day'; Wikivoyage Aizawl: 'Almost all stores and restaurants are closed' on Sundays and holidays (per reviewer 1)",
+   "status": "WEAKEST: travel guides, no official source; hedged twice"
+  },
+  {
+   "claim": "Sunday 27 Dec 2026: Aizawl rests (L3)",
+   "source": "IANS via India.com https://www.india.com/news/palm-sunday-celebrated-in-mizoram-2-2011222/ ('all the shops and business establishments were closed'); waytoindia.com Aizawl guide; DB crowd_calendar 'Sunday is strictly observed'",
+   "status": "search snippets"
+  },
+  {
+   "claim": "Inner Line Permit needed by Indians from other states; online (L4)",
+   "source": "Mizoram DIPR press release https://dipr.mizoram.gov.in/post/inner-line-permit-ilp-chungchangah-lawngtlai-deputy-commissioner-chuan-a-hnuaia-mi-ang-hian-press-relaese-a-tichhuak (online via ilp.mizoram.gov.in from 01.11.2024, Mizo text); reviewer 1 confirmed via Mizoram Tourism and aizawl.nic.in",
+   "status": "DB ERROR: best_for_segments says 'Mizoram requires ILP/PAP for non-Indians'; ILP is required of Indians from outside the state (foreigners need a PAP). Needs a correction through the approval queue"
+  },
+  {
+   "claim": "Last Christmas Eve every hotel and homestay in Aizawl sold out; so January instead (L5)",
+   "source": "Northeast News 28 Dec 2025 https://nenews.in/mizoram/christmas-celebrations-draw-tourist-rush-to-mizoram-boosted-by-rail-connectivity-festive-events/38388/ and Assam Tribune https://assamtribune.com/north-east/railway-line-winter-festivals-fuel-year-end-tourism-boom-in-mizoram-1602628 : Mizoram Tourism Director R Lalrodingi said all hotels and homestays in Aizawl were completely sold out on Christmas Eve; minister: fully booked since November. January: fact pack months.1 score 5 'go', who_should_go 'Ridge-city sightseers who prefer dry spells', who_should_avoid 'People who find 11-degree nights too cool'; January is not in DB crowd_calendar peak_months [10, 11, 3, 4]",
+   "status": "search snippets (news); DB. The voice does not claim January is less crowded, only dry"
+  },
+  "24, 25, 26 Dec 2026 Mizoram state holidays (card frame; voice no longer claims 'state holiday'): GAD F 23012/36/2025-ESTT-GAD via labourcodes360 and greytHR",
+  "costs aizawl hotel-mid peak (months 10, 11, 12, 1, 2, 3, 4) typical 2250, fact pack fetched 2026-12-09; now quoted for January (same ledger value), as 'about'. No score on the price card",
+  "card: January nights around 11°C (DB months.1 '11-degree nights')",
+  "photos checked 2026-12-09 with the renderer's own commons_photo filters (read-only probe, thumbnails looked at): 'Aizawl Bazar.JPG' (crowded market lane), 'Aizawl at night.jpg', 'Aizawl City in 2023.jpg' (street with shutters down), 'Chaltlang veng view , Aizawl city Mizoram - panoramio.jpg', 'Melthum veng, Aizawl, Mizoram, india - panoramio.jpg'; five different files, all >= 3,000 px short side. Commons has no Aizawl Christmas photo, so no scene claims to show Christmas",
+  "NOT used: 'the whole city comes out' (round 1: sources say crowds, not the whole city); 'restaurants shut' (blogs only; the voice now says only pick a hotel that serves meals); Christmas stars / firecrackers (sources conflict); Ruai feast name; Christmas parade (2025 only); 'City of Lights' label; why_special superlatives ('most literate', 'zero begging', 'one of Asia's largest churches'); Pawl Kut; every eatery"
+ ],
+ "weakest_claim": "'most shops stay shut' on 25 and 26 December rests on travel guides (myquicktrippers, Wikivoyage) plus AIR's feast-day note.",
+ "spoken_numbers": [
+  "तीन (about 3 km, Chanmari to Zodin Square)",
+  "सत्ताईस (Sunday 27 December)",
+  "सवा दो हज़ार (₹2,250 hotel-mid, January, peak ledger)"
+ ],
+ "cover": {
+  "style": "A",
+  "image": "photo:Aizawl market|aizawl bazar",
+  "hook": "Why is Aizawl's market|*car-free before Christmas?*"
+ },
+ "revisions": [
+  "2026-12-09 round 2: hook narrowed to the main market road, daytime, 'for several years' (no 2026 order yet); card carries the 2025 stretch, dates and hours; L3 reframed as church and feast days, shops 'often' shut; restaurant claim dropped; L4 permit line rewritten; price moved to its own line; 10/10 score removed; closer now tags someone planning Christmas in Aizawl",
+  "2026-12-09 round 3: hook line no longer opens on a hedge; card says 'last year ... check this year's notice' (no date-stale line); L3 grammar and Sunday fixed; L5 says honestly that hotels sold out last Christmas Eve and points to January; closer now about next Christmas"
+ ],
+ "music": "cinematic-drawing-the-sky-797",
+ "music_start": 0,
+ "scrim_top": 0.8
+}

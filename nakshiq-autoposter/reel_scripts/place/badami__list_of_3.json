@@ -1,0 +1,183 @@
+{
+ "id": "badami__list_of_3",
+ "slug": "badami",
+ "format": "list_of_3",
+ "series": "list_of_3",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 8 draft",
+ "vo": {
+  "hi": [
+   "कर्नाटक में एक दुर्गा मंदिर है, जिसका नाम शायद देवी पर नहीं, बल्कि एक क़िले पर पड़ा, और ये उन तीन जगहों में से एक है जो आप बादामी से एक दिन में देख सकते हैं।",
+   "पहली, ऐहोले का यही मंदिर, जिसे सूर्य का मंदिर माना जाता है, पर कहा जाता है कि बाद में इसकी छत पर निगरानी का बुर्ज बना, यानी एक दुर्ग, और इसीलिए इसे दुर्गा मंदिर कहने लगे।",
+   "दूसरी, बादामी की गुफाएँ, जो लाल बलुआ पत्थर की चट्टान काटकर बनीं, और वहाँ की पहली गुफा में नाचते शिव के अठारह हाथ हैं।",
+   "और तीसरी, पट्टदकल, जहाँ चालुक्य राजाओं का राजतिलक होता था, और उत्तर और दक्षिण, दोनों शैलियों के मंदिर साथ खड़े हैं, और ये यूनेस्को की विश्व धरोहर भी है।",
+   "दिसंबर में यहाँ मौसम सूखा रहता है और गुफाओं तक सीढ़ियाँ खड़ी हैं, तो सुबह की ठंडक में चढ़िए, और फिर टैक्सी लेकर बाक़ी दोनों देख लीजिए।",
+   "उस दोस्त को टैग कीजिए जो कहता है कि हम्पी देख लिया तो सब देख लिया।"
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "photo:Durga Temple Aihole cloud|durga cloud",
+   "hook": "A <em>Durga temple</em><br>not named for Durga?"
+  },
+  {
+   "kicker": "1 · Aihole",
+   "lines": [
+    "<em>Durga Temple</em>, with a rounded (apsidal) back",
+    "Believed to have been a <em>Surya</em> temple",
+    "Name said to come from a <em>durg</em> (fort lookout) later built on its roof; sources differ",
+    "About 10 km beyond Pattadakal"
+   ],
+   "bg": "photo:Durga temple Aihole|durga aihole"
+  },
+  {
+   "kicker": "2 · Badami caves",
+   "lines": [
+    "<em>Cave 1</em>: Shiva dancing, with 18 arms",
+    "Four caves cut into red sandstone",
+    "Cave 3 is dated 578 CE by its inscription"
+   ],
+   "bg": "photo:Nataraja Badami cave 1|nataraja"
+  },
+  {
+   "kicker": "3 · Pattadakal",
+   "lines": [
+    "<em>UNESCO World Heritage</em> site since 1987",
+    "Where Chalukya kings were crowned",
+    "Northern and southern temple styles side by side",
+    "About 23 km from Badami"
+   ],
+   "bg": "photo:Pattadakal temples|pattadakal"
+  },
+  {
+   "kicker": "Go in",
+   "big": "December",
+   "line": "NakshIQ score <em>10/10</em>",
+   "sub": "Dry, highs near 28.5°C, nights near 15°C. The cave steps are steep: climb early, then take a taxi to Aihole and Pattadakal.",
+   "bg": "photo:Agastya lake Badami|agastya"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "Karnataka mein ek *Durga mandir* hai,",
+    "jiska naam shaayad *Devi par nahi*,",
+    "balki ek *qile* par pada,",
+    "aur ye un *teen jagahon* mein se ek hai",
+    "jo aap Badami se *ek din* mein dekh sakte hain."
+   ],
+   [
+    "Pehli, *Aihole* ka yahi mandir,",
+    "jise *Surya ka mandir* maana jaata hai,",
+    "par kaha jaata hai ki baad mein iski chhat par *nigraani ka burj* bana,",
+    "yaani ek *durg*,",
+    "aur isiliye ise *Durga mandir* kehne lage."
+   ],
+   [
+    "Doosri, *Badami ki gufaayein*,",
+    "jo *laal balua patthar* ki chattan kaatkar banin,",
+    "aur wahan ki pehli gufa mein",
+    "naachte Shiv ke *18 haath* hain."
+   ],
+   [
+    "Aur teesri, *Pattadakal*,",
+    "jahan Chalukya raajaon ka *raajtilak* hota tha,",
+    "aur *uttar aur dakshin*, dono shailiyon ke mandir saath khade hain,",
+    "aur ye *UNESCO* ki vishwa dharohar bhi hai."
+   ],
+   [
+    "*December* mein yahan mausam *sookha* rehta hai",
+    "aur gufaon tak *seedhiyan khadi* hain,",
+    "to *subah ki thandak* mein chadhiye,",
+    "aur phir *taxi* lekar baaki dono dekh lijiye."
+   ],
+   [
+    "Us dost ko *tag* kijiye jo kehta hai",
+    "ki *Hampi dekh liya*",
+    "to *sab dekh liya*."
+   ]
+  ],
+  "en": [
+   [
+    "In Karnataka there's a *Durga temple*",
+    "probably named not for the goddess",
+    "but for a *fort*,",
+    "and it's one of *three places*",
+    "you can see from Badami in *a single day*."
+   ],
+   [
+    "One: this temple at *Aihole*,",
+    "believed to have been a *Surya (sun) temple*,",
+    "but it's said a *lookout tower* later went up on its roof,",
+    "a *durg*, a fort,",
+    "and that's why it came to be called the *Durga temple*."
+   ],
+   [
+    "Two: the *Badami caves*,",
+    "cut into *red sandstone* cliffs,",
+    "and in the first cave,",
+    "the dancing Shiva has *18 arms*."
+   ],
+   [
+    "And three: *Pattadakal*,",
+    "where Chalukya kings were *crowned*,",
+    "where *northern and southern* style temples stand together,",
+    "and it's a *UNESCO* World Heritage Site too."
+   ],
+   [
+    "*December* is *dry* here",
+    "and the cave steps are *steep*,",
+    "so climb in the *cool of the morning*,",
+    "then take a *taxi* to see the other two."
+   ],
+   [
+    "*Tag* the friend who says",
+    "*seen Hampi*,",
+    "*seen it all*."
+   ]
+  ]
+ },
+ "title": "A Durga temple not named for Durga? 3 places near Badami | NakshIQ",
+ "caption_lead": "Three places you can see in one day from Badami. At Aihole, the Durga Temple, with its rounded apsidal back, is believed to have been built for Surya; its name is said to come from a durg, a fortified lookout later built on its roof (accounts differ), rather than from the goddess. Badami's cave temples are cut into red sandstone, and the dancing Shiva in Cave 1 has 18 arms. Pattadakal, about 23 km from Badami, is where Chalukya kings were crowned, its temples in northern and southern styles stand side by side, and it is a UNESCO World Heritage Site. December is dry with cool mornings: climb the steep cave steps early, then take a taxi to the other two. A good room in Badami is about ₹3,850 a night in December.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "peak",
+   "value": 3850
+  }
+ ],
+ "facts": [
+  "Badami caves cut into sandstone; Cave 1 Nataraja: 'with 18 arms (9 in left and 9 on right)' expressing dance positions, 'about 9x9=81 combinations' of Natya mudras; 'The 4 caves are all in the escarpment of the hill'; Cave 3 inscription records dedication by Mangalesha in Saka 500 = 578/579 CE: https://en.wikipedia.org/wiki/Badami_cave_temples (fetched 2026-12-09). Fact pack why_special agrees ('Cave 1 has a dancing 18-armed Nataraja', 'red sandstone cliffs', 'Cave 3 (578 CE)')",
+  "Aihole Durga Temple: 'Originally dedicated to Sūrya' (Dhaky and Meister: a 1970s inscription says Kumara built it for Aditya); 'now named Durga because a durg or fortified lookout was constructed on top of it' after the 13th century; 'notable for its apsidal plan': https://en.wikipedia.org/wiki/Durga_temple,_Aihole. Roof lookout also in https://manishjaishree.com/durga-temple-aihole/ ; Deccan Herald gives instead 'proximity to the fort (durg) wall': https://deccanherald.com/supplements/travel/aihole-its-alluring-charm-725651.html. No ASI text found. Voice hedges all three steps: 'शायद' (L1, name), 'माना जाता है' (Surya), 'कहा जाता है' (roof lookout); payoff spelt out: दुर्ग, 'इसीलिए ... दुर्गा मंदिर कहने लगे'",
+  "Pattadakal: name glossed 'Stone of coronation'; Chalukyas used the site for coronations (e.g. Vinayaditya); UNESCO 1987; 'a harmonious blend of architectural forms from northern and southern India' (UNESCO wording quoted there); Nagara and Dravida temples side by side; 'about 23 km from Badami and about 9.7 km from Aihole': https://en.wikipedia.org/wiki/Pattadakal (whc.unesco.org/en/list/239 returned 403 to the fetcher). Voice no longer says UNESCO listed it BECAUSE of the style blend (round 1): it says 'and it is also World Heritage'",
+  "December: reel-data months.12 5=10/10 'Dry, with the lowest daytime highs of any month, about 28.5C, and nights near 15C'; fact pack kids.concerns 'Steep cave steps' (so: climb in the morning cool)",
+  "Closer: fact pack trap_swaps as_alternative hampi -> badami 'Badami cave temples are equally spectacular, older' (the voice does not repeat 'older' or crowd numbers)",
+  "Cost: destination_costs hotel-mid peak (months 10-3) typical 3850 (caption only, 'about')",
+  "PHOTOS dry-run 2026-12-09 (same selection rules as guide_reel.commons_photo, all >=900 px short side, all distinct): s1 + cover 'Durga Temple - Aihole with a chunck of cloud.jpg' 5000x3333; s2 'Badami, cave 1, Nataraja, dancing Shiva (9841987336).jpg' 3456x5184; s3 'Aihole, Durga Temple (9842647605).jpg' 5184x3456; s4 'Pattadakal. Galaganatha Temple from the North.jpg' 2732x2732; s5 'Agastya Lake with Badami Temples.jpg' 4032x3024. Eyeballed on a contact sheet: each shows the named place",
+  "DB ERRORS: best_for_segments says Pattadakal '16km' and Aihole '35km' while why_special says Pattadakal 22 km, Aihole 44 km; Wikipedia gives Pattadakal ~23 km from Badami and Aihole ~9.7 km beyond it. why_special 'India's oldest firmly-dated Hindu cave temples' is Wikipedia's claim for Cave 3 only, not all four",
+  "NOT used: 'oldest firmly-dated Hindu cave temple' (true per Wikipedia for Cave 3, but a superlative); '81 dance poses' (Wikipedia gives 'about' 81 combinations: kept to 'different poses'); Queen Lokamahadevi built Virupaksha after Vikramaditya II's Pallava campaign (Wikipedia does not state the motive); Banashankari Jatre in January (lunar date for 2027 not checked; 2026 has an adhika masa); Sidlaphadi 10,000 BCE paintings (unverified); Hampi vs Badami visitor counts (unsourced); entry fees"
+ ],
+ "spoken_numbers": [
+  "तीन (3 places)",
+  "एक (एक दिन, one day)",
+  "अठारह (18 arms)",
+  "note: पहली/दूसरी/तीसरी and 'पहली गुफा' are ordinals"
+ ],
+ "cover": {
+  "style": "A",
+  "image": "photo:Durga Temple Aihole cloud|durga cloud",
+  "hook": "A Durga temple|*not named for Durga?*"
+ },
+ "weakest_claim": "L2 (Aihole), the roof-lookout origin of the name: Wikipedia + one blog; Deccan Herald gives a nearby fort wall instead. Hedged 'कहा जाता है'; the Surya dedication hedged 'माना जाता है'.",
+ "revisions": [
+  "2026-12-09 round 1 fixes (fact-check + reader + coordinator calls): L1 hedged and logic fixed (one of three places, not 'three such'); L3 now says what it is thought to have been (Surya) and the roof lookout, hedged; L4 'इसीलिए' causal UNESCO claim removed; L5 reason is steep steps + cool morning; L2 'लाल बलुआ पत्थर'",
+  "2026-12-09 round 2 fixes (fresh checkers + coordinator calls): Aihole moved to item one so the hook pays off at once; L1 hedge 'शायद' placed so it reads smoothly; roof lookout hedged 'कहा जाता है' and दुर्ग to दुर्गा spelt out; 'असल में' dropped; L4 comma splice fixed; en L1 'unusual' dropped; spoken_numbers lists एक दिन"
+ ],
+ "music": "uplifting-yeah-yeah-271",
+ "music_start": 0,
+ "scrim_top": 0.85
+}

@@ -1,0 +1,157 @@
+{
+ "id": "somnath__odd_thing",
+ "slug": "somnath",
+ "format": "odd_thing",
+ "series": "odd_thing",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 8 draft (round 3 after two review rounds)",
+ "vo": {
+  "hi": [
+   "सोमनाथ में एक और सोमनाथ मंदिर है, जहाँ सोमनाथ महादेव एक तहखाने में विराजमान हैं।",
+   "इसे इंदौर की रानी अहिल्याबाई होल्कर ने अठारहवीं सदी में, आज के बड़े मंदिर से बहुत पहले बनवाया था, और लोग इसे पुराना सोमनाथ कहते हैं।",
+   "ये बड़े मंदिर के पास ही है, तो दर्शन के बाद वहाँ भी जाइए, बस बड़े मंदिर में फ़ोन नहीं ले जा सकते, उसे बाहर लॉकर में रखिए।",
+   "ये उसे भेजिए जो सोमनाथ जा रहा है, ताकि वो पुराना सोमनाथ भी देख आए।"
+  ]
+ },
+ "en_gloss": [
+  "Somnath has a second Somnath temple, where Somnath Mahadev is enshrined in a cellar.",
+  "Queen Ahilyabai Holkar of Indore built it in the 18th century, long before today's big temple, and people call it Old Somnath.",
+  "It's close to the big temple, so go there too after darshan; just know you can't take your phone into the big temple, so leave it in a locker outside.",
+  "Send this to someone going to Somnath, so they see Old Somnath too."
+ ],
+ "closer_kind": "send",
+ "scenes": [
+  {
+   "bg": "photo:Ahilyabai temple Somnath|ahilya",
+   "hook": "Somnath has<br>a <em>second Somnath temple?</em>"
+  },
+  {
+   "kicker": "Old Somnath",
+   "lines": [
+    "<em>Ahilyabai temple</em>, Prabhas Patan, Somnath",
+    "Built in the 1780s by Queen Ahilyabai Holkar of Indore",
+    "Somnath Mahadev enshrined in a cellar"
+   ],
+   "bg": "photo:Ahilya Bai Somnath|ahilya bai holkar"
+  },
+  {
+   "kicker": "After darshan",
+   "lines": [
+    "Close to the main temple",
+    "Ask for <em>Old Somnath</em> or Ahilyabai Mandir",
+    "Main temple: no phones inside, use the cloakroom lockers",
+    "Today's main temple was consecrated in 1951"
+   ],
+   "bg": "photo:Somnath Jyotirling Temple Gujarat|jyotirling"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "title": "Somnath has a second Somnath temple | NakshIQ",
+ "caption_lead": "Somnath has a second Somnath temple. Queen Ahilyabai Holkar of Indore built it in the 1780s, a little away from the original temple, and Somnath Mahadev is enshrined in a cellar there (Shree Somnath Trust). The grand temple by the sea came much later and was consecrated in 1951. The Ahilyabai temple is close to the main temple, so go over after darshan; locals know it as Old Somnath or the Ahilyabai Mandir. Phones are not allowed inside the main temple: leave yours in the cloakroom lockers.",
+ "spoken_numbers": [
+  "अठारहवीं (18th century)"
+ ],
+ "facts": [
+  {
+   "claim": "A second temple built by Ahilyabai; Somnath Mahadev established in a cellar there (L1 hook, L2)",
+   "source": "Shree Somnath Trust, https://somnath.org/nearest-places/",
+   "quote": "Queen Ahilyabai constructed a new temple a little far from the original temple in 1783 AD. There is a cellar here, where Somnath Mahadev has been established.",
+   "status": "fetched 2026-12-09. Year not spoken: the Trust's darshan page reportedly gives 1782, so the voice says 'the 18th century' and the card says 'the 1780s', which both years satisfy. The Wikipedia Prabhas Patan sentence about 1783 sits under 'Mahakali Temple', so it is NOT cited as independent support"
+  },
+  {
+   "claim": "Ahilyabai Holkar, queen of Indore (L2)",
+   "source": "https://en.wikipedia.org/wiki/Ahilyabai_Holkar (Holkar queen of the Malwa kingdom, capital at Indore/Maheshwar); Trust and lokcharcha.org Aug 2026 ('Queen Ahilyabai Holkar of Indore')",
+   "status": "well established"
+  },
+  {
+   "claim": "Today's big temple did not exist yet (L2); consecrated 1951 (card)",
+   "source": "Shree Somnath Trust https://vartman.somnath.org/page/about-us ('Dr. Rajendra Prasad, did the Pran-Pratistha at the existing temple on 11 May 1951'); Wikipedia Somnath temple ('completed in May 1951')",
+   "status": "search snippet (Trust), fetched (Wikipedia). Card says 'consecrated', per the Trust"
+  },
+  {
+   "claim": "Close to the main temple; known as Old Somnath / Ahilyabai Mandir (L3)",
+   "source": "Wikipedia Prabhas Patan list ('lies close Somnath Mahadev temple'); trawell.in/gujarat/somnath/ahilyabai-temple ('opposite the famous Somnath Temple'); Tripadvisor listing 'Old Somnath (Ahilyabai Holkar Mandir)'; lokcharcha.org Aug 2026",
+   "status": "secondary sources"
+  },
+  {
+   "claim": "Phones not allowed inside the main temple; cloakroom lockers (L3, card)",
+   "source": "travel and pilgrimage guides agree: somnathtourism.com/somnath-visitor-guidelines, waytoindia.com/travel-guide/gujarat/somnath, blogs.thomascook.in Somnath temple guide 2026, somnathyatra.com (mobile phones, cameras, smartwatches prohibited; free cloakroom lockers near the main gate)",
+   "status": "search snippets; no somnath.org page found stating it, so the voice states only the rule visitors meet, not who set it"
+  },
+  "WEAKEST: the cellar. The Trust says 'cellar'; one visitor review says a linga is also reachable at ground level, so the voice now says only 'in a cellar' (Trust wording), not 'below ground'",
+  "ANGLE DROPPED: the brief's lead was the Baan Stambh (arrow pillar) inscription, 'no land in a straight line to the South Pole'. It fails a map check: Somnath temple is at 70.401°E (Wikipedia, 20°53′16.9″N 70°24′5.0″E); due south along that meridian lies the Kerguelen Islands' Courbet Peninsula, whose easternmost point Cap Ratmanoff is at 70°33′E (Wikidata Q2937084; Port-aux-Français at about 70.2°E). Reviewer 1 agreed",
+  "photos checked 2026-12-09 with the renderer's own commons_photo filters (read-only probe, thumbnails looked at): scene 1 'Somanatha's Rani Ahilyabai Temple.JPG' (2048x1536; its gate plate names महाराणी अहिल्याबाई), scene 2 'Guj21 Somnath Temple built by Ahilya Bai Holkar.jpg' (4548x2958), scene 3 'Somnath Jyotirling Temple, Gujarat.jpg' (2910x3322, the main temple). Three different files",
+  "NOT used: the exact year (1782 vs 1783 on the Trust's own pages); 'can touch the linga' (reviews only); 'hidden from invaders' and 'holds the original Jyotirlinga' (beliefs in blogs, not the Trust); '200 metres' (one blog); DB 'destroyed and rebuilt 17 times' vs '7 times' (DB contradicts itself)"
+ ],
+ "weakest_claim": "'एक तहखाने में': the Shree Somnath Trust's own wording ('a cellar', somnath.org/nearest-places); one visitor review describes a linga reachable at ground level too.",
+ "subs": {
+  "hinglish": [
+   [
+    "Somnath mein",
+    "*ek aur Somnath mandir* hai,",
+    "jahan *Somnath Mahadev*",
+    "ek *tehkhaane* mein viraajmaan hain."
+   ],
+   [
+    "Ise Indore ki *Rani Ahilyabai Holkar* ne",
+    "*athaarahvin sadi* mein,",
+    "aaj ke bade mandir se *bahut pehle* banwaya tha,",
+    "aur log ise *Purana Somnath* kehte hain."
+   ],
+   [
+    "Ye bade mandir ke *paas hi* hai,",
+    "to *darshan ke baad* wahan bhi jaaiye,",
+    "bas bade mandir mein *phone nahi le ja sakte*,",
+    "use *bahar locker* mein rakhiye."
+   ],
+   [
+    "Ye use *bhejiye*",
+    "jo *Somnath ja raha* hai,",
+    "taaki woh *Purana Somnath* bhi dekh aaye."
+   ]
+  ],
+  "en": [
+   [
+    "Somnath has",
+    "*a second Somnath temple*,",
+    "where *Somnath Mahadev*",
+    "is enshrined in a *cellar*."
+   ],
+   [
+    "*Queen Ahilyabai Holkar* of Indore",
+    "built it in the *18th century*,",
+    "*long before* today's big temple,",
+    "and people call it *Old Somnath*."
+   ],
+   [
+    "It's *close to* the big temple,",
+    "so go there too *after darshan*;",
+    "just know you *can't take your phone* into the big temple,",
+    "so leave it in a *locker outside*."
+   ],
+   [
+    "*Send this* to someone",
+    "*going to Somnath*,",
+    "so they see *Old Somnath* too."
+   ]
+  ]
+ },
+ "cover": {
+  "style": "A",
+  "image": "photo:Ahilyabai temple Somnath|ahilya",
+  "hook": "Somnath has|*a second Somnath temple?*"
+ },
+ "needs_check": [
+  "scene 1 photo is 2048x1536 (landscape): eyeball the crop at render"
+ ],
+ "revisions": [
+  "2026-12-09 round 2: year no longer spoken (1782 vs 1783 on the Trust's pages): 'अठारहवीं सदी' in the voice, '1780s' on the card; L1 now the Trust's wording (Mahadev enshrined in a cellar); cover reworded respectfully; L3 'पूछिए'; card 'consecrated in 1951'; 'थोड़ा हटकर' dropped; Wikipedia 'Mahakali Temple' cite removed",
+  "2026-12-09 round 3: hook no longer promises a 'why a cellar' answer ('Somnath has a second Somnath temple?'); L2 'long before today's big temple' (not 'did not exist'); L3 adds the phone and locker rule; closer shortened; 399 chars"
+ ],
+ "music": "cinematic-silent-descent-871",
+ "music_start": 0,
+ "scrim_top": 0.8
+}

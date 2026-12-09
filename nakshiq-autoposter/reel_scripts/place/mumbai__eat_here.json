@@ -1,0 +1,221 @@
+{
+ "id": "mumbai__eat_here",
+ "slug": "mumbai",
+ "format": "eat_here",
+ "series": "eat_here",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 8 draft (round 3 after two review rounds)",
+ "vo": {
+  "hi": [
+   "मुंबई में मिलने वाला एक गुजराती नाश्ता सीधे तवे पर नहीं, बल्कि केले के दो पत्तों के बीच रखकर पकाया जाता है।",
+   "इसे पानकी कहते हैं, चावल के आटे का पतला घोल पत्तों के बीच भाप में पकता है, तो ये तली हुई नहीं, बल्कि बहुत मुलायम बनती है।",
+   "ताड़देव में एक पुरानी गुजराती दुकान इसी के लिए मशहूर है, जहाँ ये हरी चटनी और मसाला मिर्च के साथ आती है, पर वहाँ अक्सर लाइन लगती है, तो दोपहर के खाने की भीड़ से पहले या बाद में जाइए।",
+   "और वहीं दूसरी प्लेट में थालीपीठ मँगाइए, जो कई तरह के आटे, अनाज और मसालों से बनी महाराष्ट्र की नमकीन रोटी है, तो एक ही मेज़ पर गुजरात और महाराष्ट्र दोनों का स्वाद मिल जाता है।",
+   "दिसंबर में मुंबई में बारिश न के बराबर होती है, पर ये पीक सीज़न है, तो इस महीने अच्छा कमरा करीब साढ़े तिरपन सौ का पड़ता है।",
+   "मुंबई में आपकी पहली प्लेट क्या होगी, पानकी या थालीपीठ? कमेंट में बताइए।"
+  ]
+ },
+ "en_gloss": [
+  "A Gujarati snack you find in Mumbai isn't cooked straight on the griddle but placed between two banana leaves.",
+  "It's called panki: a thin rice-flour batter steams between the leaves, so it isn't fried but comes out very soft.",
+  "An old Gujarati eatery in Tardeo is known for exactly this, where it comes with green chutney and masala chillies, but there's often a queue, so go before or after the lunch rush.",
+  "And at the same place, order thalipeeth as your second plate, Maharashtra's savoury flatbread made from several flours, grains and spices, so one table gives you the taste of both Gujarat and Maharashtra.",
+  "In December Mumbai gets almost no rain, but it's peak season, so this month a good room is about 5,350.",
+  "What will your first plate in Mumbai be, panki or thalipeeth? Tell us in the comments."
+ ],
+ "closer_kind": "comment",
+ "scenes": [
+  {
+   "bg": "photo:Panki on banana leaf|panki banana",
+   "hook": "Cooked between<br>two <em>banana leaves?</em>"
+  },
+  {
+   "kicker": "Panki",
+   "lines": [
+    "Gujarati: thin rice-flour batter, steamed between two banana leaves",
+    "Not fried: very soft"
+   ],
+   "bg": "photo:Panki with curd|panki curd"
+  },
+  {
+   "kicker": "In Tardeo",
+   "lines": [
+    "<em>Swati Snacks</em>, Tardeo Road, since 1963",
+    "Panki chatni: with coriander chutney and masala chillies",
+    "Expect a queue: go before or after the lunch rush"
+   ],
+   "bg": "photo:Tardeo Twins panoramio|tardeo twins"
+  },
+  {
+   "kicker": "Second plate, same table",
+   "lines": [
+    "<em>Thalipeeth</em>: Maharashtra's savoury flatbread",
+    "Mixed flours, grains and spices",
+    "Also on the Swati Snacks menu"
+   ],
+   "bg": "photo:Bhajani Thalipeeth|bhajani thalipeeth"
+  },
+  {
+   "kicker": "A good room in Mumbai, December",
+   "big": "₹5,350",
+   "line": "NakshIQ score <em>10/10</em>",
+   "sub": "Almost no rain in December. Peak season.",
+   "bg": "photo:Gateway of India in the evening|gateway evening"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "Mumbai mein milne waala",
+    "*ek Gujarati naashta*",
+    "*seedhe tawe par nahi*,",
+    "balki *kele ke do patton ke beech*",
+    "rakhkar pakaya jaata hai."
+   ],
+   [
+    "Ise *panki* kehte hain,",
+    "*chawal ke aate* ka patla ghol",
+    "patton ke beech *bhaap mein* pakta hai,",
+    "to ye *tali hui nahi*,",
+    "balki bahut *mulaayam* banti hai."
+   ],
+   [
+    "*Tardeo* mein ek *purani Gujarati dukaan*",
+    "isi ke liye mashhoor hai,",
+    "jahan ye *hari chutney aur masala mirch* ke saath aati hai,",
+    "par wahan *aksar line* lagti hai,",
+    "to *dopahar ke khaane ki bheed* se pehle ya baad mein jaaiye."
+   ],
+   [
+    "Aur wahin *doosri plate* mein",
+    "*thalipeeth* mangaaiye,",
+    "jo kai tarah ke *aate, anaaj aur masaalon* se bani",
+    "*Maharashtra ki namkeen roti* hai,",
+    "to ek hi mez par *Gujarat aur Maharashtra* dono ka swaad mil jaata hai."
+   ],
+   [
+    "December mein Mumbai mein",
+    "*baarish na ke baraabar* hoti hai,",
+    "par ye *peak season* hai,",
+    "to is mahine achha kamra",
+    "kareeb *₹5,350* ka padta hai."
+   ],
+   [
+    "Mumbai mein aapki *pehli plate* kya hogi,",
+    "*panki* ya *thalipeeth*?",
+    "*Comment* mein bataiye."
+   ]
+  ],
+  "en": [
+   [
+    "A *Gujarati snack*",
+    "you find in Mumbai",
+    "isn't cooked *straight on the griddle*,",
+    "but placed *between two banana leaves*."
+   ],
+   [
+    "It's called *panki*:",
+    "a thin *rice-flour* batter",
+    "*steams* between the leaves,",
+    "so it's *not fried*",
+    "but comes out very *soft*."
+   ],
+   [
+    "An *old Gujarati eatery* in *Tardeo*",
+    "is known for exactly this,",
+    "served with *green chutney and masala chillies*,",
+    "but there's *often a queue*,",
+    "so go *before or after the lunch rush*."
+   ],
+   [
+    "And at the same place,",
+    "order *thalipeeth* as your *second plate*,",
+    "*Maharashtra's savoury flatbread*",
+    "of *mixed flours, grains and spices*,",
+    "so one table gives you *Gujarat and Maharashtra*."
+   ],
+   [
+    "In December Mumbai gets",
+    "*almost no rain*,",
+    "but it's *peak season*,",
+    "so this month a good room",
+    "is about *₹5,350*."
+   ],
+   [
+    "What will your *first plate* in Mumbai be,",
+    "*panki* or *thalipeeth*?",
+    "Tell us in the *comments*."
+   ]
+  ]
+ },
+ "title": "A Gujarati snack cooked between two banana leaves, in Mumbai | NakshIQ",
+ "caption_lead": "Panki, a Gujarati snack you find in Mumbai, is a thin rice-flour batter steamed between two banana leaves, so it comes out soft rather than fried. Swati Snacks on Tardeo Road, open since 1963, is known for its panki chatni, served with coriander chutney and masala chillies; expect a queue and go before or after the lunch rush. At the same table, order thalipeeth, Maharashtra's savoury flatbread made from a mix of flours, grains and spices, so one meal covers both Gujarat and Maharashtra. December brings almost no rain to Mumbai; it is peak season, and a good room is about ₹5,350 a night this month.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "peak",
+   "value": 5350
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Panki (a Gujarati dish): thin rice-flour batter cooked between two banana leaves, steamed not fried, soft (L1 hook, L2)",
+   "source": "Bombay Foodie http://www.bombayfoodie.com/2009/12/pankis-chilas-and-all-things-nice.html ; 40kmph https://www.40kmph.com/maharashtra/mumbai/panki-chatni-a-signature-dish-of-swati-snacks-since-1963/ ; Mumbai Magic http://mumbai-magic.blogspot.com/2007/12/panki-whats-that.html ; Curly Tales (Dec 2026) https://curlytales.com/india/celebrity-interviews/exclusive-helly-shah-reveals-what-makes-swati-snacks-a-gujarati-food-hotspot/",
+   "quote": "Bombay Foodie: 'A thin rice flour crepe cooked between two banana leaves. This method steams rather than fries the batter, leaving you with super soft pankis.' Each panki 'comes with a pickled chilli', plus coriander chutney. Curly Tales: rice flour batter 'spread between banana leaves and cooked on a hot pan'",
+   "status": "Bombay Foodie fetched; others search snippets. Batter: most sources say rice flour; one old TIFR guide says besan (a minority view)"
+  },
+  {
+   "claim": "An old Gujarati eatery in Tardeo known for panki, since 1963; often a queue (L3)",
+   "source": "40kmph ('signature dish of Swati Snacks since 1963', Tardeo branch); Curly Tales (founded 1963); Bombay Foodie ('the long queues waiting patiently outside'); address 248 Karai Estate, Tardeo Road (Tripadvisor); DB eatery: Gujarati, Tardeo, est 1963, signature panki chatni, tip 'wait is shorter at 2.30pm than at lunch peak'",
+   "status": "fetched (Bombay Foodie), snippets (others)"
+  },
+  {
+   "claim": "Served with coriander chutney and masala chillies at the Tardeo eatery (L3, card)",
+   "source": "Zomato Swati Snacks Tardeo listing via search: 'Panki Chatni ... savoury rice pancakes steamed in banana leaf, coriander chutney, masala chillies'; Bombay Foodie 'Every panki comes with a pickled chilli' and coriander chutney",
+   "status": "search snippet + fetched. Chutney moved off scene 2, whose photo shows panki with curd"
+  },
+  {
+   "claim": "Second plate at the same eatery: thalipeeth, Maharashtra's savoury flatbread of mixed flours, grains and spices (L4, card, closer)",
+   "source": "Curly Tales, 30 Nov 2026 https://curlytales.com/india/celebrity-interviews/exclusive-helly-shah-reveals-what-makes-swati-snacks-a-gujarati-food-hotspot/ : Swati Snacks dishes include 'Thalipith: a traditional Maharashtrian savoury flatbread prepared using a mix of flours, grains and spices'; Tripadvisor Swati Snacks Tardeo reviews (search snippets) list 'thali peeth' / 'thalipith' among dishes to order; Zomato Swati Snacks Tardeo (https://www.zomato.com/mumbai/swati-snacks-tardeo, checked 2026-12-09): 'Thali Pith Pitla' listed first among top dishes, 'Mixed pulses masala roti, spicy besan gravy'",
+   "status": "fetched (Curly Tales, branch not named); search snippets (Tripadvisor). Replaces Olympia Coffee House: FDA licence suspended 16-18 Sep 2026 (coordinator; Mundhe Maps tracker lists it 18 Sep 2026), no firm evidence of reopening"
+  },
+  {
+   "claim": "Swati Snacks is trading and not under FDA suspension (reel depends on it)",
+   "source": "searches 2026-12-09 'Swati Snacks FDA licence suspended 2026' and 'Swati Snacks Tardeo FDA 2026': no result naming Swati; Mundhe Maps https://mundhemaps.com/ (independent tracker of Maharashtra FDA actions citing press, newest entry 6-7 Dec 2026) has no Swati entry, though it lists Tardeo Lunch Home (suspended 6 Oct 2026), Olympia (18 Sep) and Leopold Cafe (5 Dec); Curly Tales 30 Nov 2026 'latest episode' visit (visit date not stated); Tripadvisor review 28 Sep 2026",
+   "status": "no suspension found; no hard proof of trading after 1 Oct beyond the 30 Nov article. Re-check the week of posting given the ongoing crackdown"
+  },
+  {
+   "claim": "December: almost no rain (L5)",
+   "source": "Wikipedia Mumbai climate table (Santacruz): December average rainfall 1.6 mm, 0.2 rainy days; fact pack months.12 'a dry month'",
+   "status": "fetched. Card 'nights above 20°C' removed: Santacruz December mean daily minimum is 18.4°C (Wikipedia Mumbai); the DB who_should_avoid line 'nights stay above 20 degrees' is wrong and needs a correction"
+  },
+  "costs mumbai hotel-mid peak (months 10, 11, 12, 1, 2) typical 5350, fact pack fetched 2026-12-09; voiced as 'about', no New Year's Eve price; December score 5 (=10/10) on the card only",
+  "eatery names on cards and caption only; no food prices anywhere",
+  "WEAKEST: 'not straight on the griddle': Curly Tales says the leaf-wrapped batter is cooked on a hot pan, so the voice says only that it is not cooked directly on it",
+  "photos checked 2026-12-09 with the renderer's own commons_photo filters (read-only probe, thumbnails looked at): 'Panki on banana leaf.jpg' (2048x1536, panki on its leaf), 'Panki with curd.jpg' (2048x1536), 'Tardeo Twins - panoramio (6).jpg' (Tardeo at night, the neighbourhood, not the eatery), 'Bhajani Thalipeeth.jpg' (2592x1944, thalipeeth on a plate; replaced 'Irani Chai.jpeg') (1600x1200), 'Gateway of India in the evening, Mumbai, India.jpg'. Five different files. Commons has no photo of Swati Snacks or Olympia, so no scene claims to show them",
+  "ANGLE DROPPED (coordinator, round 1): Eggs Kejriwal (origin story overstated: he 'didn't', not 'couldn't', eat eggs at home; and the name draws political comments)",
+  "NOT used: whether panki is peeled off the leaf at the table (sources conflict: Mumbai Magic and 40kmph say you peel it, Curly Tales says leaves come off before serving); DB 'Asha Jhaveri invented panki in 1963' (panki is a traditional Gujarati dish; 'invented' unsupported); DB 'cooks 600 a day', 'Asia's 50 Best' (not checked); Olympia celebrity visit (unverified); Ideal Corner (closing day conflicts)"
+ ],
+ "weakest_claim": "Panki batter: most sources say rice flour (Bombay Foodie, 40kmph, Curly Tales), one old guide says besan. Thalipeeth on Swati's menu rests on Curly Tales (30 Nov 2026, branch not named) and Tripadvisor review snippets.",
+ "spoken_numbers": [
+  "दो (two banana leaves)",
+  "साढ़े तिरपन सौ (₹5,350 hotel-mid, December peak)"
+ ],
+ "cover": {
+  "style": "A",
+  "image": "photo:Panki on banana leaf|panki banana",
+  "hook": "Cooked between|*two banana leaves?*"
+ },
+ "revisions": [
+  "2026-12-09 round 2: Eggs Kejriwal angle replaced by panki (coordinator call); 'nights above 20°C' card removed (false); 'मटन कीमा', 'सौ साल से ज़्यादा', 'बारिश न के बराबर' per reader; restaurant hours removed from the voice",
+  "2026-12-09 round 3: hook says 'a Gujarati snack you find in Mumbai'; title fixed; scene 2 card no longer mentions chutney (its photo shows curd), chutney moved to the Tardeo line and card; price no longer sits next to 'before New Year'; spoken_numbers lists दो; closer tightened to panki or kheema pav; Tardeo photo kept as the neighbourhood with kicker 'In Tardeo' (Commons has no photo of the eatery)",
+  "2026-12-09 round 3b: Olympia Coffee House removed (Maharashtra FDA suspended its licence Sep 2026, reopening unconfirmed; Kyani also suspended); L4 is now a second Swati plate, thalipeeth (Curly Tales 30 Nov 2026); scene 4 photo 'Bhajani Thalipeeth.jpg'; closer 'panki or thalipeeth'; spoken numbers now 2"
+ ],
+ "music": "travel-just-keep-walking-339",
+ "music_start": 33,
+ "scrim_top": 0.85
+}

@@ -1,0 +1,185 @@
+{
+ "id": "chikmagalur__hidden_gems",
+ "slug": "chikmagalur",
+ "format": "hidden_gems",
+ "series": "hidden_gems",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 8 draft (post 9, Tue 29 Dec); round 3 after r2 review",
+ "vo": {
+  "hi": [
+   "कहते हैं कि भारत की कॉफ़ी सिर्फ़ सात बीजों से शुरू हुई, जिन्हें बाबा बुदन यमन से छुपाकर लाए और चिकमगलूर की इन्हीं पहाड़ियों में बो दिया।",
+   "और दिसंबर में इन्हीं पहाड़ियों के बाग़ानों में लाल कॉफ़ी चेरी हाथ से तोड़ी जाती है, तो अपने होमस्टे से किसी एस्टेट वॉक के लिए पूछ लीजिए।",
+   "फिर बाबा बुदन पहाड़ियों के सामने अय्यनकेरे झील है, जिसे होयसल राजाओं ने सँवारा था, और ये आम तौर पर मशहूर जगहों से शांत रहती है, तो शाम यहीं बिताइए।",
+   "इसी पहाड़ी सिलसिले में मुल्लयनगिरी है, कर्नाटक की सबसे ऊँची चोटी, जहाँ गाड़ी के लिए ऑनलाइन पास चाहिए, और नए साल के हफ़्ते में वहाँ की सड़क पर लंबा जाम लगता है, तो सुबह जल्दी निकलिए।",
+   "पर पिछले साल और उससे पहले भी, ज़िले ने नए साल की शाम से अगली सुबह तक मुल्लयनगिरी समेत कई जगहें बंद रखी थीं, तो इस साल का आदेश देखकर ही निकलिए।",
+   "ये उसे भेजिए जो सुबह की कॉफ़ी के बिना दिन शुरू नहीं करता।"
+  ]
+ },
+ "closer_kind": "send",
+ "scenes": [
+  {
+   "bg": "photo:Baba Budangiri|budan",
+   "hook": "Seven beans that<br>started <em>India's coffee?</em>"
+  },
+  {
+   "kicker": "Picking season",
+   "lines": [
+    "<em>Baba Budangiri</em> hills, Chikmagalur",
+    "Believed to be named after the Sufi of the coffee legend",
+    "Arabica is picked by hand, mid-November to January",
+    "Ask your homestay for an estate walk"
+   ],
+   "bg": "photo:Chikmagalur Coffee Estate|coffee estate"
+  },
+  {
+   "kicker": "Quieter here",
+   "lines": [
+    "<em>Ayyanakere</em> lake, near Sakharayapatna",
+    "The Baba Budan hills behind it",
+    "Restored under the Hoysala kings",
+    "Usually quieter than the famous spots: stay for sunset"
+   ],
+   "bg": "photo:Ayyanakere|ayyanakere"
+  },
+  {
+   "kicker": "Check before you drive up",
+   "lines": [
+    "<em>Mullayanagiri</em>, Karnataka's highest peak",
+    "Vehicles need an online pass from the district portal",
+    "Shut New Year's Eve, 6 pm to morning, in 2024 and 2025",
+    "Check this year's district order before you go"
+   ],
+   "bg": "photo:Mullayanagiri in Chikmagalur district|mullayanagiri chikmagalur district"
+  },
+  {
+   "kicker": "Go in",
+   "big": "December",
+   "line": "NakshIQ score <em>10/10</em>",
+   "sub": "Dry, mild days, cool nights. A good room about ₹2,550 a night in season. New Year week: long jams on the hill road.",
+   "bg": "photo:Traditional shade coffee plantation Chikmagalur|traditional shade coffee"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "Kehte hain ki Bharat ki *coffee*",
+    "sirf *saat beejon* se shuru hui,",
+    "jinhein *Baba Budan* Yemen se *chhupaakar* laaye",
+    "aur *Chikmagalur* ki inhi pahaadiyon mein bo diya."
+   ],
+   [
+    "Aur *December* mein",
+    "inhi pahaadiyon ke baagaanon mein",
+    "*laal coffee cherry* haath se todi jaati hai,",
+    "to apne homestay se",
+    "kisi *estate walk* ke liye poochh lijiye."
+   ],
+   [
+    "Phir *Baba Budan* pahaadiyon ke saamne",
+    "*Ayyanakere jheel* hai,",
+    "jise *Hoysala raajaon* ne sanwaara tha,",
+    "aur ye aam taur par mashhoor jagahon se *shaant* rehti hai,",
+    "to *shaam yahin* bitaaiye."
+   ],
+   [
+    "Isi pahaadi silsile mein *Mullayanagiri* hai,",
+    "Karnataka ki *sabse oonchi choti*,",
+    "jahan gaadi ke liye *online pass* chahiye,",
+    "aur *naye saal ke hafte* mein",
+    "wahan ki sadak par *lamba jaam* lagta hai,",
+    "to *subah jaldi* nikaliye."
+   ],
+   [
+    "Par pichhle saal aur usse pehle bhi,",
+    "zile ne *naye saal ki shaam* se agli subah tak",
+    "*Mullayanagiri* samet kai jagahein *band* rakhi thin,",
+    "to *is saal ka aadesh* dekhkar hi nikaliye."
+   ],
+   [
+    "Ye use *bhejiye*",
+    "jo *subah ki coffee* ke bina",
+    "din shuru nahi karta."
+   ]
+  ],
+  "en": [
+   [
+    "They say India's *coffee*",
+    "began with just *seven beans*,",
+    "which *Baba Budan* *smuggled* from Yemen",
+    "and planted in these very hills of *Chikmagalur*."
+   ],
+   [
+    "And in *December*,",
+    "the estates on these same hills",
+    "hand-pick *red coffee cherries*,",
+    "so ask your homestay",
+    "about an *estate walk*."
+   ],
+   [
+    "Then, facing the *Baba Budan* hills,",
+    "is *Ayyanakere lake*,",
+    "restored under the *Hoysala kings*,",
+    "and it's usually *quieter* than the famous spots,",
+    "so spend your *evening* here."
+   ],
+   [
+    "In the same range is *Mullayanagiri*,",
+    "*Karnataka's highest peak*,",
+    "where cars need an *online pass*,",
+    "and in *New Year week*",
+    "its road gets *long jams*,",
+    "so *start early*."
+   ],
+   [
+    "But last year and the year before,",
+    "the district shut *Mullayanagiri* and other spots",
+    "from *New Year's Eve* to the next morning,",
+    "so check *this year's order* before you go."
+   ],
+   [
+    "*Send this* to the one",
+    "who can't start the day",
+    "without *morning coffee*."
+   ]
+  ]
+ },
+ "title": "Seven beans that started India's coffee? | NakshIQ",
+ "caption_lead": "The story goes that India's coffee began with seven beans Baba Budan smuggled from Yemen and planted in the hills of Chikmagalur, and the range is believed to be named after him: Baba Budangiri. December is arabica picking season, so ask your homestay about an estate walk. Facing the Baba Budan hills, Ayyanakere lake near Sakharayapatna, restored under the Hoysala kings, is usually quieter than the famous spots: stay for sunset. Mullayanagiri, in the same range, is Karnataka's highest peak; every vehicle needs an online pass from the district's booking portal, and New Year week brings long jams, so start early. On New Year's Eve in 2024 and 2025 the district shut Mullayanagiri and other tourist spots from 6 pm on 31 December to the next morning, so check this year's Chikkamagaluru district order before you go. A good room is about ₹2,550 a night in season.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "peak",
+   "value": 2550
+  }
+ ],
+ "facts": [
+  "HOOK legend: Wikipedia 'Baba Budan' (https://en.wikipedia.org/wiki/Baba_Budan): 'known to have first introduced the coffee plant to India by bringing seven raw beans from the port of Mokha, Yemen' (citation needed; popular lore). Sources disagree on how he hid the beans and the year, so the voice says only 'कहते हैं' and 'छुपाकर', no year",
+  "Naming, hedged, card and caption only: Wikipedia 'Baba Budan' says the range 'was later named after him as the Baba Budangiri' (citation needed); district site https://chikkamagaluru.nic.in/en/tourism/ 'Mullayanagiri is part of the Baba Budan Giri Hill Ranges'. Dropped from the voice in round 3 (line 2 was carrying three ideas)",
+  "December picking: The Serai, a resort on a working Chikmagalur estate (https://www.theserai.in/chikmagalur-resort/experiences/all-about-coffee.html): 'The rich Arabica picking season is between mid-November ... and mid-January'; AgriBot crop calendar (https://agri.bot/crop-calendar/coffee): December peak arabica harvest in Chikmagalur, selective hand-picking of ripe red cherries. Estate walks: fact pack eatery The Estate Cafe insider_tip 'coffee and spice plantation walks December to March'. No Coffee Board page reachable: weakest claim",
+  "GEM Ayyanakere: Wikipedia 'Ayyanakere' (https://en.wikipedia.org/wiki/Ayyanakere): 'a lake near Sakharayapatna'; 'It is believed that the lake was constructed originally by Rukmangada Raya ... and later renovated during 1156 A.D. by Hoysala Kings'. Position: Incredible Malnad, 'against the backdrop of the Baba Budan Range hills' (voice 'पहाड़ियों के सामने', card 'hills behind it'). DISTANCE DROPPED round 3: Wikipedia 18 km, LBB/Travelladda about 20, Incredible Malnad 25 to 30 km from Chikmagalur. Quiet: softened round 3 to 'usually quieter than the famous spots' (SocialMaharaj 2023 https://socialmaharaj.com/2023/06/11/best-sunset-spots-in-chikmagalur/ prefers it for sunset because Hirekolale 'can get crowded really quickly'; LBB 'largely unspoilt'; old Deccan Herald 'lack of publicity' line no longer voiced). Not in our fact pack",
+  "Mullayanagiri highest peak: district site 'It stands 1930 meters tall and is the tallest peak in Karnataka'",
+  "Online pass: Deccan Herald 29 Aug 2025 (seen via search): mandatory from 1 Sept 2025; district tourism page (fetched 2026-12-09) links 'Mullayanagiri and Inam Dattathreya Peeta online Toll booking portal'; 2026 travel guides say still mandatory",
+  "NEW YEAR'S EVE CLOSURE (round 3, voiced without dates or times): ETV Bharat 30 Dec 2024 (https://www.etvbharat.com/en/!state/tourist-places-in-karnataka-go-out-of-bounds-for-people-on-new-years-eve-enn24123006400): 'the Chikkamagaluru district administration has banned entry of visitors to Mullayanagiri ... Datta Peeta (Bababudangiri), Devara Mane, Zari Falls, and Manikyadhara Falls on the New Year eve'; state window 'from 6 pm on December 31 to 7 am on January 1'. Public TV about 29 Dec 2025 (https://publictv.in/tourists-coming-to-chikkamagaluru-for-new-year-celebrations-temporary-restrictions-on-22-tourist-spots/): temporary restrictions on 22 tourist spots; Mangalorean.com Dec 2025: Chikkamagaluru spots shut 'from 6 pm on December 31 till the morning of January 1'; Oneindia 'New Year 2026: what is closed': all Chikkamagaluru tourist spots incl. hill viewpoints closed overnight. NO 2026 order yet (searched 2026-12-09; it usually comes in the last week of December): voice says check this year's order. Festival-day closures (Datta Jayanti 1-5 Dec 2025, Hans India; Ganesha 14 Sep 2026; Urus Mar 2026) no longer voiced; no 2026 Datta Jayanti (23 Dec) order found, and one earlier year ran 22 to 27 Dec, which the 'check this year's order' line covers",
+  "New Year jam: Public TV English 28 Dec 2024 (https://english.publictv.in/holiday-crowds-throng-chikkamagalur-karwar-huge-traffic-jams-witnessed/): more than 1,800 vehicles lined up at Mullayyanagiri one Friday before New Year, a jam of over an hour. Voiced as 'लंबा जाम', no number",
+  "reel-data chikmagalur months.12 score 5 = 10/10 'A dry month with mild days and cool nights'; crowd_calendar peak_months [10,11,12,1], 'Bangalore weekend traffic is real'",
+  "costs chikmagalur hotel-mid peak (months 9-3) typical_inr 2550: round 3 moved OFF the voice (useless 'normal day' price in New Year week); on the end card and caption as 'about ₹2,550 a night in season', no New Year price claimed",
+  "DB ERROR: fact pack best_for_segments says Belur + Halebidu are 'UNESCO tentative temples'; they were inscribed as 'Sacred Ensembles of the Hoysalas' in 2023 (Wikipedia). Needs a correction through the approval queue. DB ERROR 2: hidden gem Shettihalli Rosary Church 'distance_km 40, 1hr from Chikmagalur': it is about 22 to 25 km from Hassan (travel.earth, Wikipedia), much further from Chikmagalur",
+  "NOT used: Belur and Halebidu (Halebidu about 40 km, not 'nearby'); Ayyanakere km (sources disagree 18 to 30); Shettihalli; Agumbe and Honnemaradu superlatives; the shrine dispute and the December festival name (communal-comment risk; s1 photo checked: a misty grass ridge, no shrine); the 1670 date; the 1,800-vehicle figure; the room price in the voice; eatery names; food prices",
+  "PICTURE NOTE (Commons, checked 2026-12-09 with guide_reel.commons_photo, thumbnails looked at): s1 'Baba Budangiri, Chikmagalur (2024) 89.jpg'; s2 'Chikmagalur Coffee Estate (8322311510).jpg' (red cherries); s3 'A view of Ayyanakere Lake from Southeast..jpg' (lake, jetty, conical Shakunagiri); s4 'Mullayanagiri in Chikmagalur district of Karnataka.jpg'; s5 'Traditional shade coffee plantation Chikmagalur 1.jpg'. Five different files, all >= 900 px short side. Rejected: a butterfly ('Yamfly Chikmagalur.jpg') and a tea garden mislabelled coffee. Cover reuses the s2 photo, as 26 of 34 approved place scripts do"
+ ],
+ "spoken_numbers": [
+  "सात (seven beans, the legend)"
+ ],
+ "cover": {
+  "style": "A",
+  "image": "photo:Chikmagalur Coffee Estate|coffee estate",
+  "hook": "Seven beans that|*started India's coffee?*"
+ },
+ "music": "travel-traveling-along-669",
+ "music_start": 2,
+ "scrim_top": 0.85
+}

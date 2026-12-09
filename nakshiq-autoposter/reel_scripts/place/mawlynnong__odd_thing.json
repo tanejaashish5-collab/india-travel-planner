@@ -1,0 +1,154 @@
+{
+ "id": "mawlynnong__odd_thing",
+ "slug": "mawlynnong",
+ "format": "odd_thing",
+ "series": "odd_thing",
+ "status": "approved",
+ "month": 1,
+ "origin": "Claude, 2026-12-09, batch 8 draft (post 12, Fri 1 Jan 2027); round 3 after r2 review",
+ "vo": {
+  "hi": [
+   "एशिया का सबसे साफ़ गाँव कहलाने वाला मेघालय का गाँव अब हर रविवार उन सैलानियों के लिए बंद रहता है जो वहाँ रात नहीं रुकते।",
+   "ये मावलिननोंग है, और ये ख़िताब इसे डिस्कवर इंडिया पत्रिका ने दो हज़ार तीन में दिया था।",
+   "रविवार को गाँव वाले चर्च जाते हैं, इसलिए गाँव के दरबार के नियम से उस दिन दुकानें और शौचालय तक बंद रहते हैं, तो कोई और दिन चुनिए।",
+   "उस दोस्त को टैग कीजिए जो हर बार रविवार को ही घूमने निकलता है।"
+  ]
+ },
+ "en_gloss": [
+  "A Meghalaya village called Asia's cleanest is now closed every Sunday to people who come just to look around for the day.",
+  "This is Mawlynnong, and Discover India magazine gave it that title in 2003.",
+  "On Sunday the villagers go to church, so under the village dorbar's rule even the shops and toilets stay shut that day, so pick another day.",
+  "Tag the friend who always heads out on a Sunday."
+ ],
+ "closer_kind": "tag",
+ "scenes": [
+  {
+   "bg": "photo:Church of the Epiphany, Mawlynnong|epiphany mawlynnong",
+   "hook": "Closed to day-trippers<br><em>every Sunday?</em>"
+  },
+  {
+   "kicker": "Asia's cleanest village",
+   "lines": [
+    "<em>Mawlynnong</em>, East Khasi Hills, Meghalaya",
+    "Discover India magazine gave it the title 'Asia's cleanest village', 2003",
+    "Bamboo dustbins along the paths"
+   ],
+   "bg": "photo:Traditional house at Mawlynnong|traditional house mawlynnong"
+  },
+  {
+   "kicker": "Sunday: day visitors stay out",
+   "lines": [
+    "Village dorbar rule since January 2026",
+    "Shops, food stalls and public toilets shut too",
+    "Exempt: guests staying since a weekday, or checking in Sunday evening",
+    "Even then, shops stay shut"
+   ],
+   "bg": "photo:Mawlynnong - Cleanest village of Asia in Meghalaya|cleanest asia meghalaya"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "*Asia ka sabse saaf gaanv* kehlaane wala",
+    "*Meghalaya* ka gaanv",
+    "ab *har Raviwaar* un sailaaniyon ke liye *band* rehta hai",
+    "jo wahan *raat nahi rukte*."
+   ],
+   [
+    "Ye *Mawlynnong* hai,",
+    "aur ye *khitaab* ise",
+    "*Discover India* patrika ne",
+    "*2003* mein diya tha."
+   ],
+   [
+    "Raviwaar ko gaanv waale *church* jaate hain,",
+    "isliye *gaanv ke darbaar* ke niyam se us din",
+    "*dukaanein aur shauchaalay* tak band rehte hain,",
+    "to *koi aur din* chuniye."
+   ],
+   [
+    "Us dost ko *tag* kijiye",
+    "jo har baar *Raviwaar ko hi*",
+    "ghoomne nikalta hai."
+   ]
+  ],
+  "en": [
+   [
+    "A *Meghalaya* village",
+    "called *Asia's cleanest*",
+    "is now *closed every Sunday*",
+    "to visitors who *don't stay the night*."
+   ],
+   [
+    "This is *Mawlynnong*,",
+    "and *Discover India* magazine",
+    "gave it that *title*",
+    "in *2003*."
+   ],
+   [
+    "On Sunday the villagers go to *church*,",
+    "so under the *village dorbar's* rule",
+    "even *shops and toilets* stay shut that day,",
+    "so *pick another day*."
+   ],
+   [
+    "*Tag* the friend",
+    "who always heads out",
+    "*on a Sunday*."
+   ]
+  ]
+ },
+ "title": "Asia's cleanest village, closed to day-trippers on Sundays? | NakshIQ",
+ "caption_lead": "Since January 2026, Mawlynnong in Meghalaya's East Khasi Hills, which Discover India magazine called Asia's cleanest village in 2003, has been closed to day visitors every Sunday. The village dorbar (council) made the rule because villagers spend Sunday at church; restaurants, shops, stalls and even public toilets shut that day. Guests already staying in a village homestay from a weekday, or checking in on Sunday evening, are exempt, but services stay shut for them too. Bamboo dustbins line the paths, and the waste is composted into manure. Plan a Monday to Saturday visit.",
+ "spoken_numbers": [
+  "दो हज़ार तीन (2003, Discover India)"
+ ],
+ "facts": [
+  {
+   "claim": "Closed to day visitors every Sunday (hook), since January 2026, still in force",
+   "source": "Highland Post 22 Nov 2025 (https://highlandpost.com/asias-cleanest-village-mawlynnong-to-remain-shut-on-sundays/); ETV Bharat 29 Jan 2026; BBC Travel 25 Jun 2026; most recent: breeziah.com, 'Updated 28 October 2026' (https://breeziah.com/attractions/mawlynnong-village)",
+   "quote": "'The Mawlynnong dorbar has announced that the village will remain closed for visitors every Sunday from January, 2026' (Highland Post); 'Since January 2026 the village council (dorbar) has closed Mawlynnong to day visitors on Sundays' (breeziah, 28 Oct 2026)",
+   "status": "fetched 2026-12-09; searched for Nov/Dec 2026 news of a reversal, none found. Most recent dated source: 28 Oct 2026"
+  },
+  {
+   "claim": "Reason: villagers attend church; shops, stalls, toilets shut; exemption only for guests already staying from a weekday or checking in Sunday evening",
+   "source": "Highland Post 22 Nov 2025; breeziah 28 Oct 2026",
+   "quote": "villagers spend most Sundays at church services ... 'all tourist-related services, restaurants, local shops and stalls, and even public toilets, will remain shut' ... 'Guests already staying in a village homestay, or checking in on Sunday night, are exempt.' Highland Post: exemption for guests 'who have already stayed at Guest Houses/Homestays ... during weekdays' and extended to Sunday. Round 3: exemption is on the s3 card and caption only (with 'shops stay shut'), not voiced",
+   "status": "fetched 2026-12-09. Voiced as the village council's decision, with church as the stated reason"
+  },
+  {
+   "claim": "Discover India called it Asia's cleanest village in 2003",
+   "source": "Wikipedia 'Mawlynnong' (https://en.wikipedia.org/wiki/Mawlynnong); Village Square 8 Feb 2025 (https://villagesquare.in/mawlynnong-the-village-that-redefines-cleanliness/)",
+   "quote": "The travel magazine Discover India declared the village as Asia's cleanest village in 2003",
+   "status": "fetched 2026-12-09; round 3 voiced as the magazine giving the TITLE ('ये ख़िताब ... दिया था'), not the name"
+  },
+  {
+   "claim": "Bamboo dustbins on the paths",
+   "source": "breeziah.com, updated 28 Oct 2026; Wikipedia 'Mawlynnong' citing Meghalaya Tourism (2011, archived)",
+   "quote": "'Bamboo dustbins line every path. Waste is collected, sorted and composted into manure.' (breeziah); round 3: bamboo dustbins on the card and caption only, not voiced",
+   "status": "fetched 2026-12-09"
+  },
+  {
+   "claim": "NOT used",
+   "source": "fact pack / r1 review",
+   "quote": "'every household pitches in' (2016 source only); the pit-to-manure line (moved to the caption); Sky View '85-ft, zero nails'; Riwai root bridge '200 years'; matrilineal superlative; 'cleanest in India 2005'",
+   "status": "dropped in round 2 to make the Sunday rule the hook and keep to about 400 characters"
+  }
+ ],
+ "weakest_claim": "the closure is still in force on 1 Jan 2027: latest dated sources are Outlook Traveller (updated 5 Jul 2026) and breeziah (updated 28 Oct 2026); no reversal found. Recheck the week of posting",
+ "needs_check": [
+  "DB NOTE: no destination field mentions the Sunday closure (since Jan 2026); worth adding through the approval queue",
+  "Round 3 photo swap: hook = Church of the Epiphany (the Sunday reason); s3 and cover = the clean village road"
+ ],
+ "cover": {
+  "style": "A",
+  "image": "photo:Mawlynnong - Cleanest village of Asia in Meghalaya|cleanest asia meghalaya",
+  "hook": "Closed to day-trippers|*every Sunday?*"
+ },
+ "music": "cinematic-moon-walk-523",
+ "music_start": 0,
+ "scrim_top": 0.85
+}

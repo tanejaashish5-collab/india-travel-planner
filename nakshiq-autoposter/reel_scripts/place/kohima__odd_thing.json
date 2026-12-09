@@ -1,0 +1,177 @@
+{
+ "id": "kohima__odd_thing",
+ "slug": "kohima",
+ "format": "odd_thing",
+ "series": "odd_thing",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 8 draft",
+ "vo": {
+  "hi": [
+   "एक टेनिस कोर्ट, जिसके आर पार कभी सैनिकों ने एक दूसरे पर हथगोले फेंके थे।",
+   "ये कोहिमा है, उन्नीस सौ चौवालीस में यहाँ असम रेजिमेंट, असम राइफ़ल्स और भारतीय और ब्रिटिश बटालियनों ने जापानी फ़ौज को रोका, और ये कोर्ट दोनों फ़ौजों के बीच था।",
+   "आज वहाँ वॉर सेमेट्री है, तो चुपचाप घूमिए, और स्मारक पर लिखा है, तुम्हारे कल के लिए हमने अपना आज दिया।",
+   "क्या आपने कोहिमा की इस लड़ाई के बारे में सुना था? कमेंट में बताइए।"
+  ]
+ },
+ "en_gloss": [
+  "A tennis court, across which soldiers once threw grenades at each other.",
+  "This is Kohima. In 1944 the Assam Regiment, the Assam Rifles and Indian and British battalions held back the Japanese army here, and this court lay between the two sides.",
+  "Today it is a war cemetery, so walk there quietly; the memorial reads: for your tomorrow we gave our today.",
+  "Had you heard of this battle at Kohima? Tell us in the comments."
+ ],
+ "closer_kind": "comment",
+ "scenes": [
+  {
+   "bg": "photo:Cemetery with Kohima|cemetery with kohima",
+   "hook": "Fighting across<br>a <em>tennis court?</em>"
+  },
+  {
+   "kicker": "Kohima, Nagaland, 1944",
+   "lines": [
+    "Held by the <em>Assam Regiment</em>, <em>Assam Rifles</em> and the 161st Indian Brigade (incl. the Royal West Kents)",
+    "The Deputy Commissioner's tennis court became no man's land",
+    "White concrete lines mark the court in the war cemetery today"
+   ],
+   "bg": "photo:Memorial to Hindu and Sikh Warriors Kohima|hindu sikh kohima"
+  },
+  {
+   "kicker": "Kohima War Cemetery",
+   "lines": [
+    "2nd Division memorial: <em>\"When you go home, tell them of us and say, for your tomorrow we gave our today\"</em>",
+    "Nagaland: Indian visitors need an <em>Inner Line Permit</em> to enter the state, apply online"
+   ],
+   "bg": "photo:Kohima War Memorial|kohima memorial"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "title": "Kohima: grenades across a tennis court | NakshIQ",
+ "caption_lead": "In the 1944 Battle of Kohima, the Assam Regiment, the Assam Rifles and the 161st Indian Brigade (Indian and British battalions, including the 4th Royal West Kents) held back the Japanese advance. Some of the fiercest hand-to-hand fighting was around the Deputy Commissioner's tennis court, which became no man's land, with grenades thrown across it. Today the Kohima War Cemetery stands on that ground, white concrete lines mark the court, and the 2nd Division memorial reads: \"When you go home, tell them of us and say, for your tomorrow we gave our today.\" Please walk there quietly. To enter Nagaland, Indian visitors need an Inner Line Permit, issued online at ilp.nagaland.gov.in.",
+ "spoken_numbers": [
+  "उन्नीस सौ चौवालीस (1944)"
+ ],
+ "facts": [
+  {
+   "claim": "Grenades thrown across the tennis court",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_the_Tennis_Court (quoting the UK Ministry of Defence)",
+   "quote": "grenades being hurled across the tennis court at point-blank range",
+   "status": "fetched 2026-12-09"
+  },
+  {
+   "claim": "In 1944 the court became the ground between the two sides",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Kohima",
+   "quote": "The tennis court became a no man's land, with the Japanese and the defenders of Kohima dug in on opposite sides",
+   "status": "fetched 2026-12-09; battle 4 April to 22 June 1944"
+  },
+  {
+   "claim": "Assam Regiment, Assam Rifles and Indian and British battalions held back the Japanese",
+   "source": "UK Ministry of Defence booklet 'The Battle of Kohima, North East India 4 April - 22 June 1944': https://assets.publishing.service.gov.uk/media/5a79c767ed915d07d35b808e/ww2_kohima.pdf",
+   "quote": "The defenders of the Kohima area, the 161st Indian Brigade, Assam Rifles and 1st Assam Regiment, contained the Japanese advance ... fierce hand-to-hand combat, especially in the garden of the Deputy Commissioner's bungalow and around the tennis court; the ridge 'permitted the deployment of only one battalion, the 4th Royal West Kent Regiment'",
+   "status": "PDF text extracted 2026-12-09. The same booklet lists the 161st Indian Brigade as the 4th Royal West Kent Regiment (British), the 1/1st Punjab Regiment and the 4/7th Rajput Regiment (Indian): hence 'भारतीय और ब्रिटिश बटालियनों'"
+  },
+  {
+   "claim": "The war cemetery is on that ground; the court is marked by white concrete lines",
+   "source": "https://en.wikipedia.org/wiki/Kohima_War_Cemetery; https://www.ww2cemeteries.com/ind-kohima-war-cemetery.html",
+   "quote": "now marked by white concrete lines (Wikipedia); white concrete lines mark and preserve permanently the historic tennis court (ww2cemeteries, after CWGC)",
+   "status": "fetched 2026-12-09 (cwgc.org returned 403)"
+  },
+  {
+   "claim": "Epitaph on the lower (2nd Division) memorial",
+   "source": "https://en.wikipedia.org/wiki/Kohima_War_Cemetery",
+   "quote": "When you go home tell them of us and say for your tomorrow we gave our today; 'The lower-end memorial is dedicated to the 2nd Division'",
+   "status": "fetched 2026-12-09; voice gives a Hindi rendering"
+  },
+  {
+   "claim": "Inner Line Permit needed, applied for online",
+   "source": "https://hubnetwork.in/hornbill-festival-rio-urges-tourists-to-apply-for-ilp-online/ ; portal ilp.nagaland.gov.in",
+   "quote": "CM Rio (24 Nov 2026): ILP mandatory for all non-indigenous persons entering Nagaland; online portal operational since 1 Jan 2025",
+   "status": "card + caption only, worded as a permit to enter Nagaland (not for the cemetery); not in the voice"
+  },
+  {
+   "claim": "PHOTOS",
+   "source": "Commons dry-run 2026-12-09",
+   "quote": "s1 + cover 'Cemetery with kohima.jpeg' 2048x1536 (grave rows on the terraces); s2 'Memorial to Hindu and Sikh Warriors Who Lost Their Lives at the Battle of Kohima. War Cemetery, Kohima, Nagaland.jpg' 3813x2653; s3 'Kohima War Memorial (2).jpg' 4008x5344 (2nd Division memorial with the epitaph). Every title names Kohima; all distinct; all >=900 px; eyeballed",
+   "status": "round 2: the archive photo IND3483 (title does not name Kohima, tennis court not visible) is no longer used"
+  },
+  {
+   "claim": "NOT used",
+   "source": "round 1",
+   "quote": "'cold and quiet' late December (DB only); 'playing field became a battlefield' exclamation (tone over a cemetery); 'नीचे के स्मारक' (opaque to the ear: voice now says 'वहाँ लिखा है', card names the 2nd Division memorial); 'turning point' / 'stopped the invasion of India' (stronger than 'contained')",
+   "status": ""
+  },
+  {
+   "claim": "NOT used (round 2)",
+   "source": "",
+   "quote": "'Hornbill ends 10 December' (past by 26 Dec); hook 'A battle fought across a tennis court' (the court fighting, 8 Apr to 13 May, was one part of a battle that ran 4 Apr to 22 Jun 1944); Naga villagers' help to the defenders (no source text found in the MoD booklet; not added); INA (not mentioned)",
+   "status": ""
+  }
+ ],
+ "weakest_claim": "'भारतीय और ब्रिटिश बटालियनों ने जापानी फ़ौज को रोका': MoD booklet says the 161st Indian Brigade, Assam Rifles and 1st Assam Regiment 'contained the Japanese advance'; the brigade's battalions (Royal West Kents, 1/1st Punjab, 4/7th Rajput) come from the same booklet.",
+ "subs": {
+  "hinglish": [
+   [
+    "Ek *tennis court*,",
+    "jiske *aar paar* kabhi sainikon ne",
+    "ek doosre par *hathgole* phenke the."
+   ],
+   [
+    "Ye *Kohima* hai,",
+    "*1944* mein yahan *Assam Regiment*, *Assam Rifles*",
+    "aur *Bharatiya aur British* battalionon ne",
+    "*Japani fauj ko roka*,",
+    "aur ye court *dono faujon ke beech* tha."
+   ],
+   [
+    "Aaj wahan *War Cemetery* hai,",
+    "to *chupchaap* ghoomiye,",
+    "aur smarak par likha hai,",
+    "*tumhare kal ke liye humne apna aaj diya*."
+   ],
+   [
+    "Kya aapne Kohima ki is ladaai ke baare mein",
+    "*suna* tha?",
+    "*Comment* mein bataiye."
+   ]
+  ],
+  "en": [
+   [
+    "A *tennis court*",
+    "*across which* soldiers once",
+    "threw *grenades* at each other."
+   ],
+   [
+    "This is *Kohima*.",
+    "In *1944* the *Assam Regiment*, the *Assam Rifles*",
+    "and *Indian and British* battalions",
+    "*held back the Japanese army* here,",
+    "and this court lay *between the two sides*."
+   ],
+   [
+    "Today it's a *war cemetery*,",
+    "so walk there *quietly*;",
+    "the memorial reads:",
+    "*for your tomorrow we gave our today*."
+   ],
+   [
+    "Had you heard of",
+    "this battle at *Kohima*?",
+    "Tell us in the *comments*."
+   ]
+  ]
+ },
+ "cover": {
+  "style": "A",
+  "image": "photo:Cemetery with Kohima|cemetery with kohima",
+  "hook": "Fighting across|*a tennis court?*"
+ },
+ "cost_basis": [],
+ "revisions": [
+  "2026-12-09 round 1 fixes (fact-check + reader + coordinator calls): defenders named (Assam Regiment, Assam Rifles, British soldiers, per UK MoD booklet); permit tip moved before the epitaph; exclamation closer replaced with a respectful comment question; card quotes the full epitaph; 'quiet' dropped from the card",
+  "2026-12-09 round 2 fixes (fresh checkers + coordinator calls): hook/cover/title now 'fighting across a tennis court'; defenders named as Indian and British battalions with the Assam units; permit out of the voice (card: permit to enter Nagaland); no क्योंकि before the epitaph; Hornbill line cut; every photo now titled Kohima"
+ ],
+ "music": "cinematic-moon-walk-523",
+ "music_start": 0,
+ "scrim_top": 0.85
+}

@@ -1,0 +1,183 @@
+{
+ "id": "kozhikode__eat_here",
+ "slug": "kozhikode",
+ "format": "eat_here",
+ "series": "eat_here",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 8 draft (post 10, Wed 30 Dec); round 3 after r2 review",
+ "vo": {
+  "hi": [
+   "कोझिकोड में एक पूरी सड़क का नाम ही मिठाई पर पड़ा, स्वीटमीट स्ट्रीट, क्योंकि कभी ये हलवे की दुकानों से भरी रहती थी।",
+   "आज ये एसएम स्ट्रीट है, जहाँ ज़्यादातर कपड़ों और जूतों की दुकानें हैं, पर हलवे की कुछ पुरानी दुकानें अब भी बची हैं, जहाँ हलवा कई रंगों में सजा रहता है, तो लाल घी वाला चखिए।",
+   "और यहाँ की बिरयानी बासमती से नहीं, छोटे दाने वाले कैमा चावल से बनती है, पर पुरानी नामी जगहों पर लंच के वक़्त लंबी लाइन लगती है, तो थोड़ा पहले पहुँचिए।",
+   "फिर शाम को पास की पुरानी चाय की दुकानों में मालाबार के नाश्ते सजते हैं, जैसे केले से बना उन्नक्काया, तो चार बजे के आसपास पहुँचिए, क्योंकि अच्छी चीज़ें जल्दी ख़त्म होती हैं।",
+   "दिसंबर में बारिश लगभग थम जाती है, पर दोपहरें गरम रहती हैं, तो घूमना सुबह और शाम रखिए, और अच्छा कमरा क़रीब साढ़े तेईस सौ का पड़ता है।",
+   "आप कोझिकोड से किस रंग का हलवा घर ले जाएँगे? कमेंट में बताइए।"
+  ]
+ },
+ "closer_kind": "comment",
+ "scenes": [
+  {
+   "bg": "photo:Calicut halwa|mitayi",
+   "hook": "A street named<br>after <em>sweets?</em>"
+  },
+  {
+   "kicker": "Sweetmeat Street",
+   "lines": [
+    "<em>S.M. Street</em> (Mittai Theruvu), Kozhikode",
+    "Named from when halwa and sweet stalls lined it",
+    "Now mostly clothes and shoe shops",
+    "A few old halwa shops remain: try the red ghee one"
+   ],
+   "bg": "photo:Mittayitheruv S.M.Street Kozhikode|mittayitheruv"
+  },
+  {
+   "kicker": "Biryani, not basmati",
+   "lines": [
+    "Short-grain kaima (jeerakasala) rice",
+    "<em>Paragon</em> (since 1939) is the famous name",
+    "Queues at lunch: get there early"
+   ],
+   "bg": "photo:Kozhikode biryani|kozhikode biryani"
+  },
+  {
+   "kicker": "Malabar teatime",
+   "lines": [
+    "<em>Bombay Hotel</em>, Silk Street",
+    "Unnakkaya, chatti pathiri, elanchi",
+    "Snacks sell out: come around 4 pm"
+   ],
+   "bg": "photo:Unnakkaya|unnakka"
+  },
+  {
+   "kicker": "A good room in Kozhikode, December",
+   "big": "₹2,350",
+   "line": "NakshIQ score <em>10/10</em>",
+   "sub": "The rains end, afternoons are warm. Walk the streets morning and evening.",
+   "bg": "photo:Kozhikode beach sunset|kozhikode beach"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "*Kozhikode* mein ek poori sadak ka naam",
+    "hi *mithai* par pada,",
+    "*Sweetmeat Street*,",
+    "kyunki kabhi ye *halwe ki dukaanon* se",
+    "bhari rehti thi."
+   ],
+   [
+    "Aaj ye *SM Street* hai,",
+    "jahan zyaadatar *kapdon aur jooton* ki dukaanein hain,",
+    "par *halwe ki kuch purani dukaanein* ab bhi bachi hain,",
+    "jahan halwa *kai rangon* mein saja rehta hai,",
+    "to *laal ghee wala* chakhiye."
+   ],
+   [
+    "Aur yahan ki *biryani*",
+    "*basmati* se nahi,",
+    "chhote daane waale *kaima chawal* se banti hai,",
+    "par purani naami jagahon par",
+    "*lunch ke waqt* lambi line lagti hai,",
+    "to *thoda pehle* pahunchiye."
+   ],
+   [
+    "Phir *shaam* ko paas ki purani chai ki dukaanon mein",
+    "*Malabar ke naashte* sajte hain,",
+    "jaise kele se bana *unnakkaya*,",
+    "to *chaar baje* ke aaspaas pahunchiye,",
+    "kyunki achhi cheezein *jaldi khatam* hoti hain."
+   ],
+   [
+    "December mein *baarish lagbhag tham* jaati hai,",
+    "par dopaharein *garam* rehti hain,",
+    "to ghoomna *subah aur shaam* rakhiye,",
+    "aur achha kamra qareeb *₹2,350* ka padta hai."
+   ],
+   [
+    "Aap Kozhikode se",
+    "*kis rang ka halwa* ghar le jaayenge?",
+    "*Comment* mein bataiye."
+   ]
+  ],
+  "en": [
+   [
+    "In *Kozhikode*, a whole street",
+    "is named after *sweets*:",
+    "*Sweetmeat Street*,",
+    "because it was once lined with",
+    "*halwa shops*."
+   ],
+   [
+    "Today it's *SM Street*,",
+    "mostly *clothes and shoe shops*,",
+    "but *a few old halwa shops* are still here,",
+    "with halwa in *many colours*,",
+    "so do try the *red ghee* one."
+   ],
+   [
+    "And the *biryani* here",
+    "isn't made with *basmati*",
+    "but short-grain *kaima rice*.",
+    "The old famous places",
+    "have *long lunch queues*,",
+    "so get there *a little early*."
+   ],
+   [
+    "Then in the *evening*, old tea shops nearby",
+    "lay out *Malabar snacks*,",
+    "like banana *unnakkaya*,",
+    "so get there around *4 pm*,",
+    "because the best ones *sell out fast*."
+   ],
+   [
+    "In December the *rain nearly stops*,",
+    "but afternoons are *hot*,",
+    "so explore *mornings and evenings*,",
+    "and a good room is about *₹2,350*."
+   ],
+   [
+    "Which *colour of halwa*",
+    "will you take home from Kozhikode?",
+    "Tell us in the *comments*."
+   ]
+  ]
+ },
+ "title": "A street named after sweets? Kozhikode | NakshIQ",
+ "caption_lead": "Kozhikode's S.M. Street (Mittai Theruvu) is Sweetmeat Street: it takes its name from the time it was lined with sweetmeat and halwa stalls. Today it is mostly clothes and shoe shops, but a few old halwa shops remain, with halwa in many colours: try the red ghee one. Kozhikode biryani is made with short-grain kaima (jeerakasala) rice, not basmati; Paragon on Kannur Road (since 1939) has lunch queues, so get there early. In the evening, Malabar teatime snacks come out: unnakkaya, chatti pathiri and elanchi at Bombay Hotel (on Silk Street near the beach); they sell out, so come around 4 pm. December is dry and warm, and a good room is about ₹2,350 a night.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "peak",
+   "value": 2350
+  }
+ ],
+ "facts": [
+  "HOOK, name from halwa stalls: Wikipedia 'S. M. Street' (https://en.wikipedia.org/wiki/S._M._Street): 'abbreviation for Sweetmeat Street, also known as Mittai Theruvu ... derives its name from the time it was lined with sweetmeat and halvah stalls'; Onmanorama 15 Feb 2020 (https://www.onmanorama.com/food/features/2020/02/15/kozhikode-calicut-halwa-food-history.html): 'SM (sweet meat) Street after the lines of halwa shops'. Round 3: the British-naming claim and the 'looked like meat' story (both from one teller, SK Pottekkatt via The News Minute) are OUT of voice, cards and caption",
+  "TODAY: The News Minute 13 Feb 2021 (https://www.thenewsminute.com/kerala/memories-sweet-street-kozhikode-mittai-theruvu-has-been-around-centuries-143367): 'Today, SM Street only retains vestiges of its past' ... most of the road is new shop fronts, apart from iconic shops incl. 'old halwa shops such as Sankaran's'; same piece: halwa 'in a variety of colours', 'classic red ghee halwa'. Tripadvisor 2024 review: clothes, shoes, bags, and 'some of the popular Kozhikode Halwa (Sweet Meat) shops'; Airial review summary: mainly fashion, textiles, shoes. Voiced as 'mostly clothes and shoe shops, a few old halwa shops remain'; the s2 photo (the street at night, clothes shops) now matches the line. Chilli halwa DROPPED round 3 (no source ties it to SM Street); 'behind glass' dropped",
+  "evening snacks: Wikipedia 'Unnakai' (https://en.wikipedia.org/wiki/Unnakai): tea shops along Mittayi Theruvu and Mavoor Road keep unnakai in glass cabinets through the evening, with chatti pathiri; mashed nendran banana. '4 pm' and 'sell out': Foursquare tip 'snacks usually get over soon, be there by around 4:00 pm'; a listing 'most speciality snacks sold out'. Bombay Hotel founding year NOT used (sources say 1949 and 1951); Silk Street, Beach Rd, about 0.5 to 0.7 km from SM Street ('पास की')",
+  "biryani rice: Open Magazine 2019 (https://openthemagazine.com/cover-stories/new-year-2019-issue/the-spice-route) Paragon head chef: 'a small-grain variety unlike the long-grain Basmati'; Wikipedia 'Thalassery cuisine' (kaima/jeerakasala). Lunch queues: Tripadvisor reviewers. Advice changed round 3 from 'after lunch' to 'a little early' (no source for afternoon service). Paragon 1939, Kannur Road: Wikipedia",
+  "reel-data kozhikode months.12 score 5 = 10/10 'December has about 22 mm over one or two days, as the wet season ends'. Afternoon temperature number removed from the card (pack says 33C, climate sites say 29 to 30C); voice and card say only 'warm'",
+  "costs kozhikode hotel-mid peak (months 11,12,1,2) typical_inr 2350 = साढ़े तेईस सौ",
+  "closer: round 3 'आप कोझिकोड से किस रंग का हलवा घर ले जाएँगे?' (ties to the many-colours line; differs from approved hyderabad__eat_here 'क्या चखेंगे, X या Y')",
+  "DB NOTE (not voiced): pack says Paragon was 'Founded 1939 by Govindan Panhikeyil ... run by the founder's grandson Sumesh Govind'; Slurrp calls Sumesh Govind 'the son of founder PM Valsan'. Worth a check",
+  "NOT used: British naming and the 'looked like meat' story (one teller); chilli halwa; the Zamorin and Gujarati sweet makers; uru shipments; Paragon's TasteAtlas rank (superlative); beef biryani; eatery names in the voice; every price_per_head",
+  "PICTURE NOTE (Commons, checked 2026-12-09 with guide_reel.commons_photo; thumbnails looked at): s1 'Halwa at Mitayi street clt.jpg'; s2 'Mittayitheruv, S.M.Street, Kozhikode, India.jpg' (CC0; the street at night, now mostly clothes and shoe shops); s3 'Kozhikode Biryani.jpg' (a plate; card no longer captions it as Paragon's); s4 'Unnakkai 02.jpg' (a dish photo); s5 'An Evening At Kozhikode Beach.jpg'. Five different files, >= 900 px"
+ ],
+ "spoken_numbers": [
+  "चार (about 4 pm for evening snacks)",
+  "साढ़े तेईस सौ (₹2,350 hotel-mid, December)"
+ ],
+ "cover": {
+  "style": "A",
+  "image": "photo:Calicut halwa|mitayi",
+  "hook": "A street named|*after sweets?*"
+ },
+ "music": "travel-just-keep-walking-339",
+ "music_start": 33,
+ "scrim_top": 0.85
+}

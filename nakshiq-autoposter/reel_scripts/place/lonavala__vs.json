@@ -1,0 +1,209 @@
+{
+ "id": "lonavala__vs",
+ "slug": "lonavala",
+ "format": "vs",
+ "series": "vs",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 8 draft",
+ "vo": {
+  "hi": [
+   "पिछली बार और उससे पहले भी, नए साल की शाम और अगले दिन लोनावला के टाइगर और लायंस पॉइंट भीड़ की वजह से बंद रहे, तो लोनावला या महाबलेश्वर?",
+   "लोनावला चुनिए अगर छोटी सी ट्रिप चाहिए, क्योंकि ये मुंबई और पुणे के पास है, पर झरने अभी सूखे हैं, तो कार्ला की गुफाएँ और लोहगढ़ देखिए।",
+   "इस साल टाइगर पॉइंट की सड़क हफ़्ते के दिनों में बंद है, पर नोटिस कहता है चौबीस से इकतीस दिसंबर खुली रहेगी, फिर भी पॉइंट बंद हो सकते हैं, तो नए साल से पहले पता कीजिए।",
+   "दिसंबर में यहाँ अच्छा कमरा करीब साढ़े चवालीस सौ का है, पर नए साल की रात का रेट अलग से पूछिए।",
+   "महाबलेश्वर चुनिए अगर लंबा वीकेंड है, क्योंकि रास्ता लंबा है, पर ये कहीं ज़्यादा ऊँचाई पर है, और स्ट्रॉबेरी का मौसम शुरू हो चुका है।",
+   "नए साल पर महाबलेश्वर में भी होटल भर जाते हैं, तो कमरा पहले पक्का कीजिए।",
+   "उस दोस्त को टैग कीजिए जो हर नए साल पर आख़िरी वक़्त में लोनावला का प्लान बनाता है।"
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "photo:Tiger Point Lonavala|tiger lonavala",
+   "hook": "<em>Viewpoints shut</em><br>at New Year?"
+  },
+  {
+   "kicker": "Pick Lonavala if",
+   "lines": [
+    "A short trip from <em>Mumbai</em> or <em>Pune</em>",
+    "About 96 km from Mumbai, 64 km from Pune",
+    "Falls are dry in December: see <em>Karla Caves</em>, climb <em>Lohagad</em>",
+    "December score <em>10/10</em>"
+   ],
+   "bg": "photo:Karla caves chaitya|karla"
+  },
+  {
+   "kicker": "Tiger Point, this New Year",
+   "lines": [
+    "Shut 31 Dec and 1 Jan in each of the last two years (crowds)",
+    "Kurwande-Tiger Point road: closed weekdays for works",
+    "Open weekends and, per the notice, 24 to 31 Dec 2026",
+    "Fri 1 Jan is a weekday: check before you go"
+   ],
+   "bg": "photo:Lohagad fort|lohagad"
+  },
+  {
+   "kicker": "A good room in Lonavala, December",
+   "big": "₹4,450",
+   "line": "per night, about",
+   "sub": "Ask for the New Year's Eve rate separately.",
+   "bg": "photo:Duke's Nose Lonavala|duke nose"
+  },
+  {
+   "kicker": "Pick Mahabaleshwar if",
+   "lines": [
+    "You have a <em>long weekend</em>",
+    "About 122 km from Pune",
+    "1,353 m up; Lonavala is about 624 m",
+    "Strawberry season starting",
+    "December score <em>10/10</em>"
+   ],
+   "bg": "photo:Strawberry Farm Mahabaleshwar 3|strawberry farm"
+  },
+  {
+   "kicker": "Mahabaleshwar at New Year",
+   "big": "Book first",
+   "line": "Hotels fill up here too",
+   "sub": "Rooms cost about the same as Lonavala.",
+   "bg": "photo:Venna Lake Mahabaleshwar|venna"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "Pichhli baar aur usse pehle bhi,",
+    "*naye saal ki shaam* aur agle din",
+    "Lonavala ke *Tiger* aur *Lion's Point*",
+    "bheed ki wajah se *band* rahe,",
+    "to *Lonavala* ya *Mahabaleshwar*?"
+   ],
+   [
+    "*Lonavala* chuniye",
+    "agar *chhoti si trip* chahiye,",
+    "kyunki ye *Mumbai aur Pune* ke paas hai,",
+    "par *jharne abhi sookhe* hain,",
+    "to *Karla ki gufaayein* aur *Lohagad* dekhiye."
+   ],
+   [
+    "Is saal *Tiger Point ki sadak*",
+    "*hafte ke dinon* mein band hai,",
+    "par notice kehta hai *24 se 31 December* khuli rahegi,",
+    "phir bhi *point band* ho sakte hain,",
+    "to *naye saal se pehle* pata kijiye."
+   ],
+   [
+    "December mein yahan achha kamra",
+    "qareeb *₹4,450* ka hai,",
+    "par *naye saal ki raat* ka rate",
+    "*alag se poochhiye*."
+   ],
+   [
+    "*Mahabaleshwar* chuniye",
+    "agar *lamba weekend* hai,",
+    "kyunki *raasta lamba* hai,",
+    "par ye kahin *zyada oonchaai* par hai,",
+    "aur *strawberry* ka mausam shuru ho chuka hai."
+   ],
+   [
+    "Naye saal par *Mahabaleshwar* mein bhi",
+    "*hotel bhar* jaate hain,",
+    "to *kamra pehle pakka* kijiye."
+   ],
+   [
+    "Us dost ko *tag* kijiye",
+    "jo har naye saal par",
+    "*aakhiri waqt* mein Lonavala ka plan banaata hai."
+   ]
+  ],
+  "en": [
+   [
+    "Last time and the time before,",
+    "on *New Year's Eve* and the day after,",
+    "Lonavala's *Tiger Point* and *Lion's Point*",
+    "were *shut* because of the crowds,",
+    "so: *Lonavala* or *Mahabaleshwar*?"
+   ],
+   [
+    "Pick *Lonavala*",
+    "for a *short trip*,",
+    "because it's close to *Mumbai and Pune*,",
+    "but the *falls are dry* now,",
+    "so see the *Karla Caves* and *Lohagad*."
+   ],
+   [
+    "This year the *road to Tiger Point*",
+    "is closed on *weekdays*,",
+    "but the notice says it's *open 24 to 31 December*,",
+    "though the *points could still shut*,",
+    "so *check before New Year*."
+   ],
+   [
+    "In December a good room here",
+    "is about *₹4,450*,",
+    "but ask for the *New Year's Eve rate*",
+    "*separately*."
+   ],
+   [
+    "Pick *Mahabaleshwar*",
+    "if you have a *long weekend*,",
+    "because the *drive is long*,",
+    "but it sits *much higher*,",
+    "and *strawberry* season has begun."
+   ],
+   [
+    "At New Year",
+    "*hotels fill up* in *Mahabaleshwar* too,",
+    "so *book first*."
+   ],
+   [
+    "*Tag* the friend",
+    "who plans Lonavala",
+    "at the *last minute* every New Year."
+   ]
+  ]
+ },
+ "title": "Viewpoints shut at New Year? Lonavala or Mahabaleshwar | NakshIQ",
+ "caption_lead": "Lonavala or Mahabaleshwar for New Year week? In each of the last two years the Forest Department shut Lonavala's Tiger Point and Lion's Point on 31 December and 1 January because of crowds. This year the road from Kurwande to Tiger Point is also closed on weekdays for works; the notice says it is open on weekends and from 24 to 31 December 2026, and Friday 1 January is a weekday, so check before New Year. Lonavala suits a short trip from Mumbai (about 96 km) or Pune (about 64 km); the falls are dry in December, so see the Karla Caves and climb Lohagad. A good room there is usually about ₹4,450 a night in December; ask for the New Year's Eve rate separately. Mahabaleshwar suits a long weekend: the drive is longer (about 122 km from Pune), it sits at 1,353 m against Lonavala's 624 m, and strawberry season has begun. Hotels fill up there at New Year too, so book before you leave.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "peak",
+   "value": 4450
+  }
+ ],
+ "facts": [
+  "reel-data vs_pairs / apps/web/src/lib/vs-pairs.ts line 125 {id1: mahabaleshwar, id2: lonavala, theme: west-hills}",
+  "L1 'पिछली बार और उससे पहले भी, नए साल की शाम और अगले दिन ... बंद रखे गए': Forest Department closed Lions Point and Tiger Point on 31 Dec and 1 Jan for New Year 2025-26 (Free Press Journal, 26 Dec 2025: https://www.freepressjournal.in/pune/heading-to-lonavala-for-new-year-these-2-popular-spots-are-now-closed-amid-heavy-traffic-on-mumbai-pune-expressway; Pune Pulse 30 Dec 2025) and for 2024-25 (The Bridge Chronicle, 31 Dec 2024: https://www.thebridgechronicle.com/news/lonavala-lions-point-and-tigers-point-closed-for-new-years-eve-celebrations). No order for 2026-27 found as of 9 Dec 2026, so L3 says the points 'could' shut",
+  "L2: Lonavala 'about 64 km west of Pune and 96 km to the east of Mumbai', 624 m; Karla Caves and Lohagad near Lonavala: https://en.wikipedia.org/wiki/Lonavala. Falls dry: fact pack months.12 who_should_avoid 'Anyone who wants to see waterfalls', months.1 'Monsoon waterfalls are dry'. reel-data months.12 5=10/10",
+  "L3: 'The road between the Shetkari statue in Kurwande and Tiger Point has been closed to all traffic except essential services ... The restriction applies on weekdays, excluding Saturdays and Sundays, and will also be lifted from December 24 to 31, 2026' (Pune Pulse, 2 Dec 2026: https://mypunepulse.com/pune-travelling-to-tiger-point-in-lonavala-read-this-before-you-go/). End date disputed (10 Oct 2027 Pune Pulse / Dainik Maval vs 10 Jan 2027 Mid-day via Indian Opinion https://indianopinion.org/lonavala-tiger-point-road-closed-to-most-vehicles-until-january-10 and Punekar News), and the issuing body differs (Collector vs PMRDA), so neither is spoken or shown. 1 Jan 2027 is a Friday. Voice: 'हफ़्ते के दिनों में बंद ... नोटिस कहता है चौबीस से इकतीस दिसंबर खुली रहेगी, फिर भी पॉइंट बंद हो सकते हैं'. RE-CHECK on 27 Dec before posting",
+  "L4: destination_costs lonavala hotel-mid peak (months 7-12) typical 4450, spoken 'साढ़े चवालीस सौ', 'करीब'; the voice tells the viewer to ask the New Year's Eve rate separately and makes no NYE price claim. January 3,900 not used",
+  "L5: Mahabaleshwar 'about 122 km southwest of Pune and 285 km from Mumbai', 1,353 m: https://en.wikipedia.org/wiki/Mahabaleshwar. Strawberry season 'between October-November and April-May' (https://en.wikipedia.org/wiki/Mahabaleshwar_strawberry); harvest begins mid-November (foodstories.shop): voice 'शुरू हो चुका है', card 'starting'",
+  "L6 dew: Free Press Journal (18 Dec 2024) frozen dew at Venna Lake and Lingmala, about 4°C: https://www.freepressjournal.in/pune/frozen-dew-blankets-mahabaleshwar-as-tourism-season-kicks-off-with-intense-cold; Lokmat Times (Jan 2022): https://www.lokmattimes.com/maharashtra/mercury-touches-zero-degree-celsius-in-mahabaleshwar-a473; Hindustan Times (Jan 2017). NOT used: cut in round 3 (weak, adds length)",
+  "L6 hotels fill up at New Year: The Bridge Chronicle (New Year 2024-25) hotels 'operating at full capacity' for two weeks: https://www.thebridgechronicle.com/news/mahabaleshwar-panchgani-overwhelmed-by-tourist-influx-for-new-year-celebrations ; Free Press Journal (31 Dec 2024) vehicle queues from Pasrani Ghat: https://www.freepressjournal.in/pune/videos-mahabaleshwar-and-panchgani-celebrate-new-year-with-tourists-flocking-to-scenic-hill-stations ; DB crowd_calendar peak months include 12. Rooms 'about the same' (card only): mahabaleshwar hotel-mid peak 4400 vs lonavala 4450; no Mahabaleshwar rupee figure anywhere (cost_gate checks the slug lonavala)",
+  "PHOTOS dry-run 2026-12-09 (guide_reel.commons_photo rules), all distinct, all >=900 px short side, eyeballed: s1 + cover top 'Tiger Point, Lonavala K.jpg' 2569x4224; s2 'Grand Chaitya at Karla Caves - 2025 - 01.jpg' 6048x8064; s3 'Lohagad burj.jpg' 2610x4640; s4 'Duke Nose point(Lonavala).jpg' 5184x3456; s5 'Strawberry Farm, Mahabaleshwar 3.jpg' 4928x3264; s6 + cover bottom 'Venna Lake, Mahabaleshwar.jpg' 4752x3168",
+  "NOT used: Mumbai-Pune Expressway New Year jams (pre-date the Missing Link opened 1 May 2026); 'Mahabaleshwar is colder' (no honest comparison in the DB); 'Maharashtra's highest hill station', '85% of India's strawberries'; Bhushi Dam barricade; Mahabaleshwar room price; any New Year's Eve price; the road closure's end date and issuing body (sources disagree)"
+ ],
+ "spoken_numbers": [
+  "चौबीस (24 December)",
+  "इकतीस (31 December)",
+  "साढ़े चवालीस सौ (₹4,450 hotel-mid, December)"
+ ],
+ "cover": {
+  "style": "C",
+  "top": "photo:Tiger Point Lonavala|tiger lonavala",
+  "top_label": "LONAVALA",
+  "bottom": "photo:Venna Lake Mahabaleshwar|venna",
+  "bottom_label": "MAHABALESHWAR",
+  "hook": "Viewpoints shut at New Year?|*Lonavala or Mahabaleshwar*"
+ },
+ "revisions": [
+  "2026-12-09 round 1 fixes (fact-check + reader + coordinator calls): 2026 Tiger Point road closure added as the sources state it (weekdays closed, open weekends and 24-31 Dec 2026); Mahabaleshwar now says hotels fill up in New Year week; January price dropped; 4,450 spoken 'साढ़े चवालीस सौ'; hook no longer reads as all Lonavala shut; 'पिछली बार' instead of 'पिछले साल'; dew line habitual; strawberry card 'starting'; Lion's Point spelling; Mumbai 285 km dropped from card",
+  "2026-12-09 round 2 fixes (fresh checkers + coordinator calls): L1 says exactly what was shut and when; road line says weekdays closed, notice says open 24 to 31 Dec, points could still shut, check before New Year (no contradiction); price split into its own line with 'ask the NYE rate'; 'रात भर' replaced by 'छोटी सी ट्रिप'; L5 logic 'रास्ता लंबा है, पर'; facts rewritten line by line to match the voice; new scene 4 photo Duke's Nose"
+ ],
+ "music": "travel-funky-triplets-817",
+ "music_start": 0,
+ "scrim_top": 0.85
+}

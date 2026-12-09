@@ -1,0 +1,178 @@
+{
+ "id": "puri__sos",
+ "slug": "puri",
+ "format": "sos",
+ "series": "sos",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 8 draft (post 11, Thu 31 Dec); round 3 after r2 review",
+ "vo": {
+  "hi": [
+   "पिछले साल क्रिसमस से ठीक पहले, पुरी के समुद्र में नहा रहे चार सैलानी तेज़ धारा में बह गए, और लाइफ़गार्डों ने कूदकर उन्हें बचाया।",
+   "इसलिए अगर बीच पर लाल झंडा लगा हो, तो पानी में मत उतरिए, क्योंकि समुद्र ख़राब होने पर प्रशासन यही झंडा लगाकर नहाने पर रोक लगाता है, और बाक़ी दिन भी वहीं नहाइए जहाँ लाइफ़गार्ड हों।",
+   "गहरे पानी में भी मत जाइए, क्योंकि यहाँ धारा अचानक बदलती है और पल भर में दूर खींच ले जाती है, और शराब पीकर तो समुद्र में बिल्कुल मत उतरिए।",
+   "और अगर मंदिर भी जा रहे हैं, तो फ़ोन होटल पर छोड़िए, क्योंकि जगन्नाथ मंदिर के अंदर मोबाइल ले जाना मना है।",
+   "जनवरी में भी बारिश न के बराबर होती है, तो नए साल के बाद आएँ तब भी मौसम साथ देगा, और अच्छा कमरा क़रीब इक्कीस सौ पचास का मिलता है।",
+   "इसे सेव कर लीजिए, ताकि पुरी में समुद्र में उतरने से पहले ये याद रहे।"
+  ]
+ },
+ "closer_kind": "save",
+ "scenes": [
+  {
+   "bg": "photo:Puri beach evening|puri beach evening",
+   "hook": "23 Dec 2025: what swept<br>four tourists out at <em>Puri?</em>"
+  },
+  {
+   "kicker": "1 · Red flag",
+   "big": "Stay out",
+   "line": "Red flag up: stay out of the sea",
+   "sub": "The administration raises it to ban bathing when the sea is rough. On other days, swim only where lifeguards are posted.",
+   "bg": "photo:Puri sea beach Orissa|puri sea beach orissa"
+  },
+  {
+   "kicker": "2 · The current",
+   "big": "Stay shallow",
+   "line": "Rip currents pull swimmers out in seconds",
+   "sub": "Do not go into deep water. Never swim after drinking alcohol.",
+   "bg": "photo:Golden Beach Puri|golden beach"
+  },
+  {
+   "kicker": "3 · Temple too?",
+   "big": "No phones",
+   "line": "Mobile phones are not allowed inside Jagannath Temple",
+   "sub": "Leave yours at the hotel.",
+   "bg": "photo:Jagannath Temple Puri|jagannath"
+  },
+  {
+   "kicker": "Go in",
+   "big": "December, January",
+   "line": "NakshIQ score <em>10/10</em>",
+   "sub": "Almost no rain, highs near 27 to 28°C. A good room about ₹2,150. January is just as dry.",
+   "bg": "photo:Puri beach sunrise|sunrise puri"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "*Pichhle saal Christmas* se theek pehle,",
+    "*Puri* ke samudra mein nahaa rahe",
+    "*chaar sailaani* *tez dhaara* mein beh gaye,",
+    "aur *lifeguardon* ne koodkar unhein bachaaya."
+   ],
+   [
+    "Isliye agar beach par *laal jhanda* laga ho,",
+    "to *paani mein mat utariye*,",
+    "kyunki samudra kharaab hone par",
+    "prashaasan yahi jhanda lagaakar nahaane par *rok* lagaata hai,",
+    "aur baaki din bhi wahin nahaaiye",
+    "jahan *lifeguard* hon."
+   ],
+   [
+    "*Gehre paani* mein bhi mat jaaiye,",
+    "kyunki yahan dhaara *achaanak badalti* hai",
+    "aur *pal bhar* mein door kheench le jaati hai,",
+    "aur *sharaab peekar* to",
+    "samudra mein *bilkul mat* utariye."
+   ],
+   [
+    "Aur agar *mandir* bhi jaa rahe hain,",
+    "to *phone hotel par* chhodiye,",
+    "kyunki *Jagannath mandir* ke andar",
+    "*mobile* le jaana *mana* hai."
+   ],
+   [
+    "*January* mein bhi",
+    "*baarish na ke baraabar* hoti hai,",
+    "to naye saal ke baad aayein",
+    "tab bhi *mausam saath* dega,",
+    "aur achha kamra qareeb *₹2,150* ka milta hai."
+   ],
+   [
+    "Ise *save* kar lijiye,",
+    "taaki Puri mein",
+    "*samudra mein utarne se pehle* ye yaad rahe."
+   ]
+  ],
+  "en": [
+   [
+    "*Last year*, just before *Christmas*,",
+    "*four tourists* bathing in *Puri's* sea",
+    "were swept away by a *strong current*,",
+    "and *lifeguards* jumped in to save them."
+   ],
+   [
+    "So if a *red flag* is up on the beach,",
+    "*stay out of the water*,",
+    "because when the sea is rough",
+    "the administration raises it to *ban bathing*,",
+    "and on other days, swim only",
+    "where *lifeguards* are."
+   ],
+   [
+    "Don't go into *deep water* either,",
+    "because the current here *changes suddenly*",
+    "and can pull you out *in seconds*,",
+    "and *never* go into the sea",
+    "*after drinking alcohol*."
+   ],
+   [
+    "And if you're also going to the *temple*,",
+    "*leave your phone at the hotel*,",
+    "because *mobiles are not allowed*",
+    "inside *Jagannath Temple*."
+   ],
+   [
+    "*January* is",
+    "*almost dry* too,",
+    "so if you come after New Year",
+    "the *weather still helps*,",
+    "and a good room is about *₹2,150*."
+   ],
+   [
+    "*Save this*",
+    "so you remember it",
+    "*before you get in the sea* at Puri."
+   ]
+  ]
+ },
+ "title": "What swept four tourists out at Puri? | NakshIQ",
+ "caption_lead": "On 23 December 2025, lifeguards pulled four tourists out of the sea at Puri's Sector 9 beach after strong rip currents swept them away. If a red flag is up on the beach, stay out: the administration raises it to ban bathing when the sea is rough. On other days, swim only where lifeguards are posted, stay out of deep water, and never go in after drinking alcohol. If you are also visiting Jagannath Temple, leave your phone at the hotel: mobiles are not allowed inside. December and January are both almost dry, and a good room is about ₹2,150 a night.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "peak",
+   "value": 2150
+  }
+ ],
+ "facts": [
+  "HOOK: Ommcom News 23 Dec 2025 (https://ommcomnews.com/odisha-news/lifeguards-save-four-west-bengal-tourists-from-drowning-in-puri-sea/): four West Bengal tourists 'bathing in Sector 9 sea when they were swept away by strong rip currents and high waves'; lifeguards 'jumped into the deep sea and rescued' them. Round 3: voiced as 'पिछले साल क्रिसमस से ठीक पहले' (no date spoken); the hook card, cover and caption carry 23 Dec 2025. Plural 'लाइफ़गार्डों' matches the source",
+  "red flag: Ommcom 'Red Flags Hoisted On Puri Beach, Bathing Banned Amid Rough Sea Warning' (https://ommcomnews.com/odisha-news/red-flags-hoisted-on-puri-beach-bathing-banned-amid-rough-sea-warning/); Ommcom 22 Sep 2026 / ANI ~24 Sep 2026: Puri administration hoisted red flags and banned sea bathing. Round 3 voice says the administration raises the flag to ban bathing when the sea is rough (what the reports show), not that a standing rule exists. Lifeguard zones: OdishaTV 19 Jul 2026",
+  "current changes suddenly: Deccan Chronicle 7 Apr 2026 'Sudden rip currents and powerful waves can pull swimmers into deeper waters within seconds'; police warnings against venturing deep (OdishaTV Sep 2025)",
+  "alcohol (news, not an official advisory): Ommcom News 14 Oct 2025 (https://ommcomnews.com/odisha-news/lifeguards-save-tourist-swept-away-by-rip-current-in-puri/): experts and local authorities cite 'tourists entering the sea under the influence of alcohol or intoxicants'; Deccan Chronicle 7 Apr 2026 quotes a local resident on the same. Voiced as plain advice, not as a police rule",
+  "phones: Pragativadi 5 Jan 2026 (https://pragativadi.com/strict-measures-imposed-on-mobile-phones-and-ghee-usage-at-puri-shree-jagannath-temple/): 'Only on-duty servitors (sevayats) are permitted to carry mobile phones'; Pragativadi 30 Dec 2025 'No mobile phones, cameras ... allowed inside the temple'. Round 3: New Year framing removed; 'Only Hindus may enter' removed from the card (guides disagree on Sikhs, Jains, Buddhists; no official notice found)",
+  "weather: reel-data puri months.12 score 5 'about 15 mm of rain and daytime highs near 28 degrees'; months.1 score 5 'January rain is about 16 mm ... highs near 27 degrees'. Round 3: 'come after New Year' (useless on 31 Dec) replaced with 'if you can't come now, January is just as good'",
+  "costs puri hotel-mid peak (months 10-3) typical_inr 2150 = इक्कीस सौ पचास; 'भी' dropped (it is the peak value, not a January deal); no New Year price claimed",
+  "NOT used (round 2-3): New Year darshan crowd and barricade arrangements (2027 not announced); 'book ahead'; ordinals पहली/दूसरी/तीसरी (spoken-number cap: now 2 spoken numbers, चार and the price); the hook date in the voice; 'Only Hindus' card line; hospital, Blue Flag, temple superlatives, sector numbers in the voice; the deaths (Nov 2026, Mar 2026)",
+  "PICTURE NOTE (Commons, checked 2026-12-09 with guide_reel.commons_photo; thumbnails looked at): s1 'Evening at Puri Beach.jpg' (crowd bathing in rough surf); s2 'Puri Sea Beach in Puri, Orissa 01.jpg'; s3 'Puri Golden beach in Puri 01.jpg' (breaking waves); s4 'Jagannath Temple, Puri 06.jpg' (shikhara, scaffolding visible); s5 'Sunrise at Puri Sea Beach.jpg'. Five different files, >= 900 px. Golden Beach moved off the hook (it is the lifeguarded flagship beach)"
+ ],
+ "spoken_numbers": [
+  "चार (four tourists, 23 Dec 2025)",
+  "इक्कीस सौ पचास (₹2,150 hotel-mid, peak)"
+ ],
+ "cover": {
+  "style": "B",
+  "image": "photo:Puri beach evening|puri beach evening",
+  "line": "What swept four tourists out at Puri?",
+  "stamp": "CURRENTS",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "music": "cinematic-rising-sun-892",
+ "music_start": 0,
+ "scrim_top": 0.85
+}

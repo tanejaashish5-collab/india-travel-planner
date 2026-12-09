@@ -1,0 +1,205 @@
+{
+ "id": "jabalpur__map_reveal",
+ "slug": "jabalpur",
+ "format": "map_reveal",
+ "series": "where_is_it",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 8 draft",
+ "vo": {
+  "hi": [
+   "मध्य प्रदेश में एक नदी ऊँची संगमरमर की चट्टानों के बीच से बहती है, और आप नाव में बैठकर उन्हीं के बीच से गुज़रते हैं।",
+   "ये जबलपुर के पास भेड़ाघाट है, जहाँ धुआँधार झरने की फुहार धुएँ की तरह उठती है।",
+   "और यहाँ का अच्छा वक़्त अभी है, क्योंकि दिसंबर में मौसम सूखा रहता है और दिन रात हल्की ठंड होती है, तो नाव की सैर आराम से होती है।",
+   "नर्मदा के ऊपर पहाड़ी पर एक गोल योगिनी मंदिर भी है, जिसके घेरे में देवियों की मूर्तियाँ हैं, तो सीढ़ियाँ चढ़कर देख आइए।",
+   "पर बरसात में मत जाइए, क्योंकि आम तौर पर जून के बीच से अक्टूबर के बीच तक नाव की सैर बंद रहती है, और लोग आते ही उसी के लिए हैं।",
+   "दिसंबर पीक सीज़न है, तो अच्छा कमरा करीब पच्चीस सौ का है, जबकि मई से अगस्त में उन्नीस सौ का, पर तब या तो तेज़ गर्मी होती है या नाव बंद रहती है।",
+   "इसे सेव कर लीजिए, जबलपुर जाएँ तो काम आएगा, और हर महीने का हाल NakshIQ पर है।"
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "photo:Water canyons of Jabalpur|canyons",
+   "hook": "A river that runs<br><em>through marble?</em>"
+  },
+  {
+   "bg": "photo:Dhuandhar falls|dhuandhar",
+   "kicker": "Madhya Pradesh",
+   "big": "Jabalpur",
+   "lines": [
+    "<em>Bhedaghat</em>: near Jabalpur, on the Narmada",
+    "Boat rides through the marble gorge",
+    "<em>Dhuandhar Falls</em>: spray that rises like smoke",
+    "Jabalpur Junction, Dumna airport"
+   ]
+  },
+  {
+   "bg": "photo:Narmada River Bhedaghat|narmada bhedaghat",
+   "kicker": "The next good window",
+   "big": "December",
+   "line": "NakshIQ score <em>10/10</em>",
+   "sub": "Dry, with cool days and nights. Boats usually run mid-October to mid-June."
+  },
+  {
+   "bg": "photo:Chausath Yogini temple Bhedaghat|yogini",
+   "kicker": "Also here",
+   "lines": [
+    "<em>Chausath Yogini Temple</em>, on a hilltop above the Narmada",
+    "Circular; 'Chausath' (64) is the usual yogini count, this one has shrines for 81",
+    "Up a flight of steps from the river"
+   ]
+  },
+  {
+   "bg": "photo:Section of Narmada River near Bhedaghat|section narmada",
+   "kicker": "Skip",
+   "big": "Monsoon",
+   "line": "July, August: NakshIQ score <em>4/10</em>",
+   "sub": "Boat rides usually stop from mid-June to mid-October (dates set locally each year)."
+  },
+  {
+   "bg": "photo:Marble Rocks Bhedaghat|marble",
+   "kicker": "A good room, per night",
+   "rows": [
+    [
+     "December",
+     "₹2,500"
+    ],
+    [
+     "May to August",
+     "₹1,900"
+    ]
+   ]
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "*Madhya Pradesh* mein ek nadi",
+    "oonchi *sangmarmar ki chattanon* ke beech se behti hai,",
+    "aur aap *naav* mein baithkar",
+    "unhi ke beech se guzarte hain."
+   ],
+   [
+    "Ye *Jabalpur* ke paas *Bhedaghat* hai,",
+    "jahan *Dhuandhar jharne* ki phuhaar",
+    "*dhuen ki tarah* uthti hai."
+   ],
+   [
+    "Aur yahan ka achha waqt *abhi* hai,",
+    "kyunki *December* mein mausam *sookha* rehta hai",
+    "aur din raat *halki thand* hoti hai,",
+    "to *naav ki sair* aaraam se hoti hai."
+   ],
+   [
+    "Narmada ke upar pahadi par",
+    "ek *gol Yogini mandir* bhi hai,",
+    "jiske *ghere* mein *deviyon ki moortiyan* hain,",
+    "to *seedhiyan chadhkar* dekh aaiye."
+   ],
+   [
+    "Par *baarish* mein mat jaaiye,",
+    "kyunki aam taur par *June ke beech se October ke beech* tak",
+    "*naav ki sair band* rehti hai,",
+    "aur log aate hi usi ke liye hain."
+   ],
+   [
+    "December *peak season* hai,",
+    "to achha kamra qareeb *₹2,500* ka hai,",
+    "jabki May se August mein *₹1,900* ka,",
+    "par tab ya to *tez garmi* hoti hai ya *naav band* rehti hai."
+   ],
+   [
+    "Ise *save* kar lijiye,",
+    "*Jabalpur* jaayein to kaam aayega,",
+    "aur har mahine ka haal *NakshIQ* par hai."
+   ]
+  ],
+  "en": [
+   [
+    "In *Madhya Pradesh* a river",
+    "runs between tall *marble cliffs*,",
+    "and you ride a *boat*",
+    "right through them."
+   ],
+   [
+    "This is *Bhedaghat*, near *Jabalpur*,",
+    "where the spray of *Dhuandhar Falls*",
+    "rises *like smoke*."
+   ],
+   [
+    "And its good time is *now*,",
+    "because *December* is *dry*",
+    "with *cool* days and nights,",
+    "so the *boat ride* is easy."
+   ],
+   [
+    "On a hilltop above the Narmada",
+    "there's also a *circular Yogini temple*,",
+    "with *goddess figures* all round its ring,",
+    "so *climb the steps* and see it."
+   ],
+   [
+    "But skip the *monsoon*,",
+    "because the boat rides usually stop",
+    "from *mid-June to mid-October*,",
+    "and that's what people come for."
+   ],
+   [
+    "December is *peak season*,",
+    "so a good room is about *₹2,500*,",
+    "while May to August it's *₹1,900*,",
+    "but then it's either *very hot* or the *boats are off*."
+   ],
+   [
+    "*Save this*,",
+    "it'll help when you go to *Jabalpur*,",
+    "and every month's picture is on *NakshIQ*."
+   ]
+  ]
+ },
+ "title": "A river that runs through marble? | NakshIQ",
+ "caption_lead": "At Bhedaghat, near Jabalpur, the Narmada runs through a gorge of marble cliffs, and boats take you right through it; Dhuandhar Falls drops close by, its spray rising like smoke. December is dry and cool, an easy time for the boat ride. On a hilltop above the river stands the circular Chausath Yogini Temple: 'chausath' means 64, the usual number of yoginis, but this temple has shrines for 81. A good room in Jabalpur is about ₹2,500 a night in December (₹1,900 May to August). Skip the monsoon: boat rides usually stop from mid-June to mid-October.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "peak",
+   "value": 2500
+  },
+  {
+   "category": "hotel-mid",
+   "season": "low",
+   "value": 1900
+  }
+ ],
+ "facts": [
+  "Hook: Bhedaghat 'approximately 20 km from Jabalpur city'; the gorge's 'high marble cliffs' shaped by the Narmada, 'about 8 km'; Dhuandhar named for spray 'that resembles rising steam': https://en.wikipedia.org/wiki/Bhedaghat (fetched 2026-12-09). Other sources give 14 to 30 km; distance NOT spoken (MP Tourism says 25 km, others 14 to 30); reel says only 'near Jabalpur'",
+  "Boat ride between the cliffs: travel guides and reviews (madhya-pradesh-tourism.com/tourism_attraction/bhedaghat-3, Panchvati Ghat boating point); fact pack persona family 'boat ride + falls family-friendly'",
+  "December: reel-data months.12 5=10/10 'Dry, with cool days and nights' (voice: 'सूखा ... दिन रात हल्की ठंड', i.e. cool, not cold). Boat season usually 16 Oct to 15 Jun: https://www.madhya-pradesh-tourism.com/important/Panchvati-Ghat-42 (a private guide site, not MP Tourism)",
+  "Chausath Yogini: 'on a hilltop above the river Narmada'; circular; 'shrines for 81 rather than the usual 64 yoginis': https://en.wikipedia.org/wiki/Chausath_Yogini_Temple,_Jabalpur. Voice says only 'circular yogini temple with goddess figures round its ring' (no number; 'चौंसठ' dropped from the voice). The 'nobody tells you / many turn back' line is cut (the temple is in every guide)",
+  "Skip: boating usually 16 Oct to 15 Jun, closed mid-June to mid-October, dates set by Bhedaghat Nagar Panchayat and 'may change depending on climatic conditions': https://www.madhya-pradesh-tourism.com/important/Panchvati-Ghat-42 (private guide site); Free Press Journal (mid-2024): boating, ropeway, Dhuandhar closed until 15 October: https://www.freepressjournal.in/bhopal/mp-monsoon-related-restrictions-imposed-at-jabalpurs-bhedaghat-tourists-disappointed. Voice says 'आम तौर पर'. Scores stay July and August only (reel-data months.7, .8 2=4/10)",
+  "Costs: destination_costs hotel-mid peak (months 10-3) 2500; low (months 5-8) 1900; crowd_calendar 'May-August is too hot and rainy'",
+  "Card 2 is written by hand (no auto place card): geo nearest_airport 'Jabalpur (Dumna Airport)', nearest_railhead 'Jabalpur Junction'",
+  "PHOTOS dry-run 2026-12-09, all distinct, all >=900 px short side, eyeballed: s1 + cover 'Water canyons of jabalpur.jpg' 3128x4727 (marble gorge); s2 'Dhuandhar Bhedaghat.JPG' 2048x1536; s3 '0010322 Saraswati ghat, Narmada river, Bhedaghat Madhya Pradesh 01.jpg' 4624x3468 (ghat with boats); s4 'Chaunsat Yogini Temple Bheraghat statues.jpg' 1078x1616; s5 'Section of Narmada River near Bhedaghat, Jabalpur.jpg' 5184x3456 (fast water); s6 'Bhedaghat (Marble Rocks) Near Jabalpur.jpg' 4272x2848. Not used: 'Narmada River at Bhedaghat - panoramio.jpg' (watermarked)",
+  "DB ERRORS: why_special 'Chausath Yogini Temple (one of only four in India)' and hidden gem 'One of only four surviving Chausath Yogini temples' are wrong as stated: Wikipedia calls it 'the largest of the circular yogini temples' and other yogini temples survive (Hirapur, Ranipur-Jharial, Mitaoli, Khajuraho at least); hidden gem says 10th century, Wikipedia says early 11th century",
+  "NOT used: boatmen's rhyming commentary (only TripAdvisor reviews and blogs); Sharad Purnima moonlight boats till midnight and 'boating shuts at 7pm' (fact pack, unverified); '100-foot cliffs' (only travel sites); 'ONLY 100-foot marble gorge on the Narmada' (superlative); step count to the temple (sources say 108, 150 or 160); Rani Durgavati trail; boat fares"
+ ],
+ "spoken_numbers": [
+  "पच्चीस सौ (₹2,500 hotel-mid, December)",
+  "उन्नीस सौ (₹1,900 hotel-mid, May to August)"
+ ],
+ "cover": {
+  "style": "A",
+  "image": "photo:Water canyons of Jabalpur|canyons",
+  "hook": "A river that runs|*through marble?*"
+ },
+ "revisions": [
+  "2026-12-09 round 1 fixes (fact-check + reader + coordinator calls): spoken numbers down to 3 (चौंसठ out of the voice); 'what nobody tells you' hype cut, card kicker 'Also here'; skip window is now the sourced mid-June to mid-October; L6 fragment and closer order fixed",
+  "2026-12-09 round 2 fixes (fresh checkers + coordinator calls): 'ठंडा' to 'हल्की ठंड' (cool, as the source says); 64/81 explained on card and caption; L2 rewritten; L4 and L6 no longer open with और; L5 ending fixed"
+ ],
+ "music": "travel-slow-pop-840",
+ "music_start": 0,
+ "scrim_top": 0.85
+}

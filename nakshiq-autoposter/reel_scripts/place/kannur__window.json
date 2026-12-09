@@ -1,0 +1,225 @@
+{
+ "id": "kannur__window",
+ "slug": "kannur",
+ "format": "window",
+ "series": "window",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 8 draft (round 3 after two review rounds)",
+ "vo": {
+  "hi": [
+   "कन्नूर के पास एक मंदिर ऐसा है, जहाँ थेय्यम किसी त्योहार पर नहीं, बल्कि रोज़ होता है।",
+   "थेय्यम उत्तर केरल की वो पूजा है, जिसमें सजे हुए कलाकार को देवता का रूप माना जाता है, और परस्सिनी के मुथप्पन मंदिर में यही पूजा का मुख्य तरीक़ा है।",
+   "यहाँ थेय्यम आम तौर पर तड़के और शाम को होता है, और हर धर्म और जाति के लोगों का स्वागत है, तो दिसंबर की गरम दोपहर छोड़कर सुबह या शाम पहुँचिए।",
+   "यहाँ भक्त मुथप्पन के पास जाकर अपनी बात कहते हैं और आशीर्वाद लेते हैं, पर ये पूजा है, शो नहीं, तो फ़ोटो लेने से पहले वहाँ पूछ लीजिए।",
+   "दिसंबर के आख़िर में कई गाँवों के मंदिरों में भी थेय्यम होते हैं, पर उनकी तारीख़ें वहीं तय होती हैं, तो होमस्टे से पूछिए। कन्नूर में अच्छा कमरा करीब साढ़े उनतीस सौ का है।",
+   "इसे सेव कर लीजिए, ताकि कन्नूर जाएँ तो परस्सिनी का थेय्यम छूटे नहीं।"
+  ]
+ },
+ "en_gloss": [
+  "Near Kannur there is a temple where Theyyam happens not on a festival but every day.",
+  "Theyyam is north Kerala's form of worship in which the costumed performer is held to be the deity, and at the Muthappan temple in Parassini it is the main form of worship.",
+  "Here Theyyam is usually at dawn and in the evening, and people of every religion and caste are welcome, so skip the hot December afternoon and come morning or evening.",
+  "Here devotees go up to Muthappan, tell him their troubles and take his blessing, but it's worship, not a show, so ask before you take photos.",
+  "In late December many village shrines hold Theyyam too, but their dates are set locally, so ask your homestay. A good room in Kannur is about 2,950.",
+  "Save this, so when you go to Kannur you don't miss the Parassini Theyyam."
+ ],
+ "closer_kind": "save",
+ "scenes": [
+  {
+   "bg": "photo:Parassinikadavu Muthappan|parassinikadavu muthappan",
+   "hook": "Where in Kannur<br>do gods <em>dance daily?</em>"
+  },
+  {
+   "kicker": "What is Theyyam?",
+   "lines": [
+    "North Kerala's ritual worship",
+    "The costumed Theyyam is held to embody the deity",
+    "At Parassini: daily, the temple's main form of worship (Kerala Tourism)"
+   ],
+   "bg": "photo:Bappiriyan Theyyam Muchiriyan Kavu Kannur|bappiriyan"
+  },
+  {
+   "kicker": "Go now",
+   "big": "December",
+   "line": "NakshIQ score <em>10/10</em>",
+   "sub": "Parassini Madappura Sree Muthappan temple, Parassinikkadavu, 10 km from Taliparamba. Theyyam usually at dawn and in the evening; open to all religions and castes. Afternoons near 33°C.",
+   "bg": "photo:Muthappan temple Parassinikkadav|parassinikkadav"
+  },
+  {
+   "kicker": "Meeting Muthappan",
+   "lines": [
+    "Devotees speak to the Muthappan Theyyam and are blessed",
+    "Worship, not a show",
+    "Ask before taking photos"
+   ],
+   "bg": "photo:Parassinikadavu temple night|parassinikadavu night"
+  },
+  {
+   "kicker": "Village Theyyams",
+   "lines": [
+    "Season: mid-October to late May (Kerala Tourism)",
+    "Late December: many village shrines hold theirs",
+    "Dates set locally: ask your homestay",
+    "A good room in Kannur, December: <em>₹2,950</em>"
+   ],
+   "bg": "photo:Andaloor thira 2022 Shagil Kannur|andaloor thira"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "*Kannur ke paas* ek mandir aisa hai,",
+    "jahan *Theyyam*",
+    "kisi tyohaar par nahi,",
+    "balki *roz* hota hai."
+   ],
+   [
+    "Theyyam *uttar Kerala ki woh pooja* hai,",
+    "jismein *saje hue kalaakaar* ko",
+    "*devta ka roop* maana jaata hai,",
+    "aur *Parassini ke Muthappan mandir* mein",
+    "yahi pooja ka *mukhya tareeka* hai."
+   ],
+   [
+    "Yahan Theyyam aam taur par",
+    "*tadke aur shaam* ko hota hai,",
+    "aur *har dharm aur jaati* ke logon ka swagat hai,",
+    "to December ki *garam dopahar* chhodkar",
+    "*subah ya shaam* pahunchiye."
+   ],
+   [
+    "Yahan *bhakt Muthappan ke paas* jaakar",
+    "apni baat kehte hain",
+    "aur *aashirvaad* lete hain,",
+    "par ye *pooja hai, show nahi*,",
+    "to *photo lene se pehle* wahan pooch lijiye."
+   ],
+   [
+    "*December ke aakhir* mein",
+    "kai *gaanvon ke mandiron* mein bhi Theyyam hote hain,",
+    "par unki taareekhein *wahin tay* hoti hain,",
+    "to *homestay se* poochhiye.",
+    "Kannur mein achha kamra kareeb *₹2,950* ka hai."
+   ],
+   [
+    "Ise *save* kar lijiye,",
+    "taaki Kannur jaayein to",
+    "*Parassini ka Theyyam* chhoote nahi."
+   ]
+  ],
+  "en": [
+   [
+    "*Near Kannur* there's a temple",
+    "where *Theyyam* happens",
+    "not on a festival",
+    "but *every day*."
+   ],
+   [
+    "Theyyam is *north Kerala's worship*",
+    "in which the *costumed performer*",
+    "is held to *be the deity*,",
+    "and at the *Muthappan temple in Parassini*",
+    "it's the *main form of worship*."
+   ],
+   [
+    "Here Theyyam is usually",
+    "at *dawn and in the evening*,",
+    "and people of *every religion and caste* are welcome,",
+    "so skip the *hot December afternoon*",
+    "and come *morning or evening*."
+   ],
+   [
+    "Here *devotees go up to Muthappan*,",
+    "tell him their troubles",
+    "and take his *blessing*,",
+    "but it's *worship, not a show*,",
+    "so *ask before you take photos*."
+   ],
+   [
+    "In *late December*",
+    "many *village shrines* hold Theyyam too,",
+    "but their dates are *set locally*,",
+    "so *ask your homestay*.",
+    "A good room in Kannur is about *₹2,950*."
+   ],
+   [
+    "*Save this*,",
+    "so when you go to Kannur",
+    "you don't miss the *Parassini Theyyam*."
+   ]
+  ]
+ },
+ "title": "Kannur: the temple where Theyyam happens every day | NakshIQ",
+ "caption_lead": "Theyyam is north Kerala's ritual worship in which the costumed performer is held to embody the deity. At the Parassini Madappura Sree Muthappan temple in Parassinikkadavu, near Kannur, it is performed daily as the temple's main form of worship, unlike the seasonal Theyyams elsewhere (Kerala Tourism), usually at dawn and in the evening, and people of all religions and castes are welcome. Devotees go up to the Muthappan Theyyam, speak to him and are blessed; it is worship, not a show, so ask before taking photos. In late December many village shrines around Kannur also hold their Theyyams, with dates set locally, so ask your homestay. A good room in Kannur is about ₹2,950 a night in December.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "peak",
+   "value": 2950
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Parassinikkadavu Muthappan temple: daily Theyyam, its primary mode of worship, unlike seasonal Theyyam elsewhere; welcomes all religions and castes; 10 km from Taliparamba (L1 hook, L2, L3, card)",
+   "source": "Kerala Tourism https://www.keralatourism.org/destination/parassini-madappura-sree-muthappan-temple-unique/707/ ; Kerala Tourism temples page https://www.keralatourism.org/temples/kannur/parassinikadavu-muthappan",
+   "quote": "'daily Theyyam ritual, performed by members of the Vannan community'; 'Unlike seasonal Theyyam performances elsewhere, this sacred art form is the temple's primary mode of worship'; 'welcomes devotees from all religions and castes'; 'located 10 km from Thaliparamba'",
+   "status": "fetched 2026-12-09 (first page), search snippet (temples page)"
+  },
+  {
+   "claim": "What Theyyam is: worship in which the costumed performer is held to be the deity (L2)",
+   "source": "Kerala Tourism https://www.keralatourism.org/artforms/theyyam-ritual/1/ (fetched): 'When the Theyyam embodies the divine energy and performs its ritualistic dance, it is venerated by people of all castes'; 'not only a worship tradition'; 'For them, God (Daivam) means Theyyam'. Onmanorama 2019 https://www.onmanorama.com/travel/kerala/2019/01/28/parassinikadavu-muthappans-kannurs-deity.html : 'an artist who assumes divinity by representing the God'",
+   "status": "fetched (KT); search snippet (Onmanorama). Voice says 'माना जाता है' (is held to be)"
+  },
+  {
+   "claim": "Devotees go up to the Muthappan Theyyam, speak to him and are blessed (L4)",
+   "source": "Onmanorama 2019 (as above): 'the theyyam ... talks to the devotees, listens to their plight and comforts them'; Tripadvisor reviews ('devotees approach and raise their concerns with Muthappan ... give some advise')",
+   "status": "search snippets. Replaces round 2's 'only performers and the village take part', which does not fit Parassini"
+  },
+  {
+   "claim": "Ask before taking photos (L4)",
+   "source": "sources conflict: Onmanorama 2019 and myoksha say photographing the Theyyam is not allowed; namamitra says generally allowed in outer areas; gokshetra (2026) says no clear official rule, follow signs and ask; GPS Baba advises not to film private moments",
+   "status": "so the voice says only 'ask before you take photos'"
+  },
+  {
+   "claim": "Usually at dawn and in the evening (L3, hedged 'आम तौर पर')",
+   "source": "Wikipedia Muthappan Temple ('performed daily in the early morning and in the evening'); travel guides about 5:30 to 8 am and 6 to 8:30 pm (trawell, lumiereholidays)",
+   "status": "WEAKEST: Kerala Tourism gives no times; no official timetable found. No times voiced; hedged"
+  },
+  {
+   "claim": "Late December: many village shrines hold Theyyam; dates set locally (L4)",
+   "source": "theyyakkalam.in/calendar (third-party, fetched 2026-12-09): about 30 Kannur and Kasaragod shrine festivals overlapping 21 to 31 Dec 2026 (e.g. Kannom Sree Vishnumoorthi Kshethram 23-25 Dec, Kavinisseri Sree Koovaprath Kavu, Cherukunnu 26-30 Dec, Ramanthali Sree Thavuriyat Kshethram 26-30 Dec). Kerala Tourism's own calendar lists only one December 2026 festival and says dates 'should be confirmed with local authorities'",
+   "status": "fetched. Because the official calendar is nearly empty, the reel no longer sends viewers to it; it says ask the homestay"
+  },
+  {
+   "claim": "Season mid-October to late May; visitors welcome to observe, participation generally reserved for performers and community (card, L5)",
+   "source": "Kerala Tourism FAQ https://www.keralatourism.org/faq/can-i-participate-theyyam-rituals-as-part-of-a-cultural-tour",
+   "quote": "'Theyyam season in Kerala typically runs from mid-October to late May.' 'As a visitor, you are warmly welcomed to observe Theyyam rituals' / 'active participation in the rituals is generally reserved for trained performers and local community members'",
+   "status": "fetched; voice keeps the hedge ('आम तौर पर')"
+  },
+  "fact pack kannur months.12 score 5 (=10/10, card only): 'Afternoons stay near 33.3C, so keep long walks for mornings and evenings'",
+  "costs kannur hotel-mid peak (months 11, 12, 1, 2) typical 2950, fact pack fetched 2026-12-09; voiced as 'about', on the practical village line, not the worship line",
+  "voice says 'परस्सिनी' (Kerala Tourism's 'Parassini Madappura'), full name Parassinikkadavu on the card, to keep the paid voice off a tongue-twister",
+  "photos checked 2026-12-09 with the renderer's own commons_photo filters (read-only probe, thumbnails looked at): 'Parassinikadavu Muthappan.jpg' (2000x3008, Muthappan Theyyam with seated devotees), 'Muthappan temple, Parassinikkadav (3).jpg' (the temple on the river), 'Parassinikadavu temple night.jpg' (2252x4000), 'Andaloor thira 2022 by Shagil Kannur 07.jpg' (village Theyyam at night), 'Theyyam at Andaloor kavu interacting with young devotee.jpg'. Five different files",
+  "NOT used: 'all year' (Kerala Tourism says only 'daily'); 'the only year-round daily Theyyam in Kerala' (DB superlative, unsourced); Kerala Tourism online calendar as the plan (one December 2026 entry); 'the performer becomes the deity' (not checked in Kerala Tourism wording; the hook is now a where/daily question); DB '800-year-old', 'toddy and fish', 'annadanam 12:30pm' (not checked); Mambally's 'first cake' (another angle); Muzhappilangad 'Asia's longest' (superlative); eateries (window series)"
+ ],
+ "weakest_claim": "Theyyam 'usually at dawn and in the evening': Kerala Tourism confirms daily Theyyam but gives no times; the times rest on Wikipedia (Muthappan Temple) and travel guides.",
+ "spoken_numbers": [
+  "साढ़े उनतीस सौ (₹2,950 hotel-mid, December peak)"
+ ],
+ "cover": {
+  "style": "A",
+  "image": "photo:Parassinikadavu Muthappan|parassinikadavu muthappan",
+  "hook": "Where in Kannur|*do gods dance daily?*"
+ },
+ "revisions": [
+  "2026-12-09 round 2: rebuilt on the daily Muthappan Theyyam (Kerala Tourism's December calendar has one entry); no longer sends viewers to that calendar; village Theyyams now 'ask your homestay'; price moved off the worship line; participation hedged; 'all year' dropped; 'परस्सिनी' in the voice",
+  "2026-12-09 round 3: L2 says what Theyyam is (Kerala Tourism wording, hedged 'माना जाता है'); L4 now fits Parassini (devotees speak to Muthappan and are blessed; ask before photos) instead of 'only performers take part'; price is its own sentence; Andaloor photo used once; 'what is Theyyam' card added"
+ ],
+ "music": "travel-serene-view-839",
+ "music_start": 0,
+ "scrim_top": 0.85
+}
