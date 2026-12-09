@@ -1,0 +1,189 @@
+{
+ "id": "hyderabad__eat_here",
+ "slug": "hyderabad",
+ "format": "eat_here",
+ "series": "eat_here",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 7 draft",
+ "vo": {
+  "hi": [
+   "हैदराबाद में ईरानी चाय के साथ जो बिस्किट डुबोया जाता है, वो मीठा भी है और हल्का नमकीन भी, और उसका नाम है उस्मानिया।",
+   "इसे चारमीनार के पास सुबह-सुबह लीजिए, जब बाज़ार अभी पूरा जागा भी नहीं होता, और चारमीनार के आसपास भीड़ भी कम होती है।",
+   "और घर के लिए फ्रूट बिस्किट का डिब्बा मोअज़्ज़म जाही मार्केट से लीजिए, जहाँ इन्हें बनाने वाली बेकरी की पहली दुकान है।",
+   "बिरयानी तो साल भर मिलती है, पर हलीम की असली रौनक रमज़ान में होती है, जब पूरे शहर में हज़ारों टेम्पररी स्टॉल लगते हैं, तो दिसंबर में उसकी उम्मीद कम रखिए।",
+   "दिसंबर में मौसम सूखा और सुहाना रहता है, तो पुराना शहर पैदल घूमिए, पर ये पीक सीज़न है, और अच्छा कमरा करीब उनतीस सौ पचास का पड़ता है।",
+   "हैदराबाद में आप सबसे पहले क्या चखेंगे, ईरानी चाय के साथ उस्मानिया बिस्किट, या बिरयानी? कमेंट में बताइए।"
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "photo:Irani chai Osmania biscuit|osmania",
+   "hook": "A biscuit that's<br><em>sweet and salty?</em>"
+  },
+  {
+   "kicker": "Chai at Charminar",
+   "lines": [
+    "<em>Nimrah Cafe & Bakery</em>, since 1993",
+    "Ghansi Bazaar, by Charminar",
+    "Irani chai, Osmania biscuit",
+    "Go early, before the bazaar wakes"
+   ],
+   "bg": "photo:Charminar Hyderabad|charminar"
+  },
+  {
+   "kicker": "To take home",
+   "lines": [
+    "<em>Karachi Bakery</em>, since 1953",
+    "Moazzam Jahi Market: the first shop",
+    "Fruit biscuits"
+   ],
+   "bg": "photo:Karachi Bakery Moazzam Jahi|karachi bakery"
+  },
+  {
+   "kicker": "Haleem's season",
+   "lines": [
+    "<em>Ramzan</em>, when pop-up stalls fill the city",
+    "GI-tagged in 2010",
+    "A few places serve it all year"
+   ],
+   "bg": "photo:Hyderabadi haleem|hyderabadi haleem"
+  },
+  {
+   "kicker": "A good room in Hyderabad, December",
+   "big": "₹2,950",
+   "line": "NakshIQ score <em>10/10</em>",
+   "sub": "About 13 to 28°C and almost no rain. Peak season: book ahead.",
+   "bg": "photo:Golconda Fort Hyderabad|golconda"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "*Hyderabad* mein *Irani chai* ke saath",
+    "jo *biscuit* duboya jaata hai,",
+    "woh *meetha bhi* hai",
+    "aur *halka namkeen bhi*,",
+    "aur uska naam hai *Osmania*."
+   ],
+   [
+    "Ise *Charminar* ke paas",
+    "*subah-subah* lijiye,",
+    "jab *bazaar* abhi poora jaaga bhi nahi hota,",
+    "aur Charminar ke aaspaas",
+    "*bheed bhi kam* hoti hai."
+   ],
+   [
+    "Aur ghar ke liye *fruit biscuit* ka dibba",
+    "*Moazzam Jahi Market* se lijiye,",
+    "jahan inhe banaane waali bakery ki",
+    "*pehli dukaan* hai."
+   ],
+   [
+    "*Biryani* to *saal bhar* milti hai,",
+    "par *haleem* ki asli raunak *Ramzan* mein hoti hai,",
+    "jab poore shehar mein",
+    "*hazaaron temporary stall* lagte hain,",
+    "to *December* mein uski ummeed kam rakhiye."
+   ],
+   [
+    "December mein mausam *sookha aur suhaana* rehta hai,",
+    "to purana shehar *paidal* ghoomiye,",
+    "par ye *peak season* hai,",
+    "aur achha kamra kareeb *₹2,950* ka padta hai."
+   ],
+   [
+    "Hyderabad mein aap *sabse pehle* kya chakhenge,",
+    "*Irani chai* ke saath *Osmania biscuit*,",
+    "ya *biryani*?",
+    "*Comment* mein bataiye."
+   ]
+  ],
+  "en": [
+   [
+    "In *Hyderabad*, the *biscuit*",
+    "people dip in *Irani chai*",
+    "is *sweet*",
+    "and *a little salty* too,",
+    "and it's called *Osmania*."
+   ],
+   [
+    "Have it near *Charminar*",
+    "*early in the morning*,",
+    "before the *bazaar* is fully awake,",
+    "and the crowd around Charminar",
+    "is *thinner* too."
+   ],
+   [
+    "And for home, buy a box of *fruit biscuits*",
+    "in *Moazzam Jahi Market*,",
+    "where the bakery that makes them",
+    "opened its *first shop*."
+   ],
+   [
+    "*Biryani* is there *all year*,",
+    "but *haleem's* real buzz comes in *Ramzan*,",
+    "when across the city",
+    "*thousands of pop-up stalls* appear,",
+    "so in *December*, keep your hopes low."
+   ],
+   [
+    "December is *dry and pleasant*,",
+    "so explore the Old City *on foot*,",
+    "but it's *peak season*,",
+    "and a good room is about *₹2,950*."
+   ],
+   [
+    "What will you taste *first* in Hyderabad:",
+    "*Osmania biscuit* with *Irani chai*,",
+    "or *biryani*?",
+    "Tell us in the *comments*."
+   ]
+  ]
+ },
+ "title": "Hyderabad's sweet and salty chai biscuit | NakshIQ",
+ "caption_lead": "In Hyderabad, the biscuit people dip in Irani chai is the Osmania: sweet and a little salty. Have it early at Nimrah Cafe by Charminar, before the bazaar wakes and the crowds arrive. For home, buy fruit biscuits in Moazzam Jahi Market, at Karachi Bakery's first shop (1953). Biryani is there all year, but haleem's real season is Ramzan, when thousands of pop-up stalls appear; in December, few places make it. December is dry and pleasant, about 13 to 28°C, and it is peak season: a good room is about ₹2,950 a night, so book ahead.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "peak",
+   "value": 2950
+  }
+ ],
+ "facts": [
+  "HOOK, sweet and slightly salty, dipped in Irani chai: Curly Tales quoting chef Ranveer Brar (https://curlytales.com/india/food/did-you-know-hyderabads-osmania-biscuits-have-two-fascinating-origin-stories-chef-ranveer-brar-reveals/): 'a rich, buttery, sweet, and slightly salty biscuit'; Wikipedia 'Osmania biscuit' (https://en.wikipedia.org/wiki/Osmania_biscuit): 'a perfect blend of sweetness and saltiness', 'often paired with the renowned Irani chai'. The name's origin is disputed (the last Nizam's kitchen, a Parsi hotel naming it for him, or Osmania Hospital), so the voice only says it is called Osmania",
+  "Charminar morning: eatery Nimrah Cafe and Bakery, Ghansi Bazaar beside Charminar, est 1993, insider_tip 'Early morning is the move: chai and a biscuit with a near-empty Charminar in front of you before the bazaar wakes'. Opening hour NOT spoken: LBB and blogs say 4 am, Tripadvisor (Aug 2026 reviews) lists 7 am (https://lbb.in/hyderabad/nimrah-cafe-charminar/). Voice says 'early morning' and 'almost empty'",
+  "bakery: Wikipedia 'Karachi Bakery' (https://en.wikipedia.org/wiki/Karachi_Bakery): founded 1953, first outlet in Moazzam Jahi Market, known for fruit biscuits; still the main branch in May 2025 (ThePrint, https://theprint.in/india/owners-of-karachi-bakery-stress-its-hyderabadi-indian-roots-fearing-protests-calls-for-name-change/2619949/). The voice does not name the business or the founder; card and caption name the bakery only. The founder and Partition are left out of card and caption because the name has drawn protests (ThePrint)",
+  "haleem: Wikipedia 'Hyderabadi haleem' (https://en.wikipedia.org/wiki/Hyderabadi_haleem): 'the month of Ramadan is synonymous with Hyderabadi haleem'; about 6,000 eateries sold it in Ramadan 2011, about 70% of them temporary; GI status 2010. EazyDiner (https://www.eazydiner.com/food-trends/6-best-places-in-hyderabad-to-get-haleem-round-the-year): a few restaurants serve it all year (on the card), 'a few thousand stalls' come up in Ramzan. Voice: 'keep your hopes low in December', not 'unavailable'",
+  "weather: Wikipedia Hyderabad climate table (https://en.wikipedia.org/wiki/Hyderabad): December 27.8°C max, 13.1°C min, 5.0 mm, 0.3 rainy days. DB months.12 score 5 = 10/10",
+  "costs hyderabad hotel-mid peak (months 10, 11, 12, 1, 2, 3) typical_inr 2950 = उनतीस सौ पचास",
+  "photo checks 2026-12-09 through guide_reel.commons_photo, thumbnails looked at: 'Irani chai and osmania biscuits.jpg'; 'Charminar, hyderabad (89594).jpg' (daytime); 'Karachi bakery.jpg' (the storefront); 'Hyderabadi Haleem at Sarvi - Meat and wheat cooked together during Ramzan.jpg' (a Ramzan haleem queue); 'Charminar,at night.jpg'. Five different files. REJECTED: 'Cozy Haleem Hyderabad Pakistan.jpg' (wrong Hyderabad); a Charminar 'early morning' photo of a man posing by scaffolding; 'Nalli Nihari- Kolkata.jpg' (wrong city); no Commons photo of paya or of Shah Ghouse",
+  "NOT used: the Shah Ghouse paya and khichdi breakfast (cut in round 2: the only early-morning source is a 2016 blog about Tolichowki; current Shah Ali Banda listings open at 11 am to 12:30 pm, magicpin and Travenix); every price_per_head range and any food price; why_special superlatives (Ramoji 'world's largest', 'tallest monolithic Buddha'); Karachi Bakery 'cheaper than the airport' (unchecked); the Osmania name story (disputed); Ramzan 2027 dates (lunar)"
+ ],
+ "spoken_numbers": [
+  "उनतीस सौ पचास (₹2,950 hotel-mid, December)"
+ ],
+ "cover": {
+  "style": "A",
+  "image": "photo:Irani chai Osmania biscuit|osmania",
+  "hook": "A biscuit that's|*sweet and salty?*"
+ },
+ "revisions": [
+  "2026-12-09 Claude review: line 4 named the founder and implied the bakery's name in the voice (business names stay on cards); rewritten to point at the card",
+  "2026-12-09 review: hook no longer says haleem is unavailable in December (some places serve it all year); reframed to the Ramzan buzz (Wikipedia, EazyDiner)",
+  "2026-12-09 review: line 2 dropped the 'runs out as the day goes on' claim (one 2016 blog); card line 'paya goes first' became 'From early morning'",
+  "2026-12-09 review: line 4 reworded naturally, still without the business or founder name; adds the shop's market and 1953",
+  "2026-12-09 review: breakfast card names Shah Ali Banda (Old City) only, drops Tolichowki and 'since 1989'; scene 2 photo now a street-level Old City shot",
+  "2026-12-09 review: caption drops the founder and Partition line",
+  "2026-12-09 round 2: new hook on the Osmania biscuit, sweet and slightly salty, dipped in Irani chai (Curly Tales, Wikipedia); 'Haleem in December?' hook dropped as generic",
+  "2026-12-09 round 2: Shah Ghouse breakfast line and card cut: no current source for early hours at Shah Ali Banda (listings say 11 am to 12:30 pm)",
+  "2026-12-09 round 2: bakery card loses the founder line; voice drops 1953 and now says the market holds the bakery's first shop",
+  "2026-12-09 round 2: haleem moved to line 4 with 'टेम्पररी स्टॉल' instead of 'अस्थायी दुकानें'; closer reworded to match the new hook",
+  "2026-12-09 review round 3 (Claude): L2 drops the unsourced 'Charminar almost empty'; room-price scene no longer a Ramzan night photo"
+ ],
+ "music": "uplifting-mountains-952",
+ "music_start": 0
+}

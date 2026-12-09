@@ -1,0 +1,183 @@
+{
+ "id": "kutch__window",
+ "slug": "kutch",
+ "format": "window",
+ "series": "window",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 7 draft",
+ "vo": {
+  "hi": [
+   "कच्छ के काला डूंगर पर एक दत्तात्रेय मंदिर है, जहाँ पुजारी रोज़ सियारों को चावल का प्रसाद खिलाते हैं, और ये परंपरा करीब चार सौ साल पुरानी बताई जाती है।",
+   "ये कच्छ की सबसे ऊँची पहाड़ी है, जहाँ से नीचे दूर तक रण दिखता है, और इसका सही वक़्त यही सर्दी है, जब रण सूखा और सफ़ेद रहता है।",
+   "फिर रात धोरडो के रण उत्सव में बिताइए, पर पूर्णिमा के आसपास टेंट जल्दी भर जाते हैं और महँगे पड़ते हैं, क्योंकि तब चाँदनी में नमक चमकता है।",
+   "सफ़ेद रण के लिए परमिट लगता है, जो भिरंडियारा चेकपोस्ट पर मिलता है, और भारतीय नागरिक इसे ऑनलाइन भी ले सकते हैं, पर काला डूंगर के रास्ते में आर्मी चेकपोस्ट है, तो फ़ोटो आईडी साथ रखिए।",
+   "भुज में अच्छा कमरा करीब इकत्तीस सौ का है, और रण पर सुबह-शाम ठंड रहती है, तो गरम कपड़े साथ रखिए।",
+   "इसे सेव कर लीजिए, ताकि कच्छ जाते वक़्त परमिट, टेंट और काला डूंगर, तीनों याद रहें।"
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "photo:Kalo Dungar temple|temple",
+   "hook": "A temple that feeds<br><em>jackals</em> every day?"
+  },
+  {
+   "kicker": "Go now",
+   "big": "December",
+   "line": "NakshIQ score <em>10/10</em>",
+   "sub": "Kalo Dungar, 462 m, Kutch's highest point, about 97 km from Bhuj. The Rann below is dry and white November to February.",
+   "bg": "photo:Kalo Dungar|dungar"
+  },
+  {
+   "kicker": "Nights on the salt",
+   "lines": [
+    "<em>Rann Utsav</em>, Dhordo: 1 Nov 2026 to 7 Mar 2027",
+    "Full moons: 24 December, 22 January, 21 February",
+    "Those nights cost more and fill early",
+    "Book ahead"
+   ],
+   "bg": "photo:Tent city Rann of Kutch|tent"
+  },
+  {
+   "kicker": "Permits and ID",
+   "lines": [
+    "<em>White Rann</em>: permit at Bhirandiyara checkpost, on the road from Bhuj",
+    "Or online, Indian nationals only",
+    "<em>Kalo Dungar</em>: army checkpost, carry photo ID"
+   ],
+   "bg": "photo:Salt flats Kutch|salt"
+  },
+  {
+   "kicker": "A good room in Bhuj, November to February",
+   "big": "₹3,100",
+   "sub": "About 13 to 29°C in December: cold mornings and evenings on the Rann, pack warm layers.",
+   "bg": "photo:Prag Mahal Bhuj|prag"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "*Kutch* ke *Kaala Doongar* par",
+    "ek *Dattatreya mandir* hai,",
+    "jahan pujaari *roz siyaaron* ko",
+    "*chaawal ka prasaad* khilaate hain,",
+    "aur ye parampara kareeb *400 saal* purani bataayi jaati hai."
+   ],
+   [
+    "Ye *Kutch ki sabse oonchi pahaadi* hai,",
+    "jahan se neeche *door tak Rann* dikhta hai,",
+    "aur iska *sahi waqt yahi sardi* hai,",
+    "jab Rann *sookha aur safed* rehta hai."
+   ],
+   [
+    "Phir *raat* Dhordo ke *Rann Utsav* mein bitaaiye,",
+    "par *poornima* ke aaspaas tent",
+    "*jaldi bhar jaate* hain aur *mehange* padte hain,",
+    "kyunki tab *chaandni mein namak chamakta* hai."
+   ],
+   [
+    "*Safed Rann* ke liye *permit* lagta hai,",
+    "jo *Bhirandiyara checkpost* par milta hai,",
+    "aur *Bhaarateey naagrik* ise *online* bhi le sakte hain,",
+    "par *Kaala Doongar* ke raaste mein *army checkpost* hai,",
+    "to *photo ID* saath rakhiye."
+   ],
+   [
+    "Bhuj mein achha kamra kareeb *₹3,100* ka hai,",
+    "aur Rann par *subah-shaam thand* rehti hai,",
+    "to *garam kapde* saath rakhiye."
+   ],
+   [
+    "Ise *save* kar lijiye,",
+    "taaki Kutch jaate waqt *permit, tent*",
+    "aur *Kaala Doongar*, teenon yaad rahein."
+   ]
+  ],
+  "en": [
+   [
+    "On *Kalo Dungar* in *Kutch*,",
+    "there's a *Dattatreya temple*",
+    "where the priests feed *jackals*",
+    "*rice prasad every day*,",
+    "a custom said to be about *400 years* old."
+   ],
+   [
+    "It's *Kutch's highest hill*,",
+    "with the *Rann far below*,",
+    "and *this winter* is the time,",
+    "when the Rann is *dry and white*."
+   ],
+   [
+    "Then spend the *night* at Dhordo's *Rann Utsav*,",
+    "but tents around the *full moon*",
+    "*fill fast* and *cost more*,",
+    "because that's when the *salt glows in the moonlight*."
+   ],
+   [
+    "The *White Rann* needs a *permit*,",
+    "issued at the *Bhirandiyara checkpost*,",
+    "and *Indian citizens* can also get it *online*,",
+    "but the road to *Kalo Dungar* has an *army checkpost*,",
+    "so carry *photo ID*."
+   ],
+   [
+    "A good room in Bhuj is about *₹3,100*.",
+    "On the Rann, *mornings and evenings are cold*,",
+    "so pack *warm clothes*."
+   ],
+   [
+    "*Save this*,",
+    "so when you go to Kutch you remember",
+    "the *permit, the tent* and *Kalo Dungar*."
+   ]
+  ]
+ },
+ "title": "A Kutch temple that feeds jackals every day | NakshIQ",
+ "caption_lead": "On Kalo Dungar, Kutch's highest point (462 m, about 97 km from Bhuj), priests at the Dattatreya temple feed jackals rice prasad every day, a custom said to be about 400 years old; most accounts put it after the evening aarti. From the hill the Rann spreads below, and it is dry and white from November to February. Spend a night at the Rann Utsav in Dhordo (1 November 2026 to 7 March 2027, per the tent city operator): tents around the full moons (24 December, 22 January, 21 February) cost more and fill early. The White Rann needs a permit, issued at the Bhirandiyara checkpost or online for Indian nationals; carry photo ID for the army checkpost on the Kalo Dungar road. A good room in Bhuj is about ₹3,100 a night; pack warm layers for cold mornings and evenings.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "peak",
+   "value": 3100
+  }
+ ],
+ "facts": [
+  "HOOK, jackals fed daily: Wikipedia 'Kalo Dungar' (https://en.wikipedia.org/wiki/Kalo_Dungar): '400-year-old Dattatreya temple'; 'for the last four centuries, the priest at the temple has prepared a batch of prasad, cooked rice' that is 'fed to the jackals after the evening aarti'. Travel Kutch (https://www.travelkutch.org/destinations/kalo-dungar/) says every evening around sunset; some TripAdvisor and Tripoto visitors report a noon feeding, so no time is voiced, and the caption says 'most accounts' put it after evening aarti. One Tripoto writer saw a single jackal, so the voice promises the custom, not a sighting. '400 years' voiced as 'बताई जाती है' (said to be). No Commons photo of the Kalo Dungar jackals or the feeding exists (searched 'Kala Dungar jackal', 'Jackal Kutch')",
+  "highest point, view: Wikipedia 'Kalo Dungar': 'highest point in Kutch ... at 462 m', 97 km from Bhuj, 25 km from Khavda; photo caption 'Panoramic view of the Great Rann of Kutch from Kalo dungar'; an army post at the very top is military-only (not mentioned in the voice). The superlative is the source's own",
+  "window: DB crowd_calendar peak_months 11, 12, 1, 2; months.12 score 5 = 10/10 'Dry and mild'. NASA Earth Observatory (https://science.nasa.gov/earth/earth-observatory/rann-of-kutch-india-85883/): salt flats 'become snow white when the summer monsoon flood waters dry up'",
+  "Rann Utsav dates: operator press release, Evoke Experiences, the Tent City operator, via Punekar News 30 Oct 2026 (https://www.punekarnews.in/rann-utsav-2026-27-to-begin-november-1-evoke-experiences-announces-upgraded-stays-and-new-visitor-experiences/): 1 November 2026 to 7 March 2027. No gujarattourism.com page found. Not voiced; card and caption give the dates and credit the operator",
+  "full moon: timeanddate.com (https://www.timeanddate.com/moon/phases/india/new-delhi?year=2026 and ?year=2027): 24 Dec 2026 06:58 IST, 22 Jan 2027 17:47 IST, 21 Feb 2027 04:53 IST. Card now gives these exact dates (was '23 December' and '20 February', the nights before the dawn full moons). The reel posts around 13 Dec, before the first one. Wego (https://blog.wego.com/rann-utsav/): 'Under a full moon the salt flats glow, and the Tent City prices these nights higher'; rannutsavtentcity.in: full-moon nights 'typically sell out three to six weeks ahead'",
+  "permit: DeshGujarat 16 Nov 2018 (https://deshgujarat.com/2018/11/16/online-permit-system-for-visit-to-white-rann-of-kutch-launched-by-collector-with-dedicated-website/): White Rann permit online, or 'A check post to obtain manual permit has been set up at Bhirandiara village'. Online service for Indian nationals (2026 guides: rannutsavtickets.in, bookyourtravelpartner.com). Kalo Dungar: guides disagree on whether it needs the same permit, a separate one or none (rannutsavstays.com says none; rannutsavtickets.in says the same permit is checked again), but all agree on an army checkpoint and photo ID (travelkutch.org: 'carry a valid ID Proof (Aadhar/Voter ID) as there is an Army Checkpoint'). So the voice says permit for the White Rann and photo ID for Kalo Dungar. No fee spoken or carded",
+  "weather: Wikipedia 'Bhuj' climate table 1991-2020 (https://en.wikipedia.org/wiki/Bhuj): December 29.1°C max, 12.8°C min. The April heat line was cut in round 2 so the reel keeps one window, November to February (DB peak_months)",
+  "costs kutch hotel-mid peak (months 11, 12, 1, 2) typical_inr 3100 = इकत्तीस सौ",
+  "photo checks 2026-12-09 through guide_reel.commons_photo, thumbnails looked at: 'Temple of Guru Dattatrey, Kaladungar, Kachchh - panoramio.jpg' (the temple on the hill, Nov); 'Rann of Kutch from Kala Dungar.jpg' (the view down to the Rann); 'White desert- tentcity.JPG'; 'White salt desert at Rann of Kutch.jpg' (salt flat beside a dirt road, under the permit line); 'PragMahal-Bhuj-Gujarat-JM18.jpg'. Five different files. No Commons photo of the Kalo Dungar jackals exists; a golden jackal from Velavadar was rejected because it would pass for Kalo Dungar",
+  "NOT used: the monsoon-flood hook (repeats the posted rann-of-kutch__sos reel); Nirona 'only village on Earth' and 'last living rogan painters in the world' (superlatives); the Dattatreya and Lakkh Guru legends (two versions); the feeding hour; permit fees; tent prices; '400+ tents' and 'dismantled every year' (blogs only); the White Rann midnight full-moon hours (blogs only)"
+ ],
+ "spoken_numbers": [
+  "चार सौ (about 400 years, the jackal custom)",
+  "इकत्तीस सौ (₹3,100 hotel-mid, November to February)"
+ ],
+ "cover": {
+  "style": "C",
+  "top": "photo:Kalo Dungar temple|temple",
+  "top_label": "KALO DUNGAR",
+  "bottom": "photo:Kalo Dungar|dungar",
+  "bottom_label": "THE RANN BELOW",
+  "hook": "A temple that feeds|*jackals every day?*"
+ },
+ "revisions": [
+  "2026-12-09 review: new hook (Kalo Dungar temple feeds jackals daily, Wikipedia) replaces the monsoon-flood hook, which repeated the posted rann-of-kutch__sos reel",
+  "2026-12-09 review: 'खिड़की' (a translated 'window') replaced by 'सही वक़्त'; line 5 now reads 'pack warm clothes, and go before April, because then the heat gets fierce'",
+  "2026-12-09 review: full-moon dates corrected to the timeanddate IST dates (24 Dec, 22 Jan, 21 Feb)",
+  "2026-12-09 review: Rann Utsav dates credited to the operator's 30 Oct 2026 press release; no Gujarat Tourism page found",
+  "2026-12-09 review: permit line softened to advice; says the Bhirandiyara checkpost issues permits on the spot (DeshGujarat 2018)",
+  "2026-12-09 round 2: permit line: White Rann permit at Bhirandiyara or online for Indian citizens; Kalo Dungar has an army checkpost, carry photo ID (travelkutch.org); card and caption match",
+  "2026-12-09 round 2: line 5 split into two short sentences; April heat clause cut so the window stays November to February",
+  "2026-12-09 review round 3 (Claude): L3 grammar (टेंट जल्दी भर जाते हैं); L5 joined into one sentence"
+ ],
+ "music": "uplifting-reaching-out-187",
+ "music_start": 0
+}

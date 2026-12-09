@@ -1,0 +1,182 @@
+{
+ "id": "thekkady__swap",
+ "slug": "thekkady",
+ "format": "swap",
+ "series": "swap",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 7 draft",
+ "vo": {
+  "hi": [
+   "थेक्कडी के जंगल में एक ट्रेक के गाइड कभी यहीं चोरी-छिपे शिकार करते थे और अब इसकी रखवाली करते हैं, ये केरल टूरिज़्म ख़ुद बताता है, पर ज़्यादातर लोग झील की बोट सफ़ारी की लाइन में ही लगे रहते हैं।",
+   "बोट के टिकट अक्सर पहले ही बिक जाते हैं, और बिना ऑनलाइन बुकिंग के आपको घंटों पहले झील पर पहुँचना पड़ता है, फिर भी जंगल आप नाव से ही देखते हैं।",
+   "जबकि पेरियार टाइगर ट्रेल पर आप जंगल के अंदर पैदल चलते हैं, रात टेंट में बिताते हैं, और साथ में वन विभाग की टीम चलती है।",
+   "पूरे प्रोग्राम में रूट के हिसाब से बीस से पैंतीस किलोमीटर तक चलना होता है, और ग्रुप छोटा रहता है, तो जगह भी कम मिलती है।",
+   "बस इसका ख़र्च बोट से कहीं ज़्यादा है, बुकिंग वन विभाग से पहले करनी पड़ती है, और ये सिर्फ़ फ़िट लोगों के लिए है, बच्चों के साथ हों तो बोट ही ठीक है।",
+   "इसे सेव कर लीजिए, अगली बार पेरियार का प्लान बनाएँ तो काम आएगा।"
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "photo:stream bed trekking in Periyar|stream trekking periyar",
+   "hook": "Periyar's Tiger Trail guides<br>were once <em>poachers</em>"
+  },
+  {
+   "bg": "photo:Periyar National Park boat|periyar national park boat",
+   "kicker": "The boat safari",
+   "lines": [
+    "Tickets often sold out in advance",
+    "No online booking? Reach the lake hours early",
+    "You see the forest from the deck"
+   ]
+  },
+  {
+   "bg": "photo:Periyar trek base|trek base periyar",
+   "kicker": "The swap",
+   "big": "Periyar Tiger Trail",
+   "lines": [
+    "On foot, inside the reserve",
+    "1 night/2 days or 2 nights/3 days",
+    "Nights in forest tents",
+    "Forest staff along"
+   ]
+  },
+  {
+   "bg": "photo:Periyar Tiger Reserve|periyar tiger reserve",
+   "kicker": "Not a stroll",
+   "big": "20 to 35 km",
+   "sub": "Across the whole programme, depending on the route. At most 6 per group, twice a week."
+  },
+  {
+   "bg": "photo:Elephants in the Periyar|elephants periyar",
+   "kicker": "The honest catch",
+   "lines": [
+    "Costs far more than the boat",
+    "Book ahead with the forest department (Periyar Tiger Reserve office)",
+    "Ages 15 to 65, medically fit",
+    "With kids? Take the boat"
+   ]
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "*Thekkady* ke jungle mein ek trek ke *guide*",
+    "kabhi yahin *chori-chhipe shikaar* karte the",
+    "aur ab iski *rakhwaali* karte hain,",
+    "ye *Kerala Tourism* khud batata hai,",
+    "par zyaadatar log jheel ki *boat safari* ki line mein hi lage rehte hain."
+   ],
+   [
+    "Boat ke *ticket* aksar *pehle hi bik* jaate hain,",
+    "aur bina *online booking* ke",
+    "aapko *ghanton pehle* jheel par pahunchna padta hai,",
+    "phir bhi jungle aap *naav se hi* dekhte hain."
+   ],
+   [
+    "Jabki *Periyar Tiger Trail* par",
+    "aap jungle ke andar *paidal* chalte hain,",
+    "raat *tent* mein bitaate hain,",
+    "aur saath mein *van vibhaag ki team* chalti hai."
+   ],
+   [
+    "Poore programme mein route ke hisaab se",
+    "*20 se 35 km* tak chalna hota hai,",
+    "aur group *chhota* rehta hai,",
+    "to *jagahein bhi kam* milti hain."
+   ],
+   [
+    "Bas iska *kharch boat se kahin zyaada* hai,",
+    "booking *van vibhaag se pehle* karni padti hai,",
+    "aur ye sirf *fit logon* ke liye hai,",
+    "*bachchon* ke saath hon to *boat hi* theek hai."
+   ],
+   [
+    "Ise *save* kar lijiye,",
+    "agli baar *Periyar* ka plan banayein",
+    "to kaam aayega."
+   ]
+  ],
+  "en": [
+   [
+    "In *Thekkady's* forest, the *guides* on one trek",
+    "once *poached* right here",
+    "and now *protect* it,",
+    "*Kerala Tourism* says so itself,",
+    "yet most people just queue for the *lake boat safari*."
+   ],
+   [
+    "Boat *tickets* are often *sold out in advance*,",
+    "and without *online booking*",
+    "you have to reach the lake *hours early*,",
+    "and even then you see the forest *from the boat*."
+   ],
+   [
+    "On the *Periyar Tiger Trail*, though,",
+    "you walk *inside the forest*,",
+    "spend the night in a *tent*,",
+    "and a *forest department team* walks with you."
+   ],
+   [
+    "Across the whole programme, depending on the route,",
+    "you walk *20 to 35 km*,",
+    "and groups are *small*,",
+    "so *places are few*."
+   ],
+   [
+    "Just know it *costs far more* than the boat,",
+    "you *book ahead with the forest department*,",
+    "and it's only for the *fit*:",
+    "with *kids*, the *boat* is the right pick."
+   ],
+   [
+    "*Save this*",
+    "for the next time you plan *Periyar*",
+    "and it'll come in handy."
+   ]
+  ]
+ },
+ "title": "Periyar's Tiger Trail guides were once poachers | NakshIQ",
+ "caption_lead": "Most Thekkady visitors queue for the Periyar lake boat safari, where tickets are often sold out in advance and walk-ins are told to reach the lake hours early. The swap: the Periyar Tiger Trail, whose guides, Kerala Tourism says, are locals who were once poachers and now protect the same forest. It runs one night/two days or two nights/three days on foot inside the reserve, 20 to 35 km across the programme depending on the route, with nights in forest tents and forest staff along; groups are at most six and it runs twice a week. The catch: it costs far more than the boat, is booked ahead through the Periyar Tiger Reserve office (forest department), and is for medically fit people aged 15 to 65; with kids, take the boat.",
+ "cost_basis": [],
+ "facts": [
+  "HOOK, ex-poacher guides (now scoped to the Tiger Trail, review 2026-12-09): Kerala Tourism Tiger Trail page 'Guides are locals who were once poachers' (https://www.keralatourism.org/periyar/tiger-trail-periyar.php); Kerala Tourism (Munnar section) 'your guides would be ex-poachers' (https://www.keralatourism.org/munnar/tiger-trail-periyar-reserve.php); Wikivoyage Thekkady 'conducted by a team of poachers who turned protectors of the forests' (https://en.wikivoyage.org/wiki/Thekkady); thekkady.org 'led by former poachers turned protectors' (https://thekkady.org/periyar-tiger-trail/). Fact pack trek 'Periyar Tiger Trail (Jungle Patrol)' agrees",
+  "Boat queue: Maverickbird guide 'tickets are nearly always sold out in advance'; 'One has to be at the lakeside at least two hours before the scheduled departure time' without online booking; 'Book online on the official Periyar Tiger Reserve website' (https://maverickbird.com/india/south/kerala/periyar-wildlife-sanctuary-a-comprehensive-guide/); TripAdvisor reviews of a 2.5-hour ticket queue (https://www.tripadvisor.in/Attraction_Review-g297636-d1948481-Reviews-Periyar_Lake-Thekkady_Idukki_District_Kerala.html); DB kids family_verdict 'Book boat trips in advance during peak season ... slots fill quickly'",
+  "Trail format: Kerala Tourism 'two days and one night or three days and two nights', 'You can go only in groups'; thekkady.org 'Overnight stay(s) in forest tents with basic facilities', 'forest guards and expert trackers'; Wikivoyage 'up to 5 visitors, 5 guides and 2 forest officials'",
+  "WEAKEST CLAIM, 'costs far more than the boat': no official fare page loaded from AU; Outlook Traveller gives ₹5,000 (1N/2D) and ₹7,000 (2N/3D) per person (https://site.outlookindia.com/traveller/ot-getaway-guides/periyar-tiger-reserve/), third-party sites ₹6,000 to ₹9,000; Wikivoyage gives the boat at ₹150 (https://en.wikivoyage.org/wiki/Thekkady, likely out of date). Every source puts the trail at many times the boat, so the voice says 'far more' and no ₹ figure is shown (none is in the ledger)",
+  "Distance, group, booking (round 2): Kerala Tourism ecotourism page 'traverses a distance of 20 to 35 km'; 1N/2D or 2N/3D; 'A group may include a maximum of six persons'; runs 'twice in a week'; 'prior booking is needed'; contact 'Assistant Field Director, Periyar Tiger Reserve, Thekkady' (https://www.keralatourism.org/ecotourism/trekking-programs/periyar-programme/30). The voice now says 'across the whole programme, depending on the route'. Age and fitness: Outlook Traveller 'only the medically fit and those in the age group of 15-65' (https://site.outlookindia.com/traveller/ot-getaway-guides/periyar-tiger-reserve/); the voice says 'only for the fit' and the card gives 15 to 65. Booking: the reviewer said the PTR site does not list the trail; a page periyartigerreserve.org/program/periyar-tiger-trail-1-night exists in search results but renders only by script, so I could not confirm it lists bookings. The voice and card now say 'with the forest department (Periyar Tiger Reserve office)', which matches Kerala Tourism's contact",
+  "SWAP NOTE: the DB has no trap_swaps for Thekkady either way, so this is a swap of activity inside the same place (boat for trail), not of destination, the way Ooty->Kotagiri was. Flag it to the founder if the series must swap places",
+  "NOT used: group size number (Wikivoyage 5 visitors, thekkady.org max 6, DB trek 'Limited to 5 trekkers': disagree); any trail or boat ₹ figure (third-party sites give ₹6,000 and ₹7,500; not in the ledger); 'December draws animals to the water' (Maverickbird says March to May is best for sightings, another guide says December to April: disagree); the fact pack's 'Jungle Patrol: 24 seats vs 1,200 boat seats', '₹1,800', 'tiger sightings 8 percent', 'not on the KTDC portal' (unverified); Tribal Heritage Museum '95 percent of visitors bypass it' (unverified); Mangaladevi temple (open one day a year, April-May); room prices (not this series' point); restaurant names and food prices",
+  "PICTURE NOTE (Commons API dry run 2026-12-09, thumbnails eyeballed): s1 'India - Kerala - 042 - stream bed trekking in Periyar' (forest stream, under the hook, so the poacher line no longer sits on boats); s2 'Periyar National Park boat.JPG' (safari boats); s3 'India - Kerala - 038 - Periyar - our lunch and trek base' (forest camp); s4 'Periyar Tiger Reserve (11876043274).jpg' (elephant on the bank); s5 'Elephants in the Periyar (52049396150).jpg'. Commons has no photo titled Tiger Trail or of its guides (queries 'Periyar Tiger Trail', 'Periyar trekking guide', 'Periyar border hiking' return nothing), so no scene claims to show a guide",
+  "DB note: DB trek row 'Periyar Tiger Trail (Jungle Patrol)' has min_age 16, 'Limited to 5 trekkers per group'; the official 15 to 65 and thekkady.org's max 6 differ. Not a clear error, worth a look"
+ ],
+ "spoken_numbers": [
+  "बीस (20 km)",
+  "पैंतीस (35 km)"
+ ],
+ "cover": {
+  "style": "C",
+  "top": "photo:Periyar National Park boat|periyar national park boat",
+  "top_label": "THE BOAT QUEUE",
+  "bottom": "photo:stream bed trekking in Periyar|stream trekking periyar",
+  "bottom_label": "THE TIGER TRAIL",
+  "hook": "Skip the boat queue:|*walk with ex-poachers*"
+ },
+ "revisions": [
+  "2026-12-09 review fix: hook, title and card scoped to the Tiger Trail guides, not 'your Periyar guide' (Kerala Tourism: Tiger Trail guides 'are locals who were once poachers')",
+  "2026-12-09 review fix: शिकारी / शिकार replaced by चोरी-छिपे शिकार so the Hindi says poaching, matching the cards",
+  "2026-12-09 review fix: L4 no longer repeats the poacher fact; it now gives the trail's 20 to 35 km length (Kerala Tourism, Outlook Traveller)",
+  "2026-12-09 review fix: L5 now states the trail's real catch: costs far more than the boat, book ahead, fit adults only (card: ages 15 to 65, medically fit)",
+  "2026-12-09 review fix: scene 1 photo swapped from boats to a Periyar forest stream so the poacher line does not sit on boats; Commons has no photo of the trail's guides",
+  "2026-12-09 round 2: L1 attributes the ex-poacher guides to Kerala Tourism ('केरल टूरिज़्म के मुताबिक')",
+  "2026-12-09 round 2: L4 rewritten: 20 to 35 km is across the whole programme, depending on route, and small groups mean few places (Kerala Tourism: max six, twice a week); no longer repeats L2",
+  "2026-12-09 round 2: L5: booking 'with the forest department' (was 'on the Periyar Tiger Reserve site'); 'only for the fit' to match the official 15 to 65 on the card; no तो...तो and no tacked-on 'online in advance'",
+  "2026-12-09 review round 3 (Claude): L1 leads with the ex-poacher guides; L4 'जगह भी कम मिलती है'"
+ ],
+ "music": "edm-471",
+ "music_start": 0,
+ "scrim_top": 0.8
+}

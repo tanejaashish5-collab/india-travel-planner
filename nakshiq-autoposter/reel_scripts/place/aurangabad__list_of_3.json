@@ -1,0 +1,193 @@
+{
+ "id": "aurangabad__list_of_3",
+ "slug": "aurangabad",
+ "format": "list_of_3",
+ "series": "list_of_3",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 7 draft",
+ "vo": {
+  "hi": [
+   "छत्रपति संभाजीनगर, यानी औरंगाबाद में तीन सौ साल से भी पुरानी एक चक्की है, जिसे ज़मीन के नीचे से आता पानी घुमाता था। अजंता एलोरा के साथ यहाँ ये तीन जगहें भी देखिए।",
+   "पहली, यही पनचक्की, सूफ़ी संत बाबा शाह मुसाफ़िर की दरगाह में, जहाँ ऊँचाई से गिरता पानी चक्की के पत्थर घुमाता था, और उनसे यहाँ आने वालों के लिए अनाज पीसा जाता था।",
+   "दूसरी, बीबी के मक़बरे के पास की पहाड़ी पर बौद्ध गुफाएँ, जहाँ चट्टान में बुद्ध की मूर्तियाँ कटी हैं, और भीड़ एलोरा से कहीं कम रहती है।",
+   "और तीसरी, एलोरा के रास्ते में दौलताबाद का क़िला, जहाँ ऊपर जाने के लिए चट्टान में कटी एक अँधेरी सुरंग पार करनी पड़ती है, तो टॉर्च साथ रखिए।",
+   "दिसंबर में बारिश ना के बराबर है, बस अजंता सोमवार और एलोरा मंगलवार को बंद रहते हैं, तो उन दिनों ये जगहें देख लीजिए।",
+   "उस दोस्त को टैग कीजिए जो औरंगाबाद को बस एलोरा का स्टेशन समझता है।"
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "photo:Panchakki|panchakki fountain",
+   "hook": "A <em>300-year-old</em> mill<br>run by underground water"
+  },
+  {
+   "kicker": "1 · Water mill",
+   "lines": [
+    "<em>Panchakki</em>",
+    "In the dargah of Sufi saint Baba Shah Musafir",
+    "Built about 1695",
+    "Fed by an underground channel from several km away"
+   ],
+   "bg": "photo:Panchakki Aurangabad water|panchakki water"
+  },
+  {
+   "kicker": "2 · Rock-cut caves",
+   "lines": [
+    "<em>Aurangabad Caves</em>",
+    "12 Buddhist caves, not part of Ellora",
+    "A short ride from Bibi Ka Maqbara",
+    "Far fewer visitors than Ellora"
+   ],
+   "bg": "photo:Aurangabad Buddhist Caves Buddha|medidating"
+  },
+  {
+   "kicker": "3 · On the Ellora road",
+   "lines": [
+    "<em>Daulatabad Fort</em>",
+    "Midway between the city and Ellora",
+    "A dark rock-cut gallery on the way up",
+    "Carry a torch"
+   ],
+   "bg": "photo:Daulatabad Fort|daulatabad fort"
+  },
+  {
+   "kicker": "Go in",
+   "big": "December",
+   "line": "NakshIQ score <em>10/10</em>",
+   "sub": "Almost no rain and cool nights. Ajanta shuts on Mondays and Ellora on Tuesdays: see these three on those days.",
+   "bg": "photo:Ellora|ellora front"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "*Chhatrapati Sambhajinagar*, yaani Aurangabad mein",
+    "*300 saal* se bhi purani ek *chakki* hai,",
+    "jise *zameen ke neeche* se aata paani ghumaata tha.",
+    "Ajanta Ellora ke saath",
+    "yahan ye *teen jagah* bhi dekhiye."
+   ],
+   [
+    "Pehli, yahi *Panchakki*,",
+    "Sufi sant *Baba Shah Musafir* ki dargah mein,",
+    "jahan oonchaai se girta paani",
+    "chakki ke *patthar* ghumaata tha,",
+    "aur unse yahan aane waalon ke liye *anaaj* peesa jaata tha."
+   ],
+   [
+    "Doosri, *Bibi ke Maqbare* ke paas ki pahadi par",
+    "*Bauddh gufaayein*,",
+    "jahan chattaan mein *Buddh ki moortiyan* kati hain,",
+    "aur *bheed* Ellora se kahin kam rehti hai."
+   ],
+   [
+    "Aur teesri, Ellora ke raaste mein",
+    "*Daulatabad ka qila*,",
+    "jahan upar jaane ke liye chattaan mein kati",
+    "ek *andheri surang* paar karni padti hai,",
+    "to *torch* saath rakhiye."
+   ],
+   [
+    "*December* mein *baarish na ke baraabar* hai,",
+    "bas *Ajanta Somvaar*",
+    "aur *Ellora Mangalvaar* ko band rehte hain,",
+    "to un dinon ye jagah dekh lijiye."
+   ],
+   [
+    "Us dost ko *tag* kijiye",
+    "jo Aurangabad ko bas",
+    "*Ellora ka station* samajhta hai."
+   ]
+  ],
+  "en": [
+   [
+    "*Chhatrapati Sambhajinagar*, or Aurangabad,",
+    "has a *mill over 300 years old*,",
+    "turned by water that came *underground*.",
+    "Along with Ajanta and Ellora,",
+    "see these *three places* too."
+   ],
+   [
+    "One: this *Panchakki*,",
+    "in the dargah of Sufi saint *Baba Shah Musafir*,",
+    "where water falling from a height",
+    "turned the *millstones*",
+    "that ground *grain* for visitors."
+   ],
+   [
+    "Two: on the hill near *Bibi Ka Maqbara*,",
+    "the *Buddhist caves*,",
+    "with *Buddha figures* cut into the rock,",
+    "and *far smaller crowds* than Ellora."
+   ],
+   [
+    "And three: on the road to Ellora,",
+    "*Daulatabad Fort*,",
+    "where the way up takes you through",
+    "a *dark tunnel* cut in the rock,",
+    "so carry a *torch*."
+   ],
+   [
+    "In *December* there's *almost no rain*,",
+    "just remember *Ajanta* shuts on *Mondays*",
+    "and *Ellora* on *Tuesdays*,",
+    "so see these places on those days."
+   ],
+   [
+    "*Tag* the friend",
+    "who thinks Aurangabad is just",
+    "the *station for Ellora*."
+   ]
+  ]
+ },
+ "title": "A 300-year-old mill run by underground water: 3 Aurangabad stops | NakshIQ",
+ "caption_lead": "Chhatrapati Sambhajinagar, or Aurangabad, has a water mill more than 300 years old. Three places to add to Ajanta and Ellora: Panchakki, in the dargah of Sufi saint Baba Shah Musafir, built about 1695 and fed by an underground channel from several kilometres away, which turned millstones that ground grain for visitors; the Aurangabad Caves, 12 Buddhist rock-cut caves a short ride from Bibi Ka Maqbara, separate from Ellora and far quieter; and Daulatabad Fort, midway on the road to Ellora, where the way up runs through a dark gallery cut in the rock, with an entrance meant to confuse attackers, so carry a torch. December is almost rain-free with cool nights. Ajanta is shut on Mondays and Ellora on Tuesdays, so keep these three for those days.",
+ "cost_basis": [],
+ "facts": [
+  "HOOK Panchakki, web check 2026-12-09: Wikipedia Panchakki (en.wikipedia.org/wiki/Panchakki): the complex was 'erected by Turktaz Khan ... in about 1695 A. D.'; the mill was 'supplied by an underground conduit originating from a well above the junction of the Harsul River', 'roughly 8 km away'; water falls into the cistern 'from a sufficient height to generate the necessary power to drive the mill'; it turned 'the large grinding stones of the flour mill' to 'grind grain for the pilgrims and disciples of saints' and the garrison's troops; Wikipedia says 'formerly used', so the voice uses the past tense. 1695 to 2026 = 331 years: 'तीन सौ साल से पुरानी'. Distance carded as 'several km' and not voiced, because the DB gem says 6 km and Wikipedia about 8 km. 'यहाँ आने वाले' for Wikipedia's 'pilgrims and disciples'",
+  "gem Panchakki why_go 'within the Naqshbandi Sufi dargah of Baba Shah Musafir'. The DB's why_unknown ('circuits stop at Bibi-Ka-Maqbara and head straight to Ellora') is unsourced, so the voice no longer says most people skip these; line 1 now says only that they belong on your list",
+  "Aurangabad Caves: Wikipedia Aurangabad Caves (en.wikipedia.org/wiki/Aurangabad_Caves): 'twelve rock-cut Buddhist shrines', cut in the 6th and 7th century, 'smaller, more decrepit, and less visited than Ellora and Ajanta', goddess figures including a 'dancing goddess' and Matrikas, ASI protected. Location: ixigo.com/aurangabad-caves-aurangabad-india-ne-1282107 'nearly 2 km behind Bibi-ka-Maqbara' on the hill (trawell.in says 3 km); voice 'थोड़ी दूर', card 'a short ride'. Gem why_unknown: 'routinely confused with Ellora's Buddhist caves ... a separate ... complex'",
+  "Daulatabad Fort (replaces Soneri Mahal): Wikipedia Daulatabad Fort (en.wikipedia.org/wiki/Daulatabad_Fort): about 16 km northwest of Aurangabad, 'midway to the Ellora Caves', on the Aurangabad to Ellora road; a 'long gallery, excavated in the rock' with, midway, a 'cave entrance meant to confuse the enemies'; open to the public, ASI ticketed. traveliac.com/india/maharashtra/aurangabad/daulatabad-fort and singhavistours.com blog: the andheri passage is pitch dark, carry a torch or phone light, and you pass through it to reach the summit; most sources (traveliac, fabhotels, trawel) list it open every day, about 9 am to 6 pm. Darkness and torch, re-checked 2026-12-10 on traveliac.com/india/maharashtra/aurangabad/daulatabad-fort: 'a pitch-dark, bat-inhabited tunnel (andheri)', 'has no artificial lighting installed by the ASI', 'a working torch or phone light is necessary inside the tunnel section'",
+  "Open on Ajanta's and Ellora's closed days: Panchakki daily 7 am to 9 pm (DB gem); Aurangabad Caves 'All days of the week 9:00 AM - 5:00 PM' (ixigo, chalbanjare); Daulatabad open every day (above). So line 5's advice holds for all three",
+  "December: reel-data months.12 score 5 = 10/10 'About 9 mm of rain falls at Chikalthana in December, and nights drop to about 12 degrees under highs near 29'; fact pack months.12 skip_reason 'Nights fall to about 12 degrees'. Card and caption now say 'cool nights' with no figure (the reviewer's sources give 12.7 to 16.2°C)",
+  "Ajanta Monday, Ellora Tuesday: fact pack crowd_calendar note 'Ajanta closed Mondays, Ellora closed Tuesdays'. Web check 2026-12-09: nomira.in/blog/ajanta-ellora-caves-guide (checked 4 Oct 2026, citing ASI: Ajanta closed Monday, Ellora closed Tuesday), hiddenroutes.in Ajanta and Ellora guide 2026, Tripadvisor first-timer's guide thread. Not read on asi.nic.gov.in itself (no ASI page in results)",
+  "NOT used: the Panchakki 'still functions during monsoon' (DB gem; Wikipedia says 'formerly used', unconfirmed); entry fees and timings (sources disagree: ₹10/₹25, 8 or 9 am); Aurangabad Caves 'predating most Ellora Buddhist work' and 'Cave 7 Tara, Bhrikuti' (DB gem; not confirmed on Wikipedia, so the voice says only Buddha and goddess figures); Soneri Mahal 'university gate adds a permit step', 'closed Mondays', 'gold-leaf traces survive' (DB gem; Wikipedia places it near, not inside, the university and gives no hours); 'Taj of the Deccan' and 'poor man's Taj' (not the reel's point); Daulatabad (its own slug); food and eateries",
+  "DB ERRORS found: (1) gem Aurangabad Caves 'on the Sahyadri hill 3km north of Aurangabad city' and '30km southeast of Ellora': Wikipedia puts the caves about 9 km from central Aurangabad, on the hill about 2 km behind Bibi Ka Maqbara (ixigo); the hills there are not usually called the Sahyadri (Wikipedia's Soneri Mahal page names the Satmala range). (2) gem Soneri Mahal 'inside the Dr Babasaheb Ambedkar Marathwada University campus ... university gate adds a permit step': Wikipedia says it is near the university, not on the campus; the permit step is unsourced. (3) gem Panchakki 'spring on Jatwada Hills travels 6km': Wikipedia gives a well above the Harsul junction, roughly 8 km",
+  "PICTURES checked 2026-12-09 (Commons API, same filters as guide_reel.commons_photo, thumbnails eyeballed): s1 'Panchakki fountain, Aurangabad.jpg' (the tank with water falling from the wall, mosque behind), s2 'Water tank and fountain inside Panchakki premise in Aurangabad, Maharashtra, India 09.jpg' (the long tank), s3 'A medidating Buddha at Aurangabad Buddhist Caves.jpg' (rock-cut Buddha), s4 'Daulatabad Fort vrvbajel0924 (231).jpg' (stone stairs to a dark doorway inside the fort), s5 'Ellora Caves - Front View.jpg' (Ellora World Heritage stone and caves). Five different files. Rejected: 'Aurangabad caves (50749901393).jpg' (a signboard, the top pick for the plain query), 'Aurangabad, Panchakki (6338818802).jpg' (a child's portrait), 'Aurangabad Buddhist Caves' plain query (returns Pitalkhora, a different site), 'Ajanta Caves -Aurangabad' files (a different site)",
+  "Soneri Mahal DROPPED 2026-12-10: aurangabadtourism.in/soneri-mahal-aurangabad says closed Mondays (contradicting the Monday advice), and wanderlog.com/place/details/1617261 and myholidayhappiness.com list it 'Temporarily Closed' with no date or reason, while an Aug 2026 review lists Tue to Sun hours. Status unclear, so replaced"
+ ],
+ "spoken_numbers": [
+  "तीन सौ (over 300 years)",
+  "तीन (3 places)"
+ ],
+ "cover": {
+  "style": "A",
+  "image": "photo:Panchakki|panchakki fountain",
+  "hook": "A 300-year-old mill|*run by underground water*"
+ },
+ "revisions": [
+  "2026-12-10 review (fact-check): Soneri Mahal replaced by Daulatabad Fort: Soneri Mahal is closed Mondays and listed 'Temporarily Closed', which broke the Monday advice; Daulatabad, Panchakki and the caves are listed open every day",
+  "2026-12-10 review (fact-check): Panchakki water source 'several km' in voice and card (sources say 6 to 8 km)",
+  "2026-12-10 review (fact-check): caves 'about 2 km behind Bibi Ka Maqbara' -> 'थोड़ी दूर' / 'a short ride'",
+  "2026-12-10 review (fact-check): 'most people see Bibi Ka Maqbara and head straight to Ellora' dropped from voice, title and caption (unsourced)",
+  "2026-12-10 review (reader): line 2 'आटा पिसता था' -> 'जिनसे ... अनाज पीसा जाता था'. Note: 'पिसता था' was grammatical with आटा as its subject and 'पीसता था' would only fit with पानी as subject; the passive removes the ambiguity",
+  "2026-12-10 review (reader): line 3 clipped 'और भीड़ कहीं कम' -> full clause 'और भीड़ एलोरा से कहीं कम रहती है'",
+  "2026-12-10 review (reader): Soneri Mahal line with mixed tenses removed with the place",
+  "2026-12-10 review (reader): line 5 'बंद रहता है' -> 'बंद रहते हैं'",
+  "2026-12-10 review (reader): line 1 names both 'औरंगाबाद, यानी छत्रपति संभाजीनगर'",
+  "2026-12-10 trim to about 800 characters: line 3 shortened; line 4 'built to confuse attackers' kept on the card only (Wikipedia ties that purpose to a cave entrance midway along the gallery, not the whole tunnel)",
+  "2026-12-10 round 2: line 1 split into two sentences; 'ऐसी तीन जगहें' (implied all three run on water) -> 'ये तीन जगहें भी'; 'ज़मीन के नीचे आया पानी' -> 'ज़मीन के नीचे से आता पानी'; official name first",
+  "2026-12-10 round 2: line 2 'ज़ायरीनों' -> 'यहाँ आने वालों'",
+  "2026-12-10 round 2: line 3 simplified to one place, one picture, one comparison",
+  "2026-12-10 round 2: card and caption 'nights near 12°C' -> 'cool nights'",
+  "2026-12-10 round 2: KEPT the Daulatabad 'dark tunnel, carry a torch': traveliac.com says pitch dark, no ASI lighting, torch or phone light necessary (the reviewer read only Wikipedia)",
+  "2026-12-09 review round 3 (Claude): L1 'तीन सौ साल से भी पुरानी'"
+ ],
+ "music": "travel-dance-with-me-1063",
+ "music_start": 0,
+ "scrim_top": 0.8
+}

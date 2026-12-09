@@ -1,0 +1,193 @@
+{
+ "id": "bijapur__hidden_gems",
+ "slug": "bijapur",
+ "format": "hidden_gems",
+ "series": "hidden_gems",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 7 draft",
+ "vo": {
+  "hi": [
+   "बीजापुर, यानी विजयपुरा में एक मक़बरे का चबूतरा गोल गुम्बज़ से भी ज़्यादा चौड़ा है, पर उस पर छत ही नहीं है, क्योंकि ये मक़बरा कभी पूरा ही नहीं हुआ।",
+   "ये बारा कमान है, यानी बारह मेहराबों वाला मक़बरा, पर मेहराबें भी अधूरी रह गईं, और काम क्यों रुका, ये आज तक साफ़ नहीं है। इसे शाम को देखिए, जब ढलती धूप इन मेहराबों से छनकर आती है।",
+   "फिर क़िले के शेरज़ा बुर्ज पर मलिक-ए-मैदान तोप है, जिसके मुँह पर ऐसा शेर बना है जो हाथी को निगल रहा है, और कहते हैं कि ये तेज़ धूप में भी छूने पर ठंडी लगती है।",
+   "ये दोनों गोल गुम्बज़ से थोड़ी ही दूर हैं, तो जिस दिन गुम्बज़ देखें, उसी शाम इन्हें भी जोड़ लीजिए।",
+   "दिसंबर में दिन में धूप रहती है और सुबह-शाम हल्की ठंड, तो एक हल्की जैकेट रखिए, और अच्छा कमरा करीब पच्चीस सौ का मिल जाता है।",
+   "इसे सेव कर लीजिए, ताकि बीजापुर में गोल गुम्बज़ देखकर लौटने से पहले आप ये दोनों भी देख लें।"
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "photo:Bara Kaman Bijapur|kaman",
+   "hook": "A platform wider than<br><em>Gol Gumbaz</em>, no roof?"
+  },
+  {
+   "kicker": "Never finished",
+   "lines": [
+    "<em>Bara Kaman</em>, tomb of Ali Adil Shah II",
+    "Platform 215 ft square; Gol Gumbaz is 158 ft",
+    "Twelve arches planned; left unfinished",
+    "Come in the late-afternoon light"
+   ],
+   "bg": "photo:Bara Kaman Vijayapura|kaman"
+  },
+  {
+   "kicker": "On the fort wall",
+   "lines": [
+    "<em>Malik-e-Maidan</em>, on Sherza Burj",
+    "A lion's jaws swallowing an elephant",
+    "About 55 tonnes, cast 1549",
+    "Said to stay cool in the sun"
+   ],
+   "bg": "photo:Malik-e-Maidan Bijapur|maidan"
+  },
+  {
+   "kicker": "After Gol Gumbaz",
+   "lines": [
+    "Gol Gumbaz by day",
+    "Bara Kaman and the cannon: a short ride on",
+    "Add them the same evening"
+   ],
+   "bg": "photo:Gol Gumbaz|gumbaz"
+  },
+  {
+   "kicker": "A good room in Bijapur, October to March",
+   "big": "₹2,500",
+   "line": "NakshIQ score <em>10/10</em>",
+   "sub": "About 15 to 30°C in December, sunny days, cool mornings and evenings: pack a light jacket.",
+   "bg": "photo:Ibrahim Rauza|rauza/roza"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "*Bijapur*, yaani *Vijayapura* mein ek maqbare ka *chabootra*",
+    "*Gol Gumbaz se bhi zyaada chauda* hai,",
+    "par us par *chhat hi nahi* hai,",
+    "kyunki ye maqbara *kabhi poora hi nahi* hua."
+   ],
+   [
+    "Ye *Bara Kaman* hai,",
+    "yaani *baarah mehraabon* waala maqbara,",
+    "par mehraabein bhi *adhoori* reh gayin,",
+    "aur kaam kyun ruka, ye aaj tak saaf nahi hai.",
+    "Ise *shaam ko* dekhiye,",
+    "jab dhalti dhoop in mehraabon se *chhankar* aati hai."
+   ],
+   [
+    "Phir qile ke *Sherza Burj* par",
+    "*Malik-e-Maidan* top hai,",
+    "jiske munh par aisa *sher* bana hai",
+    "jo *haathi ko nigal* raha hai,",
+    "aur kehte hain ki ye *tez dhoop* mein bhi",
+    "*chhoone par thandi* lagti hai."
+   ],
+   [
+    "Ye dono *Gol Gumbaz se thodi hi door* hain,",
+    "to jis din Gumbaz dekhein,",
+    "*usi shaam* inhein bhi jod lijiye."
+   ],
+   [
+    "*December* mein din mein *dhoop* rehti hai",
+    "aur subah-shaam *halki thand*,",
+    "to ek *halki jacket* rakhiye,",
+    "aur achha kamra kareeb *₹2,500* ka mil jaata hai."
+   ],
+   [
+    "Ise *save* kar lijiye,",
+    "taaki Bijapur mein *Gol Gumbaz* dekhkar lautne se pehle",
+    "aap *ye dono bhi* dekh lein."
+   ]
+  ],
+  "en": [
+   [
+    "In *Bijapur*, now *Vijayapura*, one tomb's *platform*",
+    "is *wider than Gol Gumbaz*,",
+    "but it has *no roof*,",
+    "because the tomb was *never finished*."
+   ],
+   [
+    "This is *Bara Kaman*,",
+    "the tomb of *twelve arches*,",
+    "but even the arches were *left unfinished*,",
+    "and nobody knows why the work stopped.",
+    "See it in the *evening*,",
+    "when the low sun *filters through* the arches."
+   ],
+   [
+    "Then on the fort's *Sherza Burj* bastion,",
+    "sits the *Malik-e-Maidan* cannon,",
+    "its muzzle a *lion's head*",
+    "*swallowing an elephant*,",
+    "and they say it feels *cool to the touch*",
+    "even in *strong sun*."
+   ],
+   [
+    "Both are *a short ride from Gol Gumbaz*,",
+    "so on the day you see the dome,",
+    "*add them that same evening*."
+   ],
+   [
+    "In *December* days are *sunny*",
+    "and mornings and evenings *a little cold*,",
+    "so pack a *light jacket*,",
+    "and a good room is about *₹2,500*."
+   ],
+   [
+    "*Save this*,",
+    "so in Bijapur, before you leave after *Gol Gumbaz*,",
+    "you see *these two as well*."
+   ]
+  ]
+ },
+ "title": "A Bijapur tomb on a platform wider than Gol Gumbaz | NakshIQ",
+ "caption_lead": "In Bijapur (Vijayapura), add two places a short ride from Gol Gumbaz to the same evening: Bara Kaman, the unfinished tomb of Ali Adil Shah II, whose platform (215 ft square) is wider than Gol Gumbaz (158 ft) and where twelve arches stand but the tomb was never completed, best in the late-afternoon light; and the Malik-e-Maidan cannon on the Sherza Burj bastion, about 55 tonnes, cast in 1549, its muzzle a lion's head swallowing an elephant, said to stay cool to the touch even in the sun. December is sunny with cool mornings and evenings (about 15 to 30°C), and a good room is about ₹2,500 a night.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "peak",
+   "value": 2500
+  }
+ ],
+ "facts": [
+  "HOOK, platform wider than Gol Gumbaz: Wikipedia 'Bara Kaman' (https://en.wikipedia.org/wiki/Bara_Kaman): unfinished mausoleum of Ali Adil Shah II, platform 20 ft high and 215 ft square, compared with 158 ft square for Gol Gumbaz; twelve arches planned, 'for unknown reasons the work on the structure was left incomplete'. Trawell (https://www.trawell.in/karnataka/bijapur/bara-kaman) gives the same figures and 'reason is unknown'. No roof: every photo shows open arches; DB 'The 12 surviving arches stand on an empty plinth ... the site looks unfinished, which it is'. Arches still standing: Wikipedia 'the remains of the twelve horizontal arches can still be seen' (only two rose vertically); DB 'The 12 surviving arches stand on an empty plinth'; both photos show them. Voice says 'twelve arches still stand', not that they were never built",
+  "evening light: DB gem Bara Kaman why_go 'Best 5-7pm for the western light through the arches' (advice, voiced as 'see it in the evening'). Ruler's name (Ali Adil Shah II) is on the card only, because 'दूसरे' could be heard as 'another'",
+  "cannon: Wikipedia 'Bijapur Fort', Malik-i-Maidan section (https://en.wikipedia.org/wiki/Malik-i-Maidan): on Sherza Burj; muzzle a lion's head with open jaws 'as if devouring an elephant'; 'cool when touched even during the hot summer season'; 'The cannon weighs 55 tonnes' ; Incredible India (Government of India, https://www.incredibleindia.gov.in/en/karnataka/vijayapura/malik-e-maidan): '4.45 metres long, 1.5 metres in diameter, weighing 55 tons' (also cited by the review to vijayapura.nic.in). Card and caption say 'about 55 tonnes'; cast 1549 at Ahmadnagar per its inscription. Voiced as 'they say' because the cool-touch claim is folk belief. Weight and year on card only",
+  "short ride, no tour claim: DB gives Bara Kaman about 1 km and the cannon about 2 km (10 min drive) from Gol Gumbaz; voiced as 'a short way'. The earlier 'most tours skip them' line rested only on DB why_unknown editorial and was dropped on review",
+  "weather: Wikipedia 'Bijapur, Karnataka' climate table 1991-2020 (https://en.wikipedia.org/wiki/Bijapur,_Karnataka): December 29.8°C max, 14.6°C min, 4.7 mm. DB months.12 score 5 = 10/10 'Nights fall to about 15C, so a warm layer helps'",
+  "costs bijapur hotel-mid peak (months 10, 11, 12, 1, 2, 3) typical_inr 2500 = पच्चीस सौ",
+  "photo checks 2026-12-09 through guide_reel.commons_photo, thumbnails looked at: 'Bara Kaman, Bijapur, Karnatka, India.jpg' (arches from below, Nov); 'Bara kaman - Bijapur 02.jpg' (arches on the plinth, blue sky); 'Malik-e-Maidan Bijapur.JPG' (the cannon, colour); 'Gol Gumbaz Front Elevated View.JPG'; 'Bijapur Ibrahim Rauza mosque.jpg'. Five different files. Not used: a 1920 black-and-white cannon photo and a colonial-era Bara Kaman photo with a person",
+  "DB ERRORS FOUND (for the approval queue, not voiced): (1) gem Bara Kaman says 'Started 1657' and that Ali II planned 'a dome larger than Gol Gumbaz's' and died before it was done; Wikipedia and Trawell date it 1672 (the year he died) and say the reason it stopped is unknown, with no dome plan stated. (2) gem Malik-i-Maidan says it 'is recognised as the largest medieval cannon ever cast in the world (UNESCO heritage briefings and the ASI cite this)'; Wikipedia says 'one of the largest medieval guns', and I found no UNESCO or ASI page saying so. Same gem says it came as war booty after Talikota 1565; Wikipedia and travel sites disagree (gift to Ali Adil Shah I, a Shah Jahan treaty, or a trophy from Parenda). (3) why_special says '70-tonne cannon'; best_for_segments and Wikipedia say 55 tonnes. (4) why_special says Gol Gumbaz is second to St Peter's; best_for_segments says second to the Pantheon",
+  "NOT used: Asar Mahal (relic chamber access rules for women and non-Muslims are sensitive and not checked against a primary source); 'Ibrahim Rauza may have inspired the Taj Mahal' (speculative); 'monuments rival those of Mughal Delhi' (opinion); Whispering Gallery '37 metres' (not this series); the 400 oxen and 10 elephants story; Bara Kaman entry fee and hours (blogs only, they disagree); eateries and food"
+ ],
+ "spoken_numbers": [
+  "बारह (twelve arches standing)",
+  "पच्चीस सौ (₹2,500 hotel-mid, December)"
+ ],
+ "cover": {
+  "style": "C",
+  "top": "photo:Gol Gumbaz|gumbaz",
+  "top_label": "EVERYONE: GOL GUMBAZ",
+  "bottom": "photo:Bara Kaman Bijapur|kaman",
+  "bottom_label": "NEVER FINISHED",
+  "hook": "A platform wider than|*Gol Gumbaz, no roof?*"
+ },
+ "revisions": [
+  "2026-12-09 review: line 1 names the city once as 'बीजापुर, यानी विजयपुरा'",
+  "2026-12-09 review: line 2 split into two sentences so 'come in the evening' no longer hangs off 'why work stopped is unclear'",
+  "2026-12-09 review: line 4 drops the unsourced 'most tours only show Gol Gumbaz and Ibrahim Rauza'; card 4 retitled 'After Gol Gumbaz'",
+  "2026-12-09 review: line 6 adds the subject 'आप'",
+  "2026-12-09 review: cannon weight hedged to 'roughly 50 tonnes' on card and caption (sources range about 47 long tons to 55 t)",
+  "2026-12-09 review: title, hook card and cover now say the PLATFORM is wider than Gol Gumbaz",
+  "2026-12-09 round 2: cannon weight back to 'about 55 tonnes' on card and caption (Incredible India, Govt of India; district site per review)",
+  "2026-12-09 round 2: scene 2 kicker 'Most people drive past' (unsourced) became 'Never finished'",
+  "2026-12-09 round 2: line 2 now says the twelve arches still stand (Wikipedia: remains of the twelve horizontal arches can be seen), and drops the ruler's name from the voice",
+  "2026-12-09 round 2: line 4 now follows: 'they are close to Gol Gumbaz, so add them the same evening'; card 4 matches",
+  "2026-12-09 review round 3 (Claude): L2 no longer says twelve arches stand (Wikipedia: twelve planned, only two raised); card matches; L3 lion phrasing; L5 verb added"
+ ],
+ "music": "travel-traveling-along-669",
+ "music_start": 2
+}

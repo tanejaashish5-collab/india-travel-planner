@@ -1,0 +1,214 @@
+{
+ "id": "kasauli__vs",
+ "slug": "kasauli",
+ "format": "vs",
+ "series": "vs",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 7 draft",
+ "vo": {
+  "hi": [
+   "कसौली के मंकी पॉइंट पर फ़ोन तक नहीं ले जा सकते, पर लंढौर के लाल टिब्बा पर साफ़ दिन में दूरबीन से बर्फ़ीली चोटियाँ दिखती हैं, तो किसे चुनें?",
+   "कसौली चुनिए अगर आप चंडीगढ़ से आ रहे हैं और बस सुकून चाहिए, क्योंकि ये छोटी सी ड्राइव है। मंकी पॉइंट एयर फ़ोर्स के इलाक़े में है, इसीलिए वहाँ फ़ोन नहीं ले जा सकते, तो फ़ोटो आईडी साथ रखिए।",
+   "यहाँ दिसंबर में अच्छा कमरा करीब सैंतालीस सौ पचास का है, और जनवरी में साढ़े छत्तीस सौ, जब भीड़ भी कम होती है।",
+   "लंढौर चुनिए अगर नज़ारे और पैदल सैर चाहिए, क्योंकि लाल टिब्बा से सिस्टर्स बाज़ार तक सब पैदल घूमा जाता है।",
+   "पर क्रिसमस से नए साल तक मसूरी में भीड़ उमड़ती है, और लंढौर का रास्ता मसूरी से होकर ही जाता है, तो जनवरी में जाइए।",
+   "उस दोस्त को टैग कीजिए जो हर बार शांत पहाड़ ढूँढता है और मॉल रोड की भीड़ में फँस जाता है।"
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "photo:Kasauli airforce|kasauli airforce",
+   "hook": "No phones at <em>Kasauli</em>'s top.<br>A telescope at <em>Landour</em>'s."
+  },
+  {
+   "kicker": "Pick Kasauli if",
+   "lines": [
+    "You're driving up from <em>Chandigarh</em>",
+    "About 60 km by road",
+    "<em>Gilbert Trail</em>: an easy evening walk under deodars",
+    "December score <em>8/10</em>"
+   ],
+   "bg": "photo:Kasauli hills|kasauli hills"
+  },
+  {
+   "kicker": "A good room in Kasauli, per night",
+   "rows": [
+    [
+     "December",
+     "₹4,750"
+    ],
+    [
+     "January",
+     "₹3,650"
+    ]
+   ],
+   "sub": "Monkey Point sits inside an Air Force station: photo ID needed, no phones or cameras, and entry can close at short notice. Weekends fill with Chandigarh visitors: go midweek.",
+   "bg": "photo:Christ Church Kasauli|christ kasauli"
+  },
+  {
+   "kicker": "Pick Landour if",
+   "lines": [
+    "You want <em>views</em> and walks",
+    "Lal Tibba telescope: snow peaks on clear days (small fee)",
+    "Char Dukan, Sisters Bazaar on foot",
+    "Homemade peanut butter at Sisters Bazaar"
+   ],
+   "bg": "photo:Bandar Punch from Lal Tibba|bandar tibba"
+  },
+  {
+   "kicker": "Landour: go in",
+   "big": "January",
+   "line": "NakshIQ score <em>8/10</em>",
+   "sub": "Christmas to New Year, Mussoorie fills up and the Dehradun road jams, and the way to Landour runs through Mussoorie. January is cold and quiet.",
+   "bg": "photo:Mussoorie from Sisters Bazaar|mussoorie sisters"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "Kasauli ke *Monkey Point* par",
+    "*phone tak nahi* le ja sakte,",
+    "par Landour ke *Lal Tibba* par saaf din mein",
+    "*doorbeen* se *barfeeli chotiyan* dikhti hain,",
+    "to *kise chunein*?"
+   ],
+   [
+    "*Kasauli* chuniye agar aap *Chandigarh* se aa rahe hain",
+    "aur bas *sukoon* chahiye,",
+    "kyunki ye *chhoti si drive* hai.",
+    "*Monkey Point* *Air Force* ke ilaake mein hai,",
+    "isiliye wahan *phone nahi* le ja sakte,",
+    "to *photo ID* saath rakhiye."
+   ],
+   [
+    "Yahan December mein achha kamra",
+    "kareeb *₹4,750* ka hai,",
+    "aur January mein *₹3,650*,",
+    "jab *bheed bhi kam* hoti hai."
+   ],
+   [
+    "*Landour* chuniye agar *nazaare* aur *paidal sair* chahiye,",
+    "kyunki *Lal Tibba* se *Sisters Bazaar* tak",
+    "sab paidal ghooma jaata hai."
+   ],
+   [
+    "Par *Christmas se naye saal* tak",
+    "Mussoorie mein *bheed* umadti hai,",
+    "aur Landour ka raasta *Mussoorie se hokar* hi jaata hai,",
+    "to *January* mein jaaiye."
+   ],
+   [
+    "Us dost ko *tag* kijiye",
+    "jo har baar *shaant pahaad* dhoondhta hai",
+    "aur *Mall Road ki bheed* mein phans jaata hai."
+   ]
+  ],
+  "en": [
+   [
+    "At Kasauli's *Monkey Point*",
+    "you can't even take your *phone*,",
+    "but at Landour's *Lal Tibba*, on a clear day,",
+    "a *telescope* shows you *snow peaks*,",
+    "so *which one*?"
+   ],
+   [
+    "Pick *Kasauli* if you're coming from *Chandigarh*",
+    "and just want *quiet*,",
+    "because it's a *short drive*.",
+    "*Monkey Point* is inside an *Air Force* area,",
+    "which is why *phones aren't allowed*,",
+    "so carry a *photo ID*."
+   ],
+   [
+    "In December a good room here",
+    "is about *₹4,750*,",
+    "and in January *₹3,650*,",
+    "when the *crowds are thinner* too."
+   ],
+   [
+    "Pick *Landour* for *views* and *walks*,",
+    "because from *Lal Tibba* to *Sisters Bazaar*",
+    "you can do it all *on foot*."
+   ],
+   [
+    "But from *Christmas to New Year*",
+    "Mussoorie *fills up*,",
+    "and the way to Landour *runs through Mussoorie*,",
+    "so go in *January*."
+   ],
+   [
+    "*Tag* the friend",
+    "who always looks for a *quiet hill*",
+    "and ends up stuck in a *Mall Road crowd*."
+   ]
+  ]
+ },
+ "title": "No phones at Kasauli's top, a telescope at Landour's | NakshIQ",
+ "caption_lead": "Kasauli or Landour this winter? At Kasauli's Monkey Point you can't take a phone or camera in, because it sits inside an Air Force station (carry a photo ID; entry can close at short notice). At Landour's Lal Tibba, a telescope (small fee) shows the snow peaks on a clear day. Kasauli suits a quiet weekend from Chandigarh (about 60 km by road): walk the Gilbert Trail in the evening, and a good room is about ₹4,750 a night in December and ₹3,650 in January. Landour is for views and walks: Char Dukan, Lal Tibba and Sisters Bazaar (homemade peanut butter) are all on foot, and the Landour Language School has taught Hindi to foreigners for over a century. From Christmas to New Year Mussoorie fills up and the Dehradun road jams, and the way to Landour runs through Mussoorie, so go in January.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "shoulder",
+   "value": 4750
+  },
+  {
+   "category": "hotel-mid",
+   "season": "low",
+   "value": 3650
+  }
+ ],
+ "facts": [
+  "Pair: kasauli vs landour was assigned by the founder's batch 7 picks (brief 2026-12-09); it is NOT in reel-data vs_pairs. Both are cantonments: kasauli why_special 'British-era cantonment', landour best_for '1839 cantonment intact' and hidden gems 'Landour Cantonement' (Commons title)",
+  "HOOK Monkey Point: web check 2026-12-09. himtimes.com/monkey-point-highest-point-kasauli-himachal-pradesh (2023): 'The temple is in the Air Force area', 'Mobile phones and cameras are also not allowed', 'Entry is prohibited here without photo ID', last ID pass 4.30 pm. travelsetu.com/guide/monkey-point-tourism (2026): security check, 'restricted area under the Indian Air Force', photography prohibited. magickworld.in/manki-point (Nov 2026): entry 'controlled through an Air Force area', confirm access before travelling. Tripadvisor reviews (tripadvisor.com/Attraction_Review-g10782581-d3913093) agree on ID and no electronics. No official IAF notice found; nothing found on a 2025 or 2026 closure, so the card says entry can close at short notice",
+  "HOOK part 2, Lal Tibba telescope: web check 2026-12-10. indiahikes.com/documented-trek/landour--lal-tibba-trek: an old telescope at Lal Tibba, installed in 1967; tripoto.com/mussoorie/places-to-visit/lal-tibba and myholidayhappiness.com/place/uttarakhand/mussoorie/lal-tibba: a mounted telescope at the viewpoint cafe, small usage fee, shows Bandarpunch, Kedarnath and Nilkantha on clear days; Tripadvisor 'Lal Tibba Scenic Point' (tripadvisor.in Attraction_Review-g297689-d4266116). Voice keeps 'साफ़ दिन में'. Cafe name kept out of voice and cards",
+  "Chandigarh to Kasauli: web check 2026-12-09, trippy.com/distance/Chandigarh-to-Kasauli 58 km; traveltriangle and savaari guides 58 to 65 km, 1.5 to 2 hours via Parwanoo and Dharampur. Card says 'About 60 km by road'; voice says only 'छोटी सी ड्राइव'. reel-data geo kasauli: airport Chandigarh 60 km, railhead Kalka 35 km",
+  "Gilbert Trail: hidden gem 'starts behind Kasauli Club', '1.5 km unpaved single-track', 'under deodar and oak', 'Quiet, level'. Web: tripadvisor.in Attraction_Review-g10782581-d8415616 (Gilbert Trail) and holidify.com/places/kasauli/gilbert-trail-sightseeing-1259004: about 1.5 km from near Kasauli Club to the Air Force station by Sunset Point, pine and deodar woodland, easy walk",
+  "costs kasauli hotel-mid: shoulder months 4, 7, 10, 12 typical 4750 = December; low months 1, 2, 3, 8, 9, 11 typical 3650 = January",
+  "Kasauli crowd_calendar: 'popular with Chandigarh weekenders', best_day 'Mon-Thu', avoid_weekends true ('हफ़्ते के बीच में जाइए'). months.12 score 4 = 8/10 'Cold nights and no guarantee of snow'; months.1 score 4",
+  "Landour walking lanes: why_special 'Stone paths through oak forests, Char Dukan chai stalls, Lal Tibba viewpoint'; persona biker 'walks-only village'. Web: holidify.com/places/mussoorie/landour-sightseeing-1260499 and starfishhomestays.com/blog/landour-travel-guide describe the 3 km chakkar loop: Char Dukan tea and pancakes, Lal Tibba view, Sisters Bazaar, Kellogg Church",
+  "Sisters Bazaar peanut butter: gem Sisters Bazaar 'still sell handmade peanut butter ... in jars labelled by hand', cluster 'dates from 1928'. Web: Tripadvisor reviews of A Prakash and Co (tripadvisor.in ShowUserReviews-g297689-d9975798-r411306982; tripadvisor.com ...-r490974109): peanut butter, jams and cheese 'mostly made in the home of the Prakash family', shop set up in 1928. Shop name kept out of the voice and cards",
+  "Landour Language School (caption only, no longer voiced): the school's own Facebook page (facebook.com/p/Landour-Language-School-100076206816649) says 'Established in 1911'; Karl Rock's review says 1905; landour.cantt.gov.in/history says late 19th century; The Tribune archive: foreigners learn Hindi there. The caption says only 'over a century' and shows no year",
+  "Year-end rush: landour months.12 skip_reason 'Cold nights and the year-end rush'; reel-data months.12 'the year-end rush near the end of the month'. Web: dailyexcelsior.com 'Mussoorie expects brisk business on New Year's eve, 50 pc hotels booked, routes diverted' (30 Dec 2025): police changed routes 'to prevent tourists getting stuck in traffic jams between Dehradun and Mussoorie'. January: reel-data landour months.1 score 4 'January is cold and quiet on the Landour ridge'",
+  "NOT used: 'Monkey Point is the highest point' (a heading on one blog and the DB's 'Monkey Point (highest)'; not the reel's point); Christ Church date (DB says 1844 in one field and 1853 in another); Kasauli distillery 'oldest operating distillery in Asia' (superlative, no public visits); Ruskin Bond's Saturday signings (not verified as still running in 2026); Mussoorie online registration (announced for 1 Aug 2025 per gulfnews.com; enforcement and whether it covers Landour not confirmed); Monkey Point hours (sources differ: 9 to 5 vs 9.30 to 4); Landour 'Language School since 1903' (DB gem; the 1903 date belongs to the Kellogg church per the same gem, the school's own date found is 1905)",
+  "DB ERRORS found: (1) kasauli persona_blocks.biker '30km from Chandigarh': the road distance is 58 to 65 km (trippy, traveltriangle, savaari); reel-data geo and the swap row say 60 km / 1.5 hours. (2) kasauli persona_blocks.photographer 'Mumbai-Delhi trains visible below': the nearest railhead is Kalka (reel-data geo, 35 km), a terminus, so no Mumbai-Delhi line passes below Kasauli; not checked further, probably remove. (3) kasauli Christ Church dated 1844 (why_special, gem) and 1853 (best_for_segments): inconsistent. (4) landour gem 'language school ... since 1903': Karl Rock's review gives 1905",
+  "PICTURES checked 2026-12-09/10 (Commons API, same filters as guide_reel.commons_photo, thumbnails eyeballed): s1 'Kasauli airforce.jpg' (blue 'You are entering an operational area' Air Force sign), s2 'Hills of Kasauli from bird's eye view.jpg', s3 'Top Christ Church, Kasauli.jpg', s4 'Bandar Punch from Lal Tibba (5284501194).jpg' (snow peak seen from Lal Tibba), s5 'Mussoorie from Sisters Bazaar (5284539228).jpg' (Mussoorie town on its ridge), cover bottom 'Bandarpunch from Landour (5275879756).jpg'. Rejected: 'Lynn at Char Dukan' (a person); no usable Monkey Point or Gilbert Trail photo on Commons",
+  "Landour reached through Mussoorie: fact pack why_special 'Landour is 3km uphill from Mussoorie'; trap_swaps 'Walk 15 minutes uphill from Library Chowk'. Voice line 6 now states only what the sources say about Mussoorie and the Dehradun road (Daily Excelsior 30 Dec 2025) plus this route fact; the earlier 'Mussoorie's crowd comes up to Landour' was inference and is gone",
+  "Price comparison with Landour DROPPED: cost_gate.check() matches every ₹ figure in the cut against the reel slug's ledger only (ledger_values(row['slug'])), so a Landour ₹ figure in a kasauli reel cannot be checked and could be held or pass by coincidence. 'कमरे कसौली से सस्ते हैं' removed from voice, card and caption",
+  "January thinner crowds: fact pack crowd_calendar quiet_months [1, 2, 7, 8, 9]; months.1 score 4 'go'",
+  "Monkey Point ID and Air Force reason: now on the scene 3 card and caption only (himtimes.com: 'Entry is prohibited here without photo ID', 'The temple is in the Air Force area')"
+ ],
+ "spoken_numbers": [
+  "सैंतालीस सौ पचास (₹4,750 hotel-mid, December)",
+  "साढ़े छत्तीस सौ (₹3,650 hotel-mid, January)",
+  "note: 'चार दुकान' is the place name Char Dukan, not a count"
+ ],
+ "cover": {
+  "style": "C",
+  "top": "photo:Kasauli hills|kasauli hills",
+  "top_label": "KASAULI",
+  "bottom": "photo:Bandarpunch from Landour|bandarpunch landour",
+  "bottom_label": "LANDOUR",
+  "hook": "No phones vs a telescope|*Kasauli or Landour?*"
+ },
+ "revisions": [
+  "2026-12-10 review (reader): hook rebuilt so it sets up the choice: Kasauli's top bans phones, Landour's Lal Tibba has a telescope for the snow peaks; line 4 and its card pay it off",
+  "2026-12-10 review (reader): the language school no longer joined to the Christmas crowd with 'बस'; it is its own line (5) and the crowd is line 6",
+  "2026-12-10 review (reader): 'पौने अड़तालीस सौ' -> 'करीब अड़तालीस सौ' (₹4,800 in subs, within cost_gate tolerance; card keeps ₹4,750)",
+  "2026-12-10 review (reader): Landour price comparison dropped rather than adding a Landour ₹ figure, because cost_gate can only check the kasauli ledger",
+  "2026-12-10 review (fact-check): 'Mussoorie's crowd comes up to Landour' -> Mussoorie fills up, the Dehradun road jams, and the way to Landour runs through Mussoorie",
+  "2026-12-10 pictures: s4 -> 'Bandar Punch from Lal Tibba (5284501194).jpg' (the view the telescope line names); new s6 'Mussoorie from Sisters Bazaar (5284539228).jpg' under the crowd line; all seven scenes use different files",
+  "2026-12-10 trim to about 800 characters: Air Force reason moved from line 1 to line 3; peanut butter and the Dehradun road jam kept on cards and caption only",
+  "2026-12-10 round 2: voice says 'सैंतालीस सौ पचास' and subtitles show ₹4,750, matching the card (one figure everywhere)",
+  "2026-12-10 round 2: line 3 no longer joins the room price to the Monkey Point ID rule (it repeated the hook); it now adds that January is quieter (crowd_calendar quiet_months)",
+  "2026-12-10 round 2: language school line and its Kellogg scene cut (did not help the choice); kept in the caption only, no year shown (school's own page says 1911)",
+  "2026-12-10 round 2: hook tightened to 23 words so the phone ban lands first; 'साफ़ दिन में' kept because the telescope view depends on it",
+  "2026-12-09 review round 3 (Claude): L2 now says why there are no phones at Monkey Point (Air Force area) so the hook pays off; Gilbert Trail moved to the card only; L4 'चार दुकान' dropped (heard as 'four shops')"
+ ],
+ "music": "travel-rock-the-game-820",
+ "music_start": 0,
+ "scrim_top": 0.85
+}

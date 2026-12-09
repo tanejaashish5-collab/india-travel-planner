@@ -1,0 +1,221 @@
+{
+ "id": "jagdalpur__map_reveal",
+ "slug": "jagdalpur",
+ "format": "map_reveal",
+ "series": "where_is_it",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 7 draft",
+ "vo": {
+  "hi": [
+   "छत्तीसगढ़ के जंगल में एक गुफा है, जिसके अंधेरे पानी में ऐसी मछलियाँ रहती हैं जो देख ही नहीं सकतीं।",
+   "ये है जगदलपुर, बस्तर का मुख्य शहर, और वो गुफा, कुटुमसर, यहाँ से करीब चालीस किलोमीटर दूर कांगेर घाटी में है।",
+   "और यहाँ का अच्छा वक़्त अभी चल रहा है, क्योंकि दिसंबर में बस्तर में बारिश लगभग नहीं होती, तो चित्रकोट झरना, कांगेर घाटी और तीरथगढ़ एक ही ट्रिप में हो जाते हैं।",
+   "जानने की बात ये है कि गुफा में सिर्फ़ गाइड के साथ जाते हैं, वही आपको अंदर के छोटे छोटे कुंडों तक ले जाते हैं, पर मछली दिखे ये पक्का नहीं, और बरसात में गुफा बंद रहती है।",
+   "पर अप्रैल मई में मत जाइए, क्योंकि तब तेज़ गर्मी होती है और चित्रकोट का पानी घटकर झरना पतला पड़ जाता है।",
+   "और दिसंबर पीक सीज़न है, तो अच्छा कमरा साढ़े छब्बीस सौ का है, जबकि मई से अगस्त में दो हज़ार का, पर तब या तो गर्मी है या बरसात।",
+   "तो आप उस अंधेरी गुफा में उतरेंगे या नहीं? कमेंट में बताइए।"
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "photo:Kutumsar cave|kutumsar",
+   "hook": "A cave where<br>the fish <em>can't see</em>"
+  },
+  {
+   "bg": "photo:Danteshwari temple Jagdalpur|danteshwari",
+   "kicker": "Chhattisgarh",
+   "big": "Jagdalpur",
+   "lines": [
+    "<em>552 m</em> up, the headquarters of Bastar",
+    "Kutumsar cave: about <em>40 km</em>, in Kanger Valley National Park",
+    "Trains to Visakhapatnam, flights to Hyderabad"
+   ]
+  },
+  {
+   "bg": "photo:Chitrakote falls December|chitrakote december",
+   "kicker": "The good window",
+   "big": "December",
+   "line": "NakshIQ score <em>10/10</em>",
+   "sub": "Almost no rain. Chitrakote, Kanger Valley and Tirathgarh in one trip."
+  },
+  {
+   "bg": "photo:Entrance of Kotumsar cave|kotumsar entrance",
+   "kicker": "Good to know",
+   "lines": [
+    "<em>Kutumsar cave</em>: guided entry only",
+    "Guides lead you to the floor pools where the blind fish live",
+    "Sightings are not guaranteed",
+    "Closed in the monsoon, roughly June to October",
+    "A headlamp helps"
+   ]
+  },
+  {
+   "bg": "photo:Indravati River Jagdalpur|indravati jagdalpur",
+   "kicker": "Skip",
+   "big": "April, May",
+   "line": "NakshIQ score <em>4/10</em>",
+   "sub": "Highs near 38°C. Chitrakote runs thin."
+  },
+  {
+   "bg": "photo:Tirathgarh falls|tirathgarh",
+   "kicker": "A good room, per night",
+   "rows": [
+    [
+     "December",
+     "₹2,650"
+    ],
+    [
+     "May to August",
+     "₹2,000"
+    ]
+   ]
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "*Chhattisgarh* ke jungle mein ek *gufa* hai,",
+    "jiske andhere paani mein aisi *machhliyan* rehti hain",
+    "jo *dekh hi nahi sakti*."
+   ],
+   [
+    "Ye hai *Jagdalpur*, Bastar ka mukhya shehar,",
+    "aur wo gufa, *Kutumsar*,",
+    "yahan se kareeb *40 km* door",
+    "*Kanger Ghati* mein hai."
+   ],
+   [
+    "Aur yahan ka achha waqt *abhi chal raha* hai,",
+    "kyunki *December* mein Bastar mein *baarish lagbhag nahi* hoti,",
+    "to *Chitrakote*, Kanger Ghati aur *Tirathgarh*",
+    "*ek hi trip* mein ho jaate hain."
+   ],
+   [
+    "Jaanne ki baat ye hai ki gufa mein",
+    "sirf *guide ke saath* jaate hain,",
+    "wahi aapko andar ke *chhote chhote kundon* tak le jaate hain,",
+    "par *machhli dikhe ye pakka nahi*,",
+    "aur *baarish* mein gufa *band* rehti hai."
+   ],
+   [
+    "Par *April May* mein mat jaaiye,",
+    "kyunki tab *tez garmi* hoti hai",
+    "aur Chitrakote ka paani ghatkar",
+    "*jharna patla* pad jaata hai."
+   ],
+   [
+    "Aur December *peak season* hai,",
+    "to achha kamra *₹2,650* ka hai,",
+    "jabki *May se August* mein *₹2,000* ka,",
+    "par tab ya to *garmi* hai ya *baarish*."
+   ],
+   [
+    "To aap us *andheri gufa* mein",
+    "utrenge ya nahi?",
+    "*Comment* mein bataiye."
+   ]
+  ],
+  "en": [
+   [
+    "In the forests of *Chhattisgarh* there's a *cave*",
+    "where the dark water holds *fish*",
+    "that *cannot see at all*."
+   ],
+   [
+    "This is *Jagdalpur*, Bastar's main town,",
+    "and that cave, *Kutumsar*,",
+    "is about *40 km* from here",
+    "in the *Kanger Valley*."
+   ],
+   [
+    "And its good time is *on right now*,",
+    "because in *December* Bastar gets *almost no rain*,",
+    "so *Chitrakote* falls, Kanger Valley and *Tirathgarh*",
+    "fit into *one trip*."
+   ],
+   [
+    "Good to know:",
+    "you enter the cave *only with a guide*,",
+    "who takes you to the *small pools* inside,",
+    "but *seeing a fish isn't guaranteed*,",
+    "and the cave *closes in the monsoon*."
+   ],
+   [
+    "But skip *April and May*,",
+    "because it's *very hot*",
+    "and as Chitrakote's water drops",
+    "the *falls run thin*."
+   ],
+   [
+    "December is *peak season*,",
+    "so a good room is *₹2,650*,",
+    "while *May to August* it's *₹2,000*,",
+    "but then it's either *hot* or *raining*."
+   ],
+   [
+    "So would you go down",
+    "into that *dark cave*?",
+    "Tell us in the *comments*."
+   ]
+  ]
+ },
+ "title": "A cave where the fish can't see | NakshIQ",
+ "caption_lead": "In Kanger Valley National Park, about 40 km from Jagdalpur in Chhattisgarh's Bastar, Kutumsar cave holds blind fish in small pools on its floor. You can only go in with a guide, who takes you to the pools, though a sighting is not guaranteed; the cave closes in the monsoon (roughly June to October), and a headlamp helps. December is the time: almost no rain, so Chitrakote falls, Kanger Valley and Tirathgarh fit into one trip. A good room is ₹2,650 a night in December (₹2,000 from May to August). Skip April and May, when highs near 38°C and Chitrakote runs thin.",
+ "cost_basis": [
+  {
+   "category": "hotel-mid",
+   "season": "peak",
+   "value": 2650
+  },
+  {
+   "category": "hotel-mid",
+   "season": "low",
+   "value": 2000
+  }
+ ],
+ "facts": [
+  "HOOK, blind fish: Incredible India (Ministry of Tourism) Kutumsar Caves page 'This underground river is home to blind fishes, an evolutionary marvel adapted to life in complete darkness' (https://www.incredibleindia.gov.in/en/chhattisgarh/jagdalpur/kutumsar-caves); Wikipedia 'Kotumsar Cave': 'blind and albinic cavefish' Indoreonectes evezardi (https://en.wikipedia.org/wiki/Kotumsar_Cave); showcaves.com 'cave lakes containing blind fish' (https://www.showcaves.com/english/in/showcaves/Kutumsar.html)",
+  "Distance: Incredible India 'approximately 40 kilometres from Jagdalpur' (the one spoken distance); Wikipedia puts the park about 35 km from Jagdalpur and the cave about 10 km inside the park entrance, so 'about 40' holds",
+  "Jagdalpur 'the administrative headquarters of the Bastar district and Bastar division'; trains to Howrah, Bhubaneswar and Visakhapatnam (https://en.wikipedia.org/wiki/Jagdalpur); flights Jagdalpur-Hyderabad by IndiGo and Alliance Air (Google Flights, https://www.google.com/travel/flights/flights-from-jagdalpur-to-hyderabad.html); elevation 552 m (DB geo)",
+  "December: Wikipedia Jagdalpur climate table (1991-2020 normals) December 4.7 mm, 0.5 rainy days; DB months.12 5=10/10, who_should_go 'Those who want the year's driest weather', 'Travellers pairing the falls with Kanger Valley and Tirathgarh'",
+  "Guided entry and the fish payoff: official Kanger Valley NP site 'Numerous depressions at cave floor constitute small ponds that harbor blind [fish] ... A visit to cave is to be enjoyed with the help of compulsory guide and solar lamps' (https://kangervalley.cg.nic.in/tourist.html, read via the web.archive.org snapshot of 2026-02-10; the live site does not resolve from AU); Incredible India 'entry is allowed only with a local guide'; TripAdvisor visitor 'the guide also showed some fish which live inside the cave and are completely blind' (https://www.tripadvisor.in/Attraction_Review-g800435-d3269577-Reviews-Kailash_and_Kotumsar_Cave-Jagdalpur_Bastar_District_Chhattisgarh.html); a blogger 'We could not see any' (https://traveltwosome.com/chattisgarh-chronicles-iii/), hence 'not guaranteed'. Guided entry is on the official pages, so it is framed as 'good to know', not 'what nobody tells you'",
+  "WEAKEST CLAIM, closure window: Wikipedia 'roughly mid-June to mid-October ... closed to tourists'; showcaves 'Mid-OCT to mid-JUN'; blogs give Nov 1 reopening; the reviewer cites Dainik Jagran (18 Jun 2026) 'closed till 1 Oct' (not opened by me). Voice says only 'closes in the monsoon'; card says 'roughly June to October'",
+  "Headlamp (card and caption only): official site 'compulsory guide and solar lamps'; showcaves recommends bringing your own lamp, headlamps preferred; Incredible India mentions placed lights. So the card says 'a headlamp helps', never 'no lights' or 'bring a torch'",
+  "April and May: Wikipedia climate table mean max April 37.2°C, May 37.9°C (card 'highs near 38°C'); Wikipedia 'Chitrakote Falls' says the falls dried up in summer, April to June, after Indravati water was diverted through Jaura Nallah (https://en.wikipedia.org/wiki/Chitrakote_Falls); DB months.4 score 2 = 4/10 displayed 'Heat and a thin or dry Chitrakote', months.5 score 2 = 4/10 displayed 'Hottest month, falls low'. The voice says 'runs thin', the milder of the two",
+  "costs hotel-mid peak (months 10 to 3) typical_inr 2650; low (months 5 to 8) typical_inr 2000 (fact pack and reel-data agree); line 6's 'heat or rain' maps May to heat and June to August to the monsoon (Wikipedia June rainfall 234.9 mm)",
+  "DB ERROR FOUND: reel-data geo jagdalpur nearest_airport 'Jagdalpur Airport / Raipur (300 km)' and nearest_railhead 'Jagdalpur' carry no parseable distance for the town's own airport and station, so facts_map_reveal refuses ('fewer than two location facts') and the reel cannot open on the map (scene 1 is a photo with a hook instead, and scene 2 is a written card, not card:place). Raipur is also not '300 km' by every source (one says 234 km to Raipur airport); the town has its own airport (Maa Danteshwari, about 2 km from the centre) and railway station",
+  "NOT used: 'Chitrakote, widest waterfall in India' / 'India's Niagara' (superlative; the DB itself says 300 m in why_special and 300 ft in best_for_segments); 'Bastar Dussehra 75 days, longest in India' (superlative, and October); Tirathgarh 'swimming possible at base pools' (unchecked safety claim); Tokapal Monday haat (verified as Monday by Village Square, Outlook Traveller and others, but kept off to hold the reel to one idea); cave lighting either way (sources disagree); the cave's crawl entrance and low oxygen (blog-only); restaurant names (Aamcho Bastar Cafe etc.) and food prices",
+  "PICTURE NOTE (Commons API dry run 2026-12-09, same title filter as guide_reel.commons_photo, nothing downloaded into the asset cache; thumbnails eyeballed): s1 'Kutumsar Caves.jpg' (stalactites, the only 'kutumsar' title); s2 'Danteshwari Temple , Jagdalpur.jpg' (town temple gate); s3 'Chitrakote Falls, Chhattisgarh (December 2024).jpg' (a December photo, moderate flow); s4 'Worship Spot inside Kotumsar Cave.jpg'; s5 'Indravati River Jagdalpur Chhattisgarh India.jpg' (the river that feeds Chitrakote, calm water: never a full-flow falls under the 'runs thin' line); s6 'Tirathgarh, Jagdalpur, Bastar.jpg'. Six different pools, no repeats",
+  "SCORES (fact pack read from the live DB 2026-12-08T22:55Z): months.4 score 2, months.5 score 2, shown as 4/10 on the skip card (DB x 2); months.12 score 5, shown as 10/10. The earlier facts text wrongly read '1=2/10'; the card was right",
+  "PICTURE NOTE 2 (round 2): scene 4 is now 'Entrance of Kotumsar cave.jpg' (3000x2250, the concrete stairway down into the cave, a plain interior), not the Shivling. A real photo of the fish exists, 'Nemacheilus evezardi.jpg' ('Albinic with regressed eyes the cave adapted population'), but it is 563x384, below the renderer's 900 px floor, so no scene can use it; 'Indoreonectes keralensis.jpg' is a different species and is not used. 'Worship Spot inside Kotumsar Cave.jpg' is no longer used"
+ ],
+ "spoken_numbers": [
+  "चालीस (about 40 km to the cave)",
+  "साढ़े छब्बीस सौ (2,650)",
+  "दो हज़ार (2,000)"
+ ],
+ "cover": {
+  "style": "A",
+  "image": "photo:Kutumsar cave|kutumsar",
+  "hook": "A cave where|*the fish can't see*"
+ },
+ "revisions": [
+  "2026-12-09 review fix: skip card 4/10 kept: live DB score 2 for April and May, x2 = 4/10; the facts text that said '1=2/10' was corrected",
+  "2026-12-09 review fix: L4 'जो कोई नहीं बताता' replaced by 'जानने की बात' (guided entry is on Incredible India's own page); card kicker 'Good to know'",
+  "2026-12-09 review fix: L4 now pays off the hook: guides lead to the floor pools where the blind fish live, sightings not guaranteed (official site, TripAdvisor, blog)",
+  "2026-12-09 review fix: torch line replaced by 'A headlamp helps'",
+  "2026-12-09 review fix: closure card now 'roughly June to October'; voice says only 'in the monsoon'",
+  "2026-12-09 review fix: L4 now opens with जानने की बात, so L4 and L5 no longer both start with पर",
+  "2026-12-09 review fix: L7 is now a clean comment ask; the NakshIQ mention was dropped from the voice",
+  "2026-12-09 round 2: गुफ़ा spelled गुफा throughout the voice",
+  "2026-12-09 round 2: 'पानी के गड्ढों' (reads as potholes) replaced by 'छोटे छोटे कुंडों'",
+  "2026-12-09 round 2: scene 4 photo swapped from the cave shrine to 'Entrance of Kotumsar cave' (plain cave interior)"
+ ],
+ "music": "travel-pop-07-94",
+ "music_start": 0,
+ "scrim_top": 0.8
+}

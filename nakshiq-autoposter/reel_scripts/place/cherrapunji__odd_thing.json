@@ -1,0 +1,157 @@
+{
+ "id": "cherrapunji__odd_thing",
+ "slug": "cherrapunji",
+ "format": "odd_thing",
+ "series": "odd_thing",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-11-28, odd_thing test v4 (after 3 review rounds; wording of v4 edits not independently re-checked); batch 7: subs + picture plan added 2026-12-09",
+ "vo": {
+  "hi": [
+   "पहाड़ की एक गुफा में, दीवारों के अंदर समुद्री मछलियों की हड्डियाँ पत्थर बन चुकी हैं।",
+   "ये सोहरा, यानी चेरापूंजी की अरवाह गुफा है, और दीवारों में जमे ये निशान बताते हैं कि ये इलाक़ा कभी समुद्र के नीचे था।",
+   "ये निशान ज़्यादातर गुफा के आख़िरी हिस्से में हैं, तो गाइड के साथ जाइए, टॉर्च साथ रखिए और मज़बूत जूते पहनिए।",
+   "पहाड़ में समुद्र की निशानी! उस दोस्त को टैग कीजिए जो हर ट्रिप पर टॉर्च भूलता है।"
+  ]
+ },
+ "en_gloss": [
+  "In a hill cave, bones of sea fish inside the walls have turned to stone.",
+  "This is Arwah Cave at Sohra, that is Cherrapunji, and these marks set in the walls show this area was once under the sea.",
+  "These marks are mostly in the cave's last stretch, so go with a guide, carry a torch and wear sturdy shoes.",
+  "A trace of the sea inside a hill! Tag the friend who forgets the torch on every trip."
+ ],
+ "closer_kind": "tag",
+ "scenes": [
+  {
+   "bg": "photo:Fossils in Arwah Cave|fossils",
+   "hook": "Sea creatures<br>inside a <em>hill cave?</em>"
+  },
+  {
+   "kicker": "Once under the sea",
+   "lines": [
+    "<em>Arwah Cave</em>, Sohra (Cherrapunji), Meghalaya",
+    "Fish bones and crustacean shells, fossilised in the limestone walls",
+    "This region was once under the sea"
+   ],
+   "bg": "photo:Arwah Cave Sohra Meghalaya|meghalaya"
+  },
+  {
+   "kicker": "Before you go in",
+   "lines": [
+    "Fossils mostly toward the far end",
+    "Go with a guide",
+    "Torch and sturdy shoes"
+   ],
+   "bg": "photo:Arwah Cave interior|arwah"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "title": "Sea creatures inside a hill cave? | NakshIQ",
+ "caption_lead": "Arwah Cave, near Sohra (Cherrapunji) in Meghalaya, has fish bones and crustacean shells fossilised in its limestone walls, left from when this region was under the sea (Meghalaya Tourism). The fossils are richest towards the far end. Go with a guide, carry a torch, and wear sturdy shoes for the damp floor.",
+ "spoken_numbers": [],
+ "facts": [
+  {
+   "claim": "Fish bones and crustacean shells fossilised in the walls",
+   "source": "Incredible India / Meghalaya Tourism",
+   "quote": "crustacean shells and fish bones",
+   "status": "fetched in round-3 fact-check"
+  },
+  {
+   "claim": "A guide is essential to find them",
+   "source": "kiranabhat.com, Jan 2026",
+   "quote": "a guide not just helpful but essential",
+   "status": "fetched in round-3 fact-check"
+  },
+  {
+   "claim": "Lighting: partly lit",
+   "source": "showcaves.com says 'concrete trails, electric light'; Meghalaya Tourism 'illuminated interiors'; kiranabhat 'minimal to non-existent'",
+   "quote": "sources conflict",
+   "status": "CONFLICT; our DB says deliberately unlit. Wording 'lit in parts' matches none exactly"
+  },
+  {
+   "claim": "Area was once under the sea",
+   "source": "tourism pages only",
+   "quote": "once underwater",
+   "status": "hedged 'कहते हैं'; no geology paper found"
+  },
+  {
+   "claim": "Fossils richest toward the far end",
+   "source": "Meghalaya Tourism / showcaves (per reviewer)",
+   "quote": "(paraphrase)",
+   "status": "RE-CHECK quote"
+  }
+ ],
+ "weakest_claim": "'sea fish bones turned to stone': Meghalaya Tourism (fish bones and crustacean shells fossilised in the limestone); no geological paper found.",
+ "needs_check": [
+  "fossil photo is hand-seeded (720x960, CC0, Wann Majaw): eyeball sharpness at render"
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "Pahaad ki ek *gufa* mein,",
+    "deewaron ke andar *samudri machhliyon ki haddiyan*",
+    "*patthar* ban chuki hain."
+   ],
+   [
+    "Ye *Sohra*, yaani *Cherrapunji* ki",
+    "*Arwah gufa* hai,",
+    "aur deewaron mein jame ye nishaan",
+    "batate hain ki ye ilaaka",
+    "kabhi *samudra ke neeche* tha."
+   ],
+   [
+    "Ye nishaan zyaadatar",
+    "gufa ke *aakhiri hisse* mein hain,",
+    "to *guide ke saath* jaiye,",
+    "*torch* saath rakhiye",
+    "aur *mazboot joote* pehniye."
+   ],
+   [
+    "*Pahaad mein samudra ki nishaani!*",
+    "Us dost ko *tag* kijiye",
+    "jo har trip par *torch bhoolta* hai."
+   ]
+  ],
+  "en": [
+   [
+    "In a *hill cave*,",
+    "*bones of sea fish* inside the walls",
+    "have turned to *stone*."
+   ],
+   [
+    "This is *Arwah Cave*",
+    "at *Sohra*, that is *Cherrapunji*,",
+    "and these marks set in the walls",
+    "show this area",
+    "was once *under the sea*."
+   ],
+   [
+    "These marks are mostly",
+    "in the cave's *last stretch*,",
+    "so go *with a guide*,",
+    "carry a *torch*",
+    "and wear *sturdy shoes*."
+   ],
+   [
+    "*A trace of the sea inside a hill!*",
+    "*Tag* the friend",
+    "who *forgets the torch* on every trip."
+   ]
+  ]
+ },
+ "revisions": [
+  "2026-12-09 Claude: subs added; scene 1 now the Commons 'Fossils in Arwah Cave' photo (hand-seeded, 720x960), scene 2 the Arwah sign, scene 3 the lit interior",
+  "2026-12-09 review round: L2 no longer hedges what L1 states (the fossils show the sea, per Meghalaya Tourism); L3 'lit inside' per Meghalaya Tourism, torch kept as advice, bookish 'व' removed; L4 'पहाड़ के अंदर समुद्र' overclaim softened to 'समुद्र की निशानी'",
+  "2026-12-09 review round 2: lighting clause dropped from L3 (sources conflict; it made the torch advice contradictory); gloss aligned"
+ ],
+ "music": "cinematic-moon-walk-523",
+ "music_start": 0,
+ "cover": {
+  "style": "A",
+  "image": "photo:Fossils in Arwah Cave|fossils",
+  "hook": "Sea creatures inside|*a hill cave?*"
+ },
+ "scrim_top": 0.8
+}

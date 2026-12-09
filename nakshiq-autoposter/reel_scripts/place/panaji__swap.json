@@ -1,0 +1,173 @@
+{
+ "id": "panaji__swap",
+ "slug": "panaji",
+ "format": "swap",
+ "series": "swap",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 7 draft (replaces panaji__real_cost, now in _held_batch7)",
+ "vo": {
+  "hi": [
+   "पणजी में शाम होते ही लोग मांडवी नदी के क्रूज़ के टिकट की लाइन में लगते हैं, पर रुकिए, क्योंकि इसी नदी पर सरकारी फ़ेरी भी चलती है, और वो पैदल सवारियों के लिए मुफ़्त है।",
+   "क्रूज़ पर पीक सीज़न में भीड़ और लाइन रहती है, और टिकट में डीजे म्यूज़िक भी शामिल है, तो नदी का सुकून कम ही मिलता है।",
+   "जबकि ओल्ड गोवा में वायसरॉय आर्च के पास से दिवाड़ द्वीप की फ़ेरी चलती है, ये बस छोटी सी क्रॉसिंग है, पर असली चीज़ उस पार है।",
+   "उस पार पिएदाद गाँव में पहाड़ी पर पुराना चर्च है, धान के खेत हैं, और यहाँ सैलानी कम ही आते हैं।",
+   "बस यहाँ सुविधाएँ कम हैं, खाने की गिनी चुनी जगहें हैं, तो पानी और नाश्ता साथ रखिए, और नाच गाने वाला शो चाहिए तो वो क्रूज़ पर ही मिलेगा।",
+   "ये उसे भेजिए जो इस बार भी पणजी में क्रूज़ की लाइन में लगने वाला है।"
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "photo:Panjim Betim ferry Kushavati|kushavati",
+   "hook": "Skip the Mandovi cruise.<br>Cross the river <em>free</em>"
+  },
+  {
+   "bg": "photo:Panaji Mandovi river fishing boats|panaji fishing boats",
+   "kicker": "The evening cruise",
+   "lines": [
+    "A paid ticket",
+    "Peak season: crowds and queues",
+    "DJ music is part of the show"
+   ]
+  },
+  {
+   "bg": "photo:The Viceroy's Arch Old Goa|viceroy arch the",
+   "kicker": "The swap",
+   "big": "Divar island",
+   "lines": [
+    "Government ferry from Old Goa, near the Viceroy's Arch",
+    "A short crossing, free for foot passengers",
+    "Cars pay a small toll"
+   ]
+  },
+  {
+   "bg": "photo:Temple Tank Divar Island|divar island",
+   "kicker": "On the other side",
+   "lines": [
+    "Piedade's hilltop church",
+    "Paddy fields and old temple tanks",
+    "Few visitors"
+   ]
+  },
+  {
+   "bg": "photo:Panaji Mandovi river Arabian sea|panaji arabain",
+   "kicker": "The honest catch",
+   "lines": [
+    "Few eateries: carry water and snacks",
+    "Want music and folk dance? That's the cruise"
+   ]
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "Panaji mein *shaam* hote hi log",
+    "*Mandovi cruise* ke ticket ki *line* mein lagte hain,",
+    "par rukiye, kyunki isi nadi par *sarkaari ferry* bhi chalti hai,",
+    "aur wo *paidal sawaariyon* ke liye *muft* hai."
+   ],
+   [
+    "*Cruise* par *peak season* mein",
+    "*bheed aur line* rehti hai,",
+    "aur ticket mein *DJ music* bhi shaamil hai,",
+    "to nadi ka *sukoon* kam hi milta hai."
+   ],
+   [
+    "Jabki *Old Goa* mein *Viceroy's Arch* ke paas se",
+    "*Divar dweep* ki ferry chalti hai,",
+    "ye bas *chhoti si crossing* hai,",
+    "par *asli cheez us paar* hai."
+   ],
+   [
+    "Us paar *Piedade* gaon mein",
+    "pahaadi par *purana church* hai,",
+    "*dhaan ke khet* hain,",
+    "aur yahan *sailaani kam* hi aate hain."
+   ],
+   [
+    "Bas yahan *suvidhaayein kam* hain,",
+    "khaane ki *gini chuni* jagahein hain,",
+    "to *paani aur naashta* saath rakhiye,",
+    "aur *naach gaane wala show* chahiye to wo cruise par hi milega."
+   ],
+   [
+    "Ye usse *bhejiye*",
+    "jo is baar bhi Panaji mein",
+    "*cruise ki line* mein lagne waala hai."
+   ]
+  ],
+  "en": [
+   [
+    "In Panaji, as *evening* falls,",
+    "people *queue* for *Mandovi cruise* tickets,",
+    "but wait, because a *government ferry* runs on this river too,",
+    "and it's *free* for *foot passengers*."
+   ],
+   [
+    "The *cruise* in *peak season*",
+    "means *crowds and queues*,",
+    "and the ticket comes with *DJ music*,",
+    "so you get little of the river's *calm*."
+   ],
+   [
+    "Meanwhile from *Old Goa*, near the *Viceroy's Arch*,",
+    "a ferry runs to *Divar island*.",
+    "It's just a *short crossing*,",
+    "but the *real thing is on the other side*."
+   ],
+   [
+    "On the other side, in *Piedade* village,",
+    "there's an *old church* on the hill",
+    "and *paddy fields*,",
+    "and *few visitors* come here."
+   ],
+   [
+    "Just know it's *basic* here,",
+    "with only a *few places to eat*,",
+    "so carry *water and snacks*,",
+    "and if you want a *music and dance show*, that's the cruise."
+   ],
+   [
+    "*Send this* to whoever",
+    "is about to queue for",
+    "a *Panaji cruise* again."
+   ]
+  ]
+ },
+ "title": "Skip the Mandovi cruise: cross the river free | NakshIQ",
+ "caption_lead": "Panaji's evening Mandovi cruises are ticketed, peak season brings crowds and queues, and some reviewers say the DJ music drowns out the river. The swap: the short government ferry crossing from Old Goa, near the Viceroy's Arch, to Divar island, free for foot passengers (cars pay a small toll). On the other side, Piedade village has an old hilltop church and paddy fields, and few visitors. It is basic, with few places to eat, so carry water and snacks; if you want the music and folk dance show, that's the cruise.",
+ "cost_basis": [],
+ "facts": [
+  "SWAP SOURCE: DB trap_swaps panaji -> chorao-divar 'Skip the overcrowded Panaji river cruise (loud music, nothing to see). Instead, take the free ferry to Chorao or Divar Island'; 'Islands are basic ... Bring your own water and snacks'. The reel uses Divar only and drops 'nothing to see' (reviewers praise the river views)",
+  "Cruise, ticketed, crowds and queues in peak season: Offbeat Peak (updated 5 Oct 2026) 'it can be crowded in peak season' and 'sells out fast in peak season' (https://offbeatpeak.com/destination/sunset-cruise-goa/); TripAdvisor reviews 'quite a huge crowd ... wait for 20-30 minutes in queues to get on board'. Round 2: 'sells out fast' dropped from voice, card and caption (one source only); the voice now says crowds and queues",
+  "WEAKEST CLAIM, loud DJ: attributed to 'some reviews'. TripAdvisor review of the Goa Tourism Santa Monica cruise: operators 'tried to spice up the journey with loud music, DJ ... spoiling the peace' (https://www.tripadvisor.in/ShowUserReviews-g303877-d6609412-r311453043-Paradise_Cruises-Panjim_North_Goa_District_Goa.html, read via search summary, page returns 403; reviews mostly 2016 to 2018); Offbeat Peak's Mandovi page (updated 5 Dec 2026) says the GTDC ticket includes 'DJ music' and expects 'a lively atmosphere, particularly during weekends and the holiday season' (https://offbeatpeak.com/destination/mandovi-river-cruise/)",
+  "Free ferry: Goa River Navigation Department 'provides round the clock free ferry service to the commuters' (https://rnd.goa.gov.in/, via search snippet; site times out from AU); Divar ferries 'still free for foot passengers', the Old Goa route runs 'from Old Goa (near the Viceroy's Arch)' (Sleepless in my Dreams, updated 2026-09-25, https://www.sleeplessinmydreams.com/divar-island-goa-ferry-guide/); Gomantak Times: free for people, four-wheelers pay a minimal fee (https://www.gomantaktimes.com/ampstories/web-stories/one-of-goas-tourism-usps-is-its-ferry-rides). The Ro-Ro (Ribandar to Chorao, possible ₹50 tourist fare) is not on this route and is not mentioned",
+  "Divar: Wikipedia 'The Church of Our Lady of Compassion is located in the village of Piedade' (https://en.wikipedia.org/wiki/Divar); Sleepless in my Dreams: Divar is 'a place most visitors never get to', the church is 'worth the climb up', sluice gates protect 'the island's paddy fields', and there are 'only a few simple local eateries and bakeries', so 'carry water and snacks'. 'Few visitors' (round 2, was 'most visitors never reach') rests on the same guide's 'a place most visitors never get to' and the DB trap_swap 'Islands have almost no tourists'",
+  "Folk dance on the cruise: Offbeat Peak 'includes live Goan folk dance and music on board' (GTDC boat)",
+  "DB CONCERN (no write): the ledger has Panaji hotel-mid almost flat (peak 3,650 / shoulder 3,550 / low 3,450), while Hotel Campal, Panaji publishes Dec-Jan ₹2,800-3,500 vs May-Sep ₹1,800-2,200 for a double deluxe (https://hotelcampal.com/deluxe-room-tariff-goa/). The ledger's low-season rate looks too high; this is why the real_cost version was held",
+  "NOT used: any ₹ figure (cruise fares disagree, none in the ledger, and the swap needs none); the ferry's crossing time and frequency (sources disagree); Chorao and the Salim Ali bird sanctuary (kept to one island); 'drunk' crowds and boat fumes from single reviews; the Bonderam festival (August); the fact pack's Cumbarjua crocodile trip (unverified figures); restaurant names and food prices",
+  "PICTURE NOTE (Commons API dry run 2026-12-09, thumbnails eyeballed): s1 'New ferry Kushavati on the route connecting Panjim and Betim' (a government ferry on the Mandovi at Panaji; the hook now says 'cross the river free', not 'this ferry', because Commons has no photo of the Old Goa to Divar ferry: searches 'Divar ferry', 'Old Goa ferry Divar' return nothing); s2 'Panaji, Goa, India, Fishing boats, Mandovi River' (Commons has no cruise-boat photo, so the card names the cruise and the picture is the river); s3 'The Viceroy's Arch, Old Goa.jpg' (the ferry leaves near it); s4 'Temple Tank (Divar Island).jpg' (colour; the only Piedade church photo on Commons is black and white, so the card lists the church but the picture is the island's temple tank); s5 'Panaji, Goa, India, Arabain Sea, Mandovi River'. Five different pools, no repeats"
+ ],
+ "spoken_numbers": [],
+ "cover": {
+  "style": "C",
+  "top": "photo:Panaji Mandovi river fishing boats|panaji fishing boats",
+  "top_label": "THE CRUISE QUEUE",
+  "bottom": "photo:Temple Tank Divar Island|divar island",
+  "bottom_label": "DIVAR, FREE FERRY",
+  "hook": "Skip the Mandovi cruise:|*cross the river free*"
+ },
+ "revisions": [
+  "2026-12-09 round 2: L2 now 'crowds and queues in peak season' instead of 'sells out fast' (one source); DJ line attributed to 'some reviews'; card and caption match",
+  "2026-12-09 round 2: L3 now says it is a short crossing and the real thing is on the other side; 'free' is said once (L1), not twice",
+  "2026-12-09 round 2: L4 'most visitors never reach' softened to 'few visitors come'",
+  "2026-12-09 round 2: hook card and title now 'cross the river free', since the hook photo is the Panjim-Betim ferry, not the Divar boat (no Divar ferry photo on Commons)",
+  "2026-12-09 round 2: scene 4 black and white church swapped for the colour Divar temple tank; scene 5 now the Mandovi at Panaji; cover bottom updated",
+  "2026-12-09 review round 3 (Claude): L2 now uses Offbeat Peak (Dec 2026): DJ music is part of the cruise; old-review attribution dropped"
+ ],
+ "music": "edm-471",
+ "music_start": 0
+}

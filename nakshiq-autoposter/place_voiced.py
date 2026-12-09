@@ -50,6 +50,8 @@ SERIES_MUSIC = {
     "list_of_3": [("travel-summer-fun-970", 0), ("travel-dance-with-me-1063", 0), ("uplifting-yeah-yeah-271", 0)],
     "window": [("uplifting-reaching-out-187", 0), ("cinematic-drawing-the-sky-797", 0), ("travel-serene-view-839", 0)],
     "vs": [("travel-the-duel-617", 0), ("travel-rock-the-game-820", 0), ("travel-funky-triplets-817", 0)],
+    # odd_thing (2026-12-09): ~30 s, one strange true thing; a curious, slightly eerie bed
+    "odd_thing": [("cinematic-moon-walk-523", 0), ("cinematic-jungle-voices-92", 0), ("cinematic-silent-descent-871", 0)],
 }
 LEAD = 1.4                     # map + first beat of music before the first word
 CUT_EARLY = 0.25               # a scene's picture lands just before its line
@@ -312,6 +314,9 @@ def render(script: Path, out: Path, music: str | None = None, today: date | None
     html = TPL.read_text()
     if not map_open:      # opens on its own picture and hook: no map, the scrim on from the first frame
         html = html.replace("</style>", "  #mapwrap { display: none; } #scrim { opacity: 1 !important; }\n    </style>", 1)
+    if s.get("scrim_top"):  # a bright photo behind the hook (Arwah fossils, 2026-12-09): darken the top band
+        html = html.replace("rgba(16,13,10,.35) 0%, rgba(16,13,10,.05) 30%",
+                            f"rgba(16,13,10,{float(s['scrim_top'])}) 0%, rgba(16,13,10,{float(s['scrim_top']) * .5:.2f}) 30%", 1)
     for k, v in rep.items():
         html = html.replace("{{" + k + "}}", str(v))
     (w / "index.html").write_text(html)
@@ -334,10 +339,10 @@ def render(script: Path, out: Path, music: str | None = None, today: date | None
 # A bold hook for questions and lists, B verdict stamp for one-word verdicts, C everyone-vs-you for comparisons.
 SERIES_COVER = {"where_is_it": "A", "window": "A", "list_of_3": "A",
                 "real_cost": "B", "sos": "B", "skip": "B",
-                "swap": "C", "eat_here": "C", "hidden_gems": "C", "vs": "C"}
+                "swap": "C", "eat_here": "C", "hidden_gems": "C", "vs": "C", "odd_thing": "A"}
 SERIES_TAG = {"where_is_it": "Where is it", "window": "The window", "list_of_3": "Three places", "real_cost": "Real cost",
               "sos": "SOS", "skip": "Skip list", "swap": "The swap", "eat_here": "Eat here", "hidden_gems": "Hidden gems",
-              "vs": "This or that"}
+              "vs": "This or that", "odd_thing": "Odd but true"}
 
 
 def _cover_img(slug: str, ref: str, td: Path) -> Path:

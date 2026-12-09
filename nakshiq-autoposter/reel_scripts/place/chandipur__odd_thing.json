@@ -1,0 +1,157 @@
+{
+ "id": "chandipur__odd_thing",
+ "slug": "chandipur",
+ "format": "odd_thing",
+ "series": "odd_thing",
+ "status": "approved",
+ "month": 1,
+ "origin": "Claude, 2026-11-28, odd_thing test v4 (after 3 review rounds; wording of v4 edits not independently re-checked); batch 7: subs + picture plan added 2026-12-09",
+ "vo": {
+  "hi": [
+   "कुछ घंटे पहले जहाँ लहरें थीं, वहाँ अब लोग पैदल घूम रहे हैं।",
+   "ओडिशा के चांदीपुर में भाटे के वक़्त समुद्र तीन से पाँच किलोमीटर तक पीछे चला जाता है।",
+   "पर पानी लौटता भी तेज़ी से है, और भाटे का टाइम रोज़ बदलता है, तो उस दिन का टाइम पूछकर निकलिए, और पानी बढ़ता दिखे तो फ़ौरन लौटिए।",
+   "समुद्र तक पैदल जाना पड़े, ऐसा बीच और कहाँ देखा है? कमेंट कीजिए।"
+  ]
+ },
+ "en_gloss": [
+  "Here, where there were waves a few hours ago, people are now out walking.",
+  "At Chandipur in Odisha, at low tide the sea goes back as much as 3 to 5 km.",
+  "But the water also comes back fast, and low tide changes every day, so ask that day's time before you set out, and if the water starts rising, head back at once.",
+  "A beach where you walk to the sea: where else have you seen one? Comment below."
+ ],
+ "closer_kind": "comment",
+ "scenes": [
+  {
+   "bg": "photo:Chandipur Beach low tide|chandipur",
+   "hook": "Where waves stood<br>a few hours ago, <em>you walk</em>",
+   "crop": [
+    0.28,
+    0,
+    0.25,
+    1
+   ]
+  },
+  {
+   "kicker": "Where the sea walks out",
+   "lines": [
+    "<em>Chandipur</em>, Balasore district, Odisha",
+    "At low tide the sea pulls back up to 3 to 5 km (Odisha Tourism)",
+    "You walk out on the open sand"
+   ],
+   "bg": "photo:Chandipur sea beach Baleswar|baleswar"
+  },
+  {
+   "kicker": "Watch the tide clock",
+   "lines": [
+    "Low tide comes at a different time every day",
+    "Ask for that day's time before you set out",
+    "The water returns fast: head back as it rises"
+   ],
+   "bg": "photo:Chandipur Beach|chandipur beach"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "title": "Chandipur: the sea walks out 3 to 5 km | NakshIQ",
+ "caption_lead": "At Chandipur in Odisha the sea pulls back 3 to 5 km at low tide (Odisha Tourism), and you can walk out on the bare seabed. Low tide comes at a different time each day, so check that day's time before you go, and head back as soon as the water starts rising. There is no shade out there: take a hat and sunscreen. Red crabs show on the exposed sand. The beach is next to a DRDO missile test range, so check locally for closures on test days.",
+ "spoken_numbers": [
+  "तीन (3)",
+  "पाँच (5)"
+ ],
+ "facts": [
+  {
+   "claim": "Sea recedes up to 5 km",
+   "source": "Wikipedia Chandipur / Outlook Traveller",
+   "quote": "up to 5 kilometers",
+   "status": "fetched in round-3 fact-check; Tourism Odisha says approx 3-5 km, visitors 2-3 km; our DB says 5 km in one field and 4 km in another"
+  },
+  {
+   "claim": "Low-tide time changes daily",
+   "source": "Tourism Odisha",
+   "quote": "Do not assume low tide always occurs at the same time",
+   "status": "fetched in round-3 fact-check"
+  },
+  {
+   "claim": "Returning tide is dangerous, walk back before it rises",
+   "source": "Tourism Odisha / Eco Tour Odisha",
+   "quote": "returning tide, soft mud, channels ... dangerous",
+   "status": "fetched in round-3 fact-check (ellipsis in reviewer quote)"
+  },
+  {
+   "claim": "Parts of beach can close on missile-test days (on-screen only)",
+   "source": "travel guide June 2026; news 3 Nov 2026 (2,500 evacuated)",
+   "quote": "(not captured)",
+   "status": "RE-CHECK before it ships"
+  }
+ ],
+ "weakest_claim": "'the water returns fast': Outlook Traveller and travel guides; Odisha Tourism gives the 3 to 5 km recession (odishatourism.gov.in/en/places/chandipur-beach).",
+ "needs_check": [
+  "DRDO test-range clearances can shut the beach at short notice (reports Jun and Nov 2026): not voiced"
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "*Kuch ghante pehle*",
+    "jahan *lehrein* thin,",
+    "wahan ab log *paidal ghoom* rahe hain."
+   ],
+   [
+    "Odisha ke *Chandipur* mein",
+    "*bhaate* ke waqt samudra",
+    "*teen se paanch kilometre* tak",
+    "peechhe chala jaata hai."
+   ],
+   [
+    "Par paani *lautta bhi tezi se* hai,",
+    "aur bhaate ka *time roz badalta* hai,",
+    "to us din ka *time poochhkar* nikaliye,",
+    "aur paani badhta dikhe",
+    "to *fauran lautiye*."
+   ],
+   [
+    "*Samudra tak paidal* jaana pade,",
+    "aisa beach aur kahan dekha hai?",
+    "*Comment* kijiye."
+   ]
+  ],
+  "en": [
+   [
+    "Here, where there were *waves*",
+    "*a few hours ago*,",
+    "people are now out *walking*."
+   ],
+   [
+    "At *Chandipur* in Odisha,",
+    "at *low tide* the sea",
+    "goes back as much as *3 to 5 km*."
+   ],
+   [
+    "But the water also *comes back fast*,",
+    "and low tide *changes every day*,",
+    "so *ask that day's time* before you set out,",
+    "and if the water starts rising,",
+    "*head back at once*."
+   ],
+   [
+    "A beach where you *walk to the sea*:",
+    "where else have you seen one?",
+    "*Comment* below."
+   ]
+  ]
+ },
+ "revisions": [
+  "2026-12-09 Claude: subs added; pictures re-planned (fossil photo hand-seeded into the cache, 720x960 so a little soft at 1080 wide); unsourced missile-test card line dropped",
+  "2026-12-09 review round: distance now Odisha Tourism's '3 to 5 km' (was 'they say up to five'); L1 redundancy fixed; title no longer claims 'twice a day' (never voiced); caption crab line fixed to the exposed seabed",
+  "2026-12-09 review round 2: L1 opens on 'कुछ घंटे पहले' (redundant यहाँ dropped); 3 to 5 km shown as a maximum on subs and card (Odisha Tourism 'up to'); caption adds the test-range check"
+ ],
+ "cover": {
+  "style": "A",
+  "image": "/Users/ashishtaneja/Automation/nakshiq-veo/data/place_photos/chandipur/cover_lowtide_crop.jpg",
+  "hook": "Walk where the sea|*was hours ago?*"
+ },
+ "music": "cinematic-jungle-voices-92",
+ "music_start": 0,
+ "scrim_top": 0.75
+}

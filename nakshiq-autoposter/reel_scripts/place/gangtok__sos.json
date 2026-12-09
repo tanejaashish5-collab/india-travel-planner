@@ -1,0 +1,210 @@
+{
+ "id": "gangtok__sos",
+ "slug": "gangtok",
+ "format": "sos",
+ "series": "sos",
+ "status": "approved",
+ "month": 12,
+ "origin": "Claude, 2026-12-09, batch 7 draft",
+ "vo": {
+  "hi": [
+   "नवंबर में ही बर्फ़ ने नाथु ला के रास्ते पर नौ सौ से ज़्यादा लोगों को फँसा दिया और फ़ौज ने उन्हें निकाला, तो जाने से पहले ये बातें जान लीजिए।",
+   "पहली, नाथु ला चार हज़ार मीटर से ऊपर है और गंगटोक से कुछ ही घंटों में वहाँ पहुँच जाते हैं, तो पहला दिन गंगटोक में आराम कीजिए, और छोटे बच्चों या दिल और साँस के मरीज़ों के लिए डॉक्टर से पूछिए।",
+   "दूसरी, परमिट सिक्किम के रजिस्टर्ड ट्रैवल एजेंट से कम से कम एक दिन पहले बनता है, तो वैध फ़ोटो आईडी और पासपोर्ट साइज़ फ़ोटो साथ रखिए।",
+   "तीसरी, बर्फ़ गिरते ही छांगु झील और नाथु ला का रास्ता बंद हो सकता है, तो ये सैर आख़िरी दिन मत रखिए, और एक दिन पहले एजेंट से रास्ते का हाल पूछ लीजिए।",
+   "दिसंबर में बर्फ़ कभी भी गिर सकती है, और क्रिसमस से नए साल तक भीड़ होती है, तो परमिट और कमरा पहले से बुक कीजिए।",
+   "और जून से अगस्त मत जाइए, क्योंकि बरसात में भूस्खलन से सिलीगुड़ी वाला हाईवे बार बार बंद होता है।",
+   "इसे सेव कर लीजिए, ताकि परमिट बनवाने से पहले सब याद रहे।"
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "photo:Nathu La Pass road|nathu layered",
+   "hook": "Snow trapped <em>900+</em><br>on this road in November"
+  },
+  {
+   "kicker": "1 · Altitude",
+   "big": "4,310 m",
+   "line": "Nathu La, a few hours' drive from Gangtok",
+   "sub": "Tsomgo Lake is about 3,750 m. Rest a day in Gangtok first and sleep there after. Small kids, heart or breathing problems: ask a doctor before you go.",
+   "bg": "photo:Nathu La|nathu border"
+  },
+  {
+   "kicker": "2 · Permit",
+   "big": "At least a day ahead",
+   "line": "only through a Sikkim-registered travel agent",
+   "sub": "Carry a valid photo ID and passport photos. From January 2027 permits go through an online system that only Sikkim-registered agents can use. Nathu La: Indian citizens only, not open every day.",
+   "bg": "photo:Changu lake near nathula|changu"
+  },
+  {
+   "kicker": "3 · Snow",
+   "big": "Roads can shut",
+   "line": "to Tsomgo (Changu) Lake and Nathu La",
+   "sub": "In winter Nathu La is the first to close after fresh snow. Don't keep it for your last day, ask your agent about the road the day before, and pack full winter clothes.",
+   "bg": "photo:Baba Mandir Sikkim|baba snow"
+  },
+  {
+   "kicker": "Go in",
+   "big": "December",
+   "line": "NakshIQ score <em>8/10</em>",
+   "sub": "Snow can fall any time and shut the high road. Christmas to New Year is crowded: book your permit and room early.",
+   "bg": "photo:Gangtok from Tibet Road|gangtok tibet"
+  },
+  {
+   "kicker": "Skip",
+   "big": "June to August",
+   "line": "NakshIQ score <em>4/10</em>",
+   "sub": "Landslides shut NH10, the highway from Siliguri along the Teesta, again and again in the monsoon: several times in July and August 2025 alone.",
+   "bg": "photo:Teesta River View From Sikkim|teesta view"
+  },
+  {
+   "bg": "end"
+  }
+ ],
+ "subs": {
+  "hinglish": [
+   [
+    "*November* mein hi *barf* ne",
+    "*Nathu La* ke raaste par",
+    "*900 se zyada* logon ko phansa diya",
+    "aur *fauj* ne unhe nikaala,",
+    "to jaane se pehle",
+    "ye baatein *jaan lijiye*."
+   ],
+   [
+    "Pehli, *Nathu La* *4,000 meter* se upar hai",
+    "aur Gangtok se *kuch hi ghanton* mein wahan pahunch jaate hain,",
+    "to pehla din Gangtok mein *aaraam* kijiye,",
+    "aur chhote bachchon ya *dil aur saans* ke mareezon ke liye",
+    "*doctor* se poochhiye."
+   ],
+   [
+    "Doosri, *permit*",
+    "Sikkim ke *registered travel agent* se",
+    "*kam se kam ek din pehle* banta hai,",
+    "to *valid photo ID* aur passport size photo",
+    "saath rakhiye."
+   ],
+   [
+    "Teesri, *barf* girte hi",
+    "*Changu jheel* aur Nathu La ka raasta",
+    "*band* ho sakta hai,",
+    "to ye sair *aakhiri din* mat rakhiye,",
+    "aur ek din pehle *agent se raaste ka haal* poochh lijiye."
+   ],
+   [
+    "December mein *barf kabhi bhi* gir sakti hai,",
+    "aur *Christmas se naye saal* tak *bheed* hoti hai,",
+    "to permit aur kamra *pehle se book* kijiye."
+   ],
+   [
+    "Aur *June se August* mat jaaiye,",
+    "kyunki barsaat mein *bhooskhalan* se",
+    "Siliguri waala *highway*",
+    "*baar baar band* hota hai."
+   ],
+   [
+    "Ise *save* kar lijiye,",
+    "taaki *permit* banwaane se pehle",
+    "sab yaad rahe."
+   ]
+  ],
+  "en": [
+   [
+    "Back in *November*, *snow* trapped",
+    "*more than 900* people",
+    "on the road to *Nathu La*",
+    "and the *Army* brought them out,",
+    "so before you go,",
+    "*know this*."
+   ],
+   [
+    "One: *Nathu La* is above *4,000 metres*",
+    "and a few hours' drive from Gangtok,",
+    "so *rest* your first day in Gangtok,",
+    "and for small kids or anyone with *heart or breathing* problems,",
+    "ask a *doctor*."
+   ],
+   [
+    "Two: the *permit* is made",
+    "through a *Sikkim-registered travel agent*",
+    "*at least a day ahead*,",
+    "so carry a *valid photo ID*",
+    "and passport photos."
+   ],
+   [
+    "Three: once *snow* falls,",
+    "the road to *Changu Lake* and Nathu La",
+    "can *shut*,",
+    "so don't keep this trip for your *last day*,",
+    "and ask your *agent* about the road the day before."
+   ],
+   [
+    "In December *snow can fall any time*,",
+    "and *Christmas to New Year* is *crowded*,",
+    "so *book* your permit and room early."
+   ],
+   [
+    "And don't come *June to August*,",
+    "because in the rains *landslides*",
+    "shut the *highway from Siliguri*",
+    "*again and again*."
+   ],
+   [
+    "*Save this*",
+    "so you remember it all",
+    "*before you apply for the permit*."
+   ]
+  ]
+ },
+ "title": "Snow trapped 900 on the Nathu La road | NakshIQ",
+ "caption_lead": "Going from Gangtok to Tsomgo (Changu) Lake and Nathu La this winter? In November 2026 heavy snow stranded more than 900 tourists and locals at Nathu La, Baba Mandir and Tsomgo, and the Army brought them out. Nathu La is at 4,310 m (Tsomgo about 3,750 m) and a few hours' drive from Gangtok at 1,650 m, so rest a day in Gangtok first and ask a doctor about small kids or anyone with heart or breathing problems. The protected area permit is made at least a day ahead through a Sikkim-registered travel agent, and from January 2027 through an online system only those agents can use: carry a valid photo ID and passport photos. Nathu La is for Indian citizens only, is not open every day, and in winter is the first to close after fresh snow, so never keep it for your last day and ask your agent about the road the day before. Christmas to New Year is crowded, so book early. Skip June to August, when landslides shut the highway from Siliguri again and again.",
+ "cost_basis": [],
+ "facts": [
+  "HOOK web check 2026-12-09: The Tribune / PTI, 'Army rescues over 900 tourists, locals stranded by snow in Sikkim's Nathula region' (tribuneindia.com/news/india/army-rescues-over-900-tourists-locals-stranded-by-snow-in-sikkims-nathula-region), dated 13 Nov 2026: Trishakti Corps 'rescued over 900 tourists and locals' stranded at Nathula, Baba Mandir and Tsomgo Lake after heavy snow. Voiced as 'नवंबर में ही' (back in November), true whether it posts in December or January. Earlier December strandings on the same road: 28 Dec 2018 over 3,000 (thelogicalindian.com/army-rescues-tourists), 27 Dec 2019 about 1,700 (deccanherald.com army-rescues-1700-tourists-at-nathu-la-789489)",
+  "Altitude: Wikipedia Nathu La (en.wikipedia.org/wiki/Nathu_La): 4,310 m, 52 to 54 km east of Gangtok; Wikipedia Lake Tsomgo: about 3,753 m; Gangtok 1,650 m (fact pack). 'Rapid ascent from Gangtok to Nathu La in just 2-3 hours' (discoverwithdheeraj.com/gangtok-nathu-la-travel-guide). The voice now ties 'चार हज़ार मीटर से ऊपर' to Nathu La only; the cover stamp reads 4,310 M",
+  "Altitude advice: fact pack persona elderly 'Tsomgo (3780m) and Nathu La (4310m) are altitude risks ... return to 1650m for sleep'; persona family 'Avoid Nathu La for kids under 14'. Web: daytrio.com/guides/sikkim-with-kids-or-parents (acclimatise in Gangtok first, sleep low, ask your doctor before any high leg); akkcrusier.com Nathu La guide: people with heart or respiratory conditions, pregnant women and very young children should consult a doctor. Voice says rest the first day and ask a doctor; it does not give an age",
+  "Permit: Wikipedia Nathu La: 'permit, which must be obtained one day in advance in Gangtok', Indian citizens only; chalbanjare.com/blog/sikkim/complete-permit-guide-for-sikkim: through a travel agency registered with Sikkim Tourism; some operators ask 2 to 3 days or 72 hours ahead, so the voice says 'कम से कम एक दिन पहले'. New system: deeparrival.com/news/sikkim-online-tourist-permits-january-1-2027, travtalkindia.com 'Sikkim to begin digital permit registration for travel agencies from 6 December' and northeastlivetv.com: Integrated Online Single Window Permit System live 1 January 2027, only Sikkim-registered agents can apply, covers Tsomgo, Nathu La, Baba Mandir and North Sikkim. ID: sources disagree on Aadhaar and none states 'original', so the voice says 'वैध फ़ोटो आईडी'. I found no rule change dated 1 October 2026 (searched); the card cites only the 1 January 2027 system",
+  "Snow closures: fact pack months.12 skip_reason 'Nathu La and Tsomgo can shut for a day or more after snow, and the week around Christmas and New Year is crowded'; who_should_avoid 'Anyone who needs a guaranteed Tsomgo or Nathu La day'; crowd_calendar 'Tsomgo Lake permit queues can be 2+ hours in peak'",
+  "Skip June to August: reel-data months 6, 7, 8 score 2 = 4/10 'wait' ('Landslides can cut NH10, the highway to Siliguri'; 'Landslides and a high Teesta can block NH10'). Web, 2025 monsoon: outlooktraveller.com and arunachal24.in (18 Jul, Birik Dara slide cut the road), eastmojo.com (29 to 30 Jul, Teesta flooded NH10 at 29 Mile), NH10 reopened about 9 Aug after an eight-day closure and shut again the next day, newsonair.gov.in (17 Aug, reopened after six days). Voice now generic, 'बरसात में ... बार बार बंद होता है' (2025 above; the reviewer also reports 2026 closures on 25 Jun, 9 Jul, 18 Sep and Rangpo to Ranipool 17 to 19 Jul, not re-checked here); card cites only the 2025 record",
+  "December: reel-data months.12 score 4 = 8/10; months.12 skip_reason 'Nathu La and Tsomgo can shut for a day or more after snow, and the week around Christmas and New Year is crowded'. 'More clear days' CUT (only our DB note 'clear and cold' backed it)",
+  "NOT used: Nathu La open days (Wikipedia says Thursday to Sunday; SOTC, TourAdviser and other 2025 to 2026 guides say Wednesday to Sunday, closed Monday and Tuesday): conflicting, so the card says only 'not open every day: ask your agent'; 'no self-drive beyond Tsomgo' (one source only); permit fee (sources give ₹200, ₹500 per person or per vehicle); the hospital (fact pack STNM, km 0, is in Gangtok itself, not a useful SOS number); 'Sikkim India's cleanest state' and 'MG Marg one of the best-designed public spaces' (superlatives); trap swaps to Ravangla and Yuksom (another reel); monastery masked dance dates (lunar, not checked)",
+  "DB NOTE (not an error, a gap): fact pack kids.min_recommended_age 4 and persona family 'Tsomgo Lake day trip is doable for kids 10+ ... Avoid Nathu La for kids under 14' give no source; the reel avoids both ages",
+  "PICTURES checked 2026-12-09 (Commons API, same filters as guide_reel.commons_photo, thumbnails eyeballed): s1 'Nathu La Pass - Layered Road.jpg' (hairpin road with snow patches and vehicles: the road the hook is about), s2 'Nathu La Border.jpg' (border post at altitude), s3 'Changu lake near nathula.jpg' (Tsomgo in snow), s4 'Baba Mandir Snow.jpg' (snow on the Nathu La road), s5 'Teesta River View From Sikkim.jpg' (the Teesta gorge with scarred slopes, the valley NH10 follows; it does not claim to show a landslide), s6 'Gangtok from Tibet Road.jpg' (the city on a clear day). Six different files. Rejected: ''Yak Rides' at Tsomgo lake' (people and a yak as the subject)",
+  "Nathu La in December, web check 2026-12-10: discoverwithdheeraj.com/sikkim-in-winter-2026-27: Nathu La is the first to close after fresh snow, then Baba Mandir, then Tsomgo; open to Indians on days without heavy snow; permits suspended on heavy-snow days. airial.travel says closed December to March, contradicted by The Week's count of 6,080 tourists at Nathu La on 28 Dec 2025 (as reported in the same guide). So the voice and cards never say it is open; they say the road can shut, it is not open every day, and to ask the agent the day before",
+  "NOT used: NH10 Coronation Bridge to Rangpo night closure 9 pm to 6 am, reported until 13 Dec 2026 (northeastindiaconnect, deeparrival): ends before the ~18 Dec post date"
+ ],
+ "spoken_numbers": [
+  "नौ सौ (900 stranded, Nov 2026)",
+  "चार हज़ार (4,000 m altitude)"
+ ],
+ "cover": {
+  "style": "B",
+  "image": "photo:Nathu La Pass road|nathu layered",
+  "line": "Snow trapped 900 on this road",
+  "stamp": "4,310 M",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "revisions": [
+  "2026-12-10 review (fact-check): line 2 'above 4,000 m within a few hours' now names Nathu La only; card big '4,310 m' with Tsomgo about 3,750 m; cover stamp '4,000 M' -> '4,310 M'",
+  "2026-12-10 review (fact-check): 'एक दिन पहले' -> 'कम से कम एक दिन पहले'; 'ओरिजिनल फ़ोटो आईडी' -> 'वैध फ़ोटो आईडी'; card and caption add the 1 January 2027 online agent-only system. No 1 October 2026 rule found, so none is cited",
+  "2026-12-10 review (fact-check): landslide line softened: 'can shut ... closed several times last monsoon'; card no longer says 'for days at a time in July and August'",
+  "2026-12-10 review (reader): title 'Know this first' -> 'Snow trapped 900 on the Nathu La road'",
+  "2026-12-10 review (reader): line 6 'आसमान साफ़ रहता है' -> 'साफ़ दिन ज़्यादा मिलते हैं, पर बर्फ़ कभी भी गिर सकती है'",
+  "2026-12-10 review (reader): line 2 'दिल के मरीज़' -> 'दिल और साँस के मरीज़', matching the card",
+  "2026-12-10 review (reader): s5 picture 'Gangtok weather.jpg' (the city) -> 'Teesta River View From Sikkim.jpg' under the landslide line",
+  "2026-12-10 trim to about 800 characters: line 1 drops 'दिसंबर में'; line 5 keeps only the past-tense record ('last monsoon ... several times')",
+  "2026-12-10 round 2: line 1 'इसी नवंबर बर्फ़ ने' -> 'नवंबर में ही बर्फ़ ने'",
+  "2026-12-10 round 2: line 5 'पिछली बरसात में' (would mean 2026 by December 2026) -> generic 'बरसात में ... बार बार बंद होता है'; card keeps the dated 2025 record",
+  "2026-12-10 round 2: Nathu La's December access is uncertain: line 4 adds 'ask your agent about the road the day before'; card 3 says it shuts first after fresh snow",
+  "2026-12-10 round 2: permit card and caption 'From 1 January 2027' -> 'From January 2027' so it stays true after New Year",
+  "2026-12-10 round 2: 'more clear days' cut from line 6, card and caption (only the DB note backed it)",
+  "2026-12-09 review round 3 (Claude): December line now follows the snow line, June-August moved last before the closer (scenes and subs reordered with it); 'मत जाइए'; L2 says Nathu La is reached in a few hours"
+ ],
+ "music": "cinematic-the-journey-543",
+ "music_start": 20,
+ "scrim_top": 0.8
+}
