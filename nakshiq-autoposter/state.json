@@ -36,17 +36,12 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-09",
-    "PdMu0_evening": "2026-12-09",
-    "PdMu0_carousel": "2026-12-09",
-    "PdMu0_infographic": "2026-12-08"
+    "PdMu0": "2026-12-10",
+    "PdMu0_evening": "2026-12-10",
+    "PdMu0_carousel": "2026-12-09"
   },
-  "last_sync": "2026-12-09T00:49:24.297851+00:00",
+  "last_sync": "2026-12-10T05:09:18.996340+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "puri",
-      "date": "2026-11-25"
-    },
     {
       "destination_id": "corbett-national-park",
       "date": "2026-11-26"
@@ -178,6 +173,10 @@
     {
       "destination_id": "puri",
       "date": "2026-12-09"
+    },
+    {
+      "destination_id": "nashik",
+      "date": "2026-12-10"
     }
   ],
   "posted_formats": {
@@ -205,7 +204,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "data_carousel",
       "v2_tourist_trap_split",
       "score_card",
       "score_card",
@@ -225,7 +223,8 @@
       "score_card",
       "v4_dw_architecture_detail_deep_dive",
       "v3_tl_editorial_listicle",
-      "score_card"
+      "score_card",
+      "v2_local_knows"
     ]
   },
   "post_log": [
@@ -13223,6 +13222,17 @@
       "destination": "puri",
       "format": "carousel.persona",
       "media_id": "carousel_persona_2026-12-09"
+    },
+    {
+      "timestamp": "2026-12-10T05:09:40.799054+00:00",
+      "date": "2026-12-10",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "OBdhR",
+      "destination": "nashik",
+      "format": "v2_local_knows",
+      "has_media": true,
+      "media_id": "v2_local_knows-nashik.png"
     }
   ],
   "theme_usage": {
@@ -13552,7 +13562,8 @@
         "2026-12-03"
       ],
       "old-goa": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-10"
       ],
       "diamond-triangle": [
         "2026-12-04"
@@ -13584,7 +13595,8 @@
         "2026-12-07"
       ],
       "nashik": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-10"
       ]
     },
     "morning_formats": {
@@ -13773,7 +13785,8 @@
         "2026-06-16",
         "2026-06-21",
         "2026-09-24",
-        "2026-10-29"
+        "2026-10-29",
+        "2026-12-10"
       ],
       "v2_weekend_escape_map": [
         "2026-06-03",
@@ -14054,6 +14067,9 @@
       ],
       "osian": [
         "2026-12-09"
+      ],
+      "nashik": [
+        "2026-12-10"
       ]
     },
     "audience_tags": {
@@ -14241,6 +14257,9 @@
       ],
       "mahabharata-trail": [
         "2026-12-08"
+      ],
+      "unesco-north-india": [
+        "2026-12-10"
       ]
     },
     "collection_carousel_dests:best-honeymoon": {
@@ -14378,6 +14397,11 @@
       "sarahan": [
         "2026-10-22"
       ]
+    },
+    "collection_carousel_dests:unesco-north-india": {
+      "old-goa": [
+        "2026-12-10"
+      ]
     }
   },
   "infographic": {
@@ -14392,8 +14416,8 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "kashid",
-    "collection": "mahabharata-trail"
+    "shared_best": "shirdi",
+    "collection": "unesco-north-india"
   },
   "manual_skip_dests": {},
   "data_carousel_floor_last": "2026-12-04",

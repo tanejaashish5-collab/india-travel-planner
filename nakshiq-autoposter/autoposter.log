@@ -36731,3 +36731,70 @@ Date range: 2026-04-15 → 2026-12-09
 2026-12-09 22:40:06  INFO      [facebook/Nakshiq] ✅ carousel published (persona) · post_id=oM55I
 2026-12-09 22:40:06  INFO      Carousel run complete (fmt=persona, posted=True).
 2026-12-09 22:40:06  INFO      ════════════════════════════════════════════════════════════
+2026-12-10 05:08:56  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-10 05:08:56  INFO      ════════════════════════════════════════════════════════════
+2026-12-10 05:08:56  INFO      Nakshiq Autoposter · EVENING · 2026-12-10 · weekday=3
+2026-12-10 05:08:56  INFO      ════════════════════════════════════════════════════════════
+2026-12-10 05:08:56  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-10 05:09:04  WARNING   destinations_full month=4 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:06  WARNING   destinations_full month=6 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:10  WARNING   destinations_full month=10 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:10  WARNING   destinations_full month=11 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:11  WARNING   Nakshiq [traps] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:15  WARNING   Nakshiq [routes] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:15  WARNING   Nakshiq [treks] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:17  WARNING   Nakshiq [emergency] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:17  WARNING   Nakshiq [viral_eats] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:17  WARNING   Nakshiq [hidden_gems] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:17  WARNING   Nakshiq [arrival] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:18  WARNING   Nakshiq [women_solo] fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:18  INFO      Synced → 20 destinations · 0 traps · 3 articles · 0 routes · 0 treks · 100 eateries · 100 stays · 0 sos · 0 viral · 79 camping · 0 gems · total catalog=533
+2026-12-10 05:09:19  INFO      brand_stamp: registered 392 destinations for overlay lookup
+2026-12-10 05:09:20  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-10 05:09:20  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-10 05:09:21  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-10 05:09:21  WARNING   destinations_full month=1 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:21  WARNING   destinations_full month=2 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:21  WARNING   destinations_full month=3 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:21  WARNING   destinations_full month=4 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:23  WARNING   destinations_full month=7 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:24  WARNING   destinations_full month=9 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:26  WARNING   destinations_full month=11 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:26  WARNING   destinations_full month=12 fetch failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 05:09:26  INFO      [csv_formats] 21/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-10 05:09:26  INFO      Evening format (balance→anti_trap): v2_local_knows [0% vs target 15%] (0/15 never featured)
+2026-12-10 05:09:26  INFO      Formats — IG: v2_local_knows  ·  FB: v2_local_knows  ·  Story: collection_spotlight
+2026-12-10 05:09:26  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 50
+2026-12-10 05:09:26  INFO      Fingerprint dedup snapshot — 46 dests in 7d · 106 (dest,fmt) pairs in 30d · 256 media in 60d
+2026-12-10 05:09:26  INFO      Collection locked: UNESCO World Heritage Sites of India (67/100 never featured)
+2026-12-10 05:09:27  INFO      Shared best destination locked: Shirdi
+2026-12-10 05:09:27  INFO      Carousel locked (collection_spotlight): old-goa
+2026-12-10 05:09:27  INFO      [facebook/Nakshiq] Generating v2_local_knows post...
+2026-12-10 05:09:27  INFO      v2_local_knows: darjeeling has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: coorg has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: kalimpong has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: achabal has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: hampi has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: tungnath has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: madurai.mp4 in 60-day media window — SKIPPING
+2026-12-10 05:09:27  INFO      v2_local_knows: gurez-valley has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: munnar has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: anandpur-sahib has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: mathura has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: chopta has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: munsiyari has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: kasol has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: pahalgam has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: leh has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-10 05:09:27  INFO      v2_local_knows: ozar.mp4 in 60-day media window — SKIPPING
+2026-12-10 05:09:27  INFO      v2_local_knows: colva-benaulim.mp4 in 60-day media window — SKIPPING
+2026-12-10 05:09:27  INFO      [facebook/Nakshiq] Caption ready (594 chars, dest=nashik)
+2026-12-10 05:09:27  INFO      [facebook/Nakshiq] dynamic render: 1 slide(s) for v2_local_knows → uploading...
+2026-12-10 05:09:27  INFO          Requesting upload URL for v2_local_knows-nashik.png (77,330 bytes, image/png)
+2026-12-10 05:09:28  INFO          Uploading to R2 (timeout=120s)...
+2026-12-10 05:09:29  INFO          R2 PUT OK. Confirming...
+2026-12-10 05:09:30  INFO          Media ready: bEQON (77,330 bytes · v2_local_knows-nashik.png)
+2026-12-10 05:09:30  INFO      [facebook/Nakshiq] Publishing feed post...
+2026-12-10 05:09:40  INFO      [facebook/Nakshiq] ✅ Published · Outstand=OBdhR · Platform=1040562729145369_122131837112700092
+2026-12-10 05:09:40  INFO      State saved. Run complete.
+2026-12-10 05:09:40  INFO      ════════════════════════════════════════════════════════════
