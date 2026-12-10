@@ -36798,3 +36798,10 @@ Date range: 2026-04-15 → 2026-12-09
 2026-12-10 05:09:40  INFO      [facebook/Nakshiq] ✅ Published · Outstand=OBdhR · Platform=1040562729145369_122131837112700092
 2026-12-10 05:09:40  INFO      State saved. Run complete.
 2026-12-10 05:09:40  INFO      ════════════════════════════════════════════════════════════
+2026-12-10 18:35:25  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-10 18:35:25  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-10 18:35:49  INFO          Requesting upload URL for kohima__guide_m12.mp4 (16,098,250 bytes, video/mp4)
+2026-12-10 18:35:52  INFO          Uploading to R2 (timeout=300s)...
+2026-12-10 18:36:00  INFO          R2 PUT OK. Confirming...
+2026-12-10 18:36:04  INFO          Media ready: eyMbu (16,098,250 bytes · kohima__guide_m12.mp4)
+2026-12-10 18:36:15  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
