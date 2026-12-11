@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-10",
-    "PdMu0_evening": "2026-12-10",
+    "PdMu0": "2026-12-11",
+    "PdMu0_evening": "2026-12-11",
     "PdMu0_carousel": "2026-12-11"
   },
-  "last_sync": "2026-12-10T05:09:18.996340+00:00",
+  "last_sync": "2026-12-11T07:15:06.210089+00:00",
   "posted_destinations": [
     {
       "destination_id": "ooty",
@@ -161,6 +161,10 @@
     {
       "destination_id": "srirangam",
       "date": "2026-12-11"
+    },
+    {
+      "destination_id": "ganpatipule",
+      "date": "2026-12-11"
     }
   ],
   "posted_formats": {
@@ -188,7 +192,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "v2_tourist_trap_split",
       "score_card",
       "score_card",
       "score_card",
@@ -208,7 +211,8 @@
       "v4_dw_architecture_detail_deep_dive",
       "v3_tl_editorial_listicle",
       "score_card",
-      "v2_local_knows"
+      "v2_local_knows",
+      "score_card"
     ]
   },
   "post_log": [
@@ -13253,6 +13257,17 @@
       "destination": "srirangam",
       "format": "carousel.festival",
       "media_id": "carousel_festival_2026-12-11"
+    },
+    {
+      "timestamp": "2026-12-11T07:15:52.691531+00:00",
+      "date": "2026-12-11",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "AvPtl",
+      "destination": "ganpatipule",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "ganpatipule.mp4"
     }
   ],
   "theme_usage": {
@@ -13596,7 +13611,8 @@
         "2026-12-09"
       ],
       "ganpatipule": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-11"
       ],
       "nalsarovar": [
         "2026-12-05"
@@ -13793,7 +13809,8 @@
         "2026-12-03",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-11"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -14090,6 +14107,9 @@
       ],
       "nashik": [
         "2026-12-10"
+      ],
+      "ganpatipule": [
+        "2026-12-11"
       ]
     },
     "audience_tags": {
@@ -14167,7 +14187,8 @@
         "2026-11-13",
         "2026-11-20",
         "2026-11-27",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-11"
       ]
     },
     "collections": {
@@ -14436,7 +14457,7 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "shirdi",
+    "shared_best": "mollem",
     "collection": "unesco-north-india"
   },
   "manual_skip_dests": {},

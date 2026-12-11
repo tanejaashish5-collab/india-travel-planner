@@ -36930,3 +36930,37 @@ Date range: 2026-04-15 → 2026-12-10
 2026-12-11 00:26:50  INFO      Carousel run complete (fmt=festival, posted=True).
 2026-12-11 00:26:50  INFO      ════════════════════════════════════════════════════════════
 2026-12-11 06:33:59  INFO      LEGACY REELS OFF (nakshiq-autoposter/LEGACY_REELS_OFF) — --yt-short stands down
+2026-12-11 07:14:20  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-11 07:14:20  INFO      ════════════════════════════════════════════════════════════
+2026-12-11 07:14:20  INFO      Nakshiq Autoposter · EVENING · 2026-12-11 · weekday=4
+2026-12-11 07:14:20  INFO      ════════════════════════════════════════════════════════════
+2026-12-11 07:14:20  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-11 07:15:06  INFO      Synced → 20 destinations · 100 traps · 2 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-11 07:15:06  INFO      brand_stamp: registered 440 destinations for overlay lookup
+2026-12-11 07:15:09  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-11 07:15:09  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-11 07:15:09  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-11 07:15:27  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-11 07:15:27  INFO      [diversity] feed: 37 → 33 options · cooldown dropped 4 (carousel, pillar:anti_trap, pillar:scenario_eat_here, pillar:scenario_guide, pillar:scenario_skip seen <2d)
+2026-12-11 07:15:27  INFO      Evening format (balance→verification): confidence_intel [14% vs target 35%] (0/15 never featured)
+2026-12-11 07:15:27  INFO      Formats — IG: confidence_intel  ·  FB: confidence_intel  ·  Story: reality_check  ·  Audience: adventurers
+2026-12-11 07:15:27  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 50
+2026-12-11 07:15:27  INFO      Audience filter 'adventurers' → no matches, using full pool.
+2026-12-11 07:15:27  INFO      Fingerprint dedup snapshot — 47 dests in 7d · 108 (dest,fmt) pairs in 30d · 256 media in 60d
+2026-12-11 07:15:30  INFO      Shared best destination locked: Mollem (Bhagwan Mahavir Sanctuary)
+2026-12-11 07:15:30  INFO      [facebook/Nakshiq] Generating confidence_intel post...
+2026-12-11 07:15:30  INFO      confidence_intel for Mollem (Bhagwan Mahavir Sanctuary): only 0 card rows — SKIPPING
+2026-12-11 07:15:30  WARNING   [facebook/Nakshiq] confidence_intel: mollem inside its cooldown (in-season pool exhausted) — relaxed to stalest dest 'ganpatipule' as score_card to keep the slot live.
+2026-12-11 07:15:30  INFO      [facebook/Nakshiq] Caption ready (510 chars, dest=ganpatipule)
+2026-12-11 07:15:30  INFO      [facebook/Nakshiq] Video available — uploading for Reel  (evening mode)...
+2026-12-11 07:15:30  INFO          Downloading: https://pub-bcda9bac2f63408880ee3f23aa3548e5.r2.dev/ganpatipule.mp4?v=20260915
+2026-12-11 07:15:32  INFO          Brand-stamp applied: ganpatipule.mp4 (6,242,436 → 2,920,247 bytes)
+2026-12-11 07:15:32  INFO          Requesting upload URL for ganpatipule.mp4 (2,920,247 bytes, video/mp4)
+2026-12-11 07:15:34  INFO          Uploading to R2 (timeout=300s)...
+2026-12-11 07:15:36  INFO          R2 PUT OK. Confirming...
+2026-12-11 07:15:38  INFO          Media ready: 7ORL5 (2,920,247 bytes · ganpatipule.mp4)
+2026-12-11 07:15:38  INFO      [facebook/Nakshiq] Publishing Reel...
+2026-12-11 07:15:43  WARNING   [facebook/Nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-11 07:15:52  INFO      [facebook/Nakshiq] ✅ Published · Outstand=AvPtl · Platform=1498185549107654
+2026-12-11 07:15:52  INFO      State saved. Run complete.
+2026-12-11 07:15:52  INFO      ════════════════════════════════════════════════════════════
