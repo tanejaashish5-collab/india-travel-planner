@@ -37017,3 +37017,19 @@ Date range: 2026-04-15 → 2026-12-10
 2026-12-11 09:19:41  INFO      
 Date range: 2026-04-15 → 2026-12-11
 2026-12-11 09:19:41  INFO      ════════════════════════════════════════════════════════════
+2026-12-12 01:35:30  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-12 01:35:30  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-12 01:35:40  INFO          Requesting upload URL for kutch__window__voiced__hinglish.mp4 (34,700,669 bytes, video/mp4)
+2026-12-12 01:35:43  INFO          Uploading to R2 (timeout=300s)...
+2026-12-12 01:35:59  INFO          R2 PUT OK. Confirming...
+2026-12-12 01:36:03  INFO          Media ready: 26mnD (34,700,669 bytes · kutch__window__voiced__hinglish.mp4)
+2026-12-12 01:36:03  INFO          Requesting upload URL for kutch__window__voiced__cover.jpg (529,053 bytes, image/jpeg)
+2026-12-12 01:36:06  INFO          Uploading to R2 (timeout=120s)...
+2026-12-12 01:36:09  INFO          R2 PUT OK. Confirming...
+2026-12-12 01:36:13  INFO          Media ready: OiTPj (529,053 bytes · kutch__window__voiced__cover.jpg)
+2026-12-12 01:36:22  WARNING   [instagram/nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-12 01:37:57  INFO          Requesting upload URL for hyderabad__eat_here__voiced__en.mp4 (68,168,951 bytes, video/mp4)
+2026-12-12 01:38:00  INFO          Uploading to R2 (timeout=300s)...
+2026-12-12 01:38:30  INFO          R2 PUT OK. Confirming...
+2026-12-12 01:38:33  INFO          Media ready: AdRp3 (68,168,951 bytes · hyderabad__eat_here__voiced__en.mp4)
+2026-12-12 01:38:44  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
