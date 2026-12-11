@@ -38,30 +38,10 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-10",
     "PdMu0_evening": "2026-12-10",
-    "PdMu0_carousel": "2026-12-09"
+    "PdMu0_carousel": "2026-12-11"
   },
   "last_sync": "2026-12-10T05:09:18.996340+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "corbett-national-park",
-      "date": "2026-11-26"
-    },
-    {
-      "destination_id": "ooty",
-      "date": "2026-11-26"
-    },
-    {
-      "destination_id": "mandrem",
-      "date": "2026-11-26"
-    },
-    {
-      "destination_id": "lonar-crater",
-      "date": "2026-11-26"
-    },
-    {
-      "destination_id": "amritsar",
-      "date": "2026-11-26"
-    },
     {
       "destination_id": "ooty",
       "date": "2026-11-27"
@@ -177,6 +157,10 @@
     {
       "destination_id": "nashik",
       "date": "2026-12-10"
+    },
+    {
+      "destination_id": "srirangam",
+      "date": "2026-12-11"
     }
   ],
   "posted_formats": {
@@ -13233,6 +13217,42 @@
       "format": "v2_local_knows",
       "has_media": true,
       "media_id": "v2_local_knows-nashik.png"
+    },
+    {
+      "timestamp": "2026-12-10T07:36:26.406631+00:00",
+      "date": "2026-12-10",
+      "platform": "youtube",
+      "post_id": "OBdVG",
+      "destination": "kohima",
+      "format": "scenario_guide",
+      "media_id": "eyMbu"
+    },
+    {
+      "timestamp": "2026-12-10T14:37:51.756369+00:00",
+      "date": "2026-12-10",
+      "platform": "instagram",
+      "post_id": "aATd7",
+      "destination": "hyderabad",
+      "format": "scenario_eat_here",
+      "media_id": "8KGH5"
+    },
+    {
+      "timestamp": "2026-12-10T14:38:44.421513+00:00",
+      "date": "2026-12-10",
+      "platform": "youtube",
+      "post_id": "R157B",
+      "destination": "ziro-valley",
+      "format": "scenario_skip",
+      "media_id": "rjFcC"
+    },
+    {
+      "timestamp": "2026-12-11T00:26:50.327372+00:00",
+      "date": "2026-12-11",
+      "platform": "facebook",
+      "post_id": "GPC9N",
+      "destination": "srirangam",
+      "format": "carousel.festival",
+      "media_id": "carousel_festival_2026-12-11"
     }
   ],
   "theme_usage": {
@@ -14467,7 +14487,15 @@
       "Wayanad Food Festival",
       "Varkala Sivagiri Pilgrimage",
       "Kovalam Literary Festival",
-      "Margazhi Music Season"
+      "Margazhi Music Season",
+      "Vaikunta Ekadashi",
+      "Chettinad Heritage Walk Festival",
+      "Vaikuntha Ekadasi",
+      "Vizag Utsav / Deccan Festival",
+      "Vaikuntha Ekadasi at Bhadrachalam",
+      "Christmas at Medak Cathedral",
+      "Dandari / Gusadi Dance Festival",
+      "Konark Dance Festival"
     ],
     "collection": [
       "dwadasa-jyotirlinga",
