@@ -37185,3 +37185,19 @@ Date range: 2026-04-15 → 2026-12-11
 2026-12-12 09:38:18  INFO      
 Date range: 2026-04-15 → 2026-12-12
 2026-12-12 09:38:18  INFO      ════════════════════════════════════════════════════════════
+2026-12-13 01:35:16  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-13 01:35:16  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-13 01:35:16  INFO          Requesting upload URL for cherrapunji__odd_thing__voiced__hinglish.mp4 (23,098,154 bytes, video/mp4)
+2026-12-13 01:35:20  INFO          Uploading to R2 (timeout=300s)...
+2026-12-13 01:35:30  INFO          R2 PUT OK. Confirming...
+2026-12-13 01:35:33  INFO          Media ready: 358Yl (23,098,154 bytes · cherrapunji__odd_thing__voiced__hinglish.mp4)
+2026-12-13 01:35:34  INFO          Requesting upload URL for cherrapunji__odd_thing__voiced__cover.jpg (530,163 bytes, image/jpeg)
+2026-12-13 01:35:36  INFO          Uploading to R2 (timeout=120s)...
+2026-12-13 01:35:37  INFO          R2 PUT OK. Confirming...
+2026-12-13 01:35:41  INFO          Media ready: 17hZc (530,163 bytes · cherrapunji__odd_thing__voiced__cover.jpg)
+2026-12-13 01:35:50  WARNING   [instagram/nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-13 01:37:52  INFO          Requesting upload URL for kutch__window__voiced__en.mp4 (34,558,901 bytes, video/mp4)
+2026-12-13 01:37:55  INFO          Uploading to R2 (timeout=300s)...
+2026-12-13 01:38:10  INFO          R2 PUT OK. Confirming...
+2026-12-13 01:38:14  INFO          Media ready: VF2pu (34,558,901 bytes · kutch__window__voiced__en.mp4)
+2026-12-13 01:38:23  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
