@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-11",
-    "PdMu0_evening": "2026-12-11",
+    "PdMu0": "2026-12-12",
+    "PdMu0_evening": "2026-12-12",
     "PdMu0_carousel": "2026-12-12"
   },
-  "last_sync": "2026-12-11T07:15:06.210089+00:00",
+  "last_sync": "2026-12-12T07:11:15.770393+00:00",
   "posted_destinations": [
     {
       "destination_id": "pune",
@@ -161,6 +161,26 @@
     {
       "destination_id": "ajmer",
       "date": "2026-12-12"
+    },
+    {
+      "destination_id": "shirdi",
+      "date": "2026-12-12"
+    },
+    {
+      "destination_id": "mollem",
+      "date": "2026-12-12"
+    },
+    {
+      "destination_id": "kashid",
+      "date": "2026-12-12"
+    },
+    {
+      "destination_id": "nandi-hills",
+      "date": "2026-12-12"
+    },
+    {
+      "destination_id": "colva-benaulim",
+      "date": "2026-12-12"
     }
   ],
   "posted_formats": {
@@ -193,7 +213,6 @@
       "score_card",
       "score_card",
       "score_card",
-      "score_card",
       "data_carousel",
       "v4_dw_archival_modern_carousel",
       "score_card",
@@ -208,7 +227,8 @@
       "v3_tl_editorial_listicle",
       "score_card",
       "v2_local_knows",
-      "score_card"
+      "score_card",
+      "data_carousel"
     ]
   },
   "post_log": [
@@ -13291,6 +13311,17 @@
       "destination": "ajmer",
       "format": "carousel.cost",
       "media_id": "carousel_cost_2026-12-12"
+    },
+    {
+      "timestamp": "2026-12-12T07:12:21.725530+00:00",
+      "date": "2026-12-12",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "z8Oef",
+      "destination": "shirdi",
+      "format": "data_carousel",
+      "has_media": true,
+      "media_id": "data_carousel_01_title.jpg"
     }
   ],
   "theme_usage": {
@@ -13498,7 +13529,8 @@
       "nandi-hills": [
         "2026-10-01",
         "2026-10-17",
-        "2026-10-24"
+        "2026-10-24",
+        "2026-12-12"
       ],
       "bengaluru": [
         "2026-10-03",
@@ -13589,7 +13621,8 @@
         "2026-11-17"
       ],
       "colva-benaulim": [
-        "2026-11-12"
+        "2026-11-12",
+        "2026-12-12"
       ],
       "spiti-valley": [
         "2026-11-15"
@@ -13656,6 +13689,15 @@
       "nashik": [
         "2026-12-08",
         "2026-12-10"
+      ],
+      "shirdi": [
+        "2026-12-12"
+      ],
+      "mollem": [
+        "2026-12-12"
+      ],
+      "kashid": [
+        "2026-12-12"
       ]
     },
     "morning_formats": {
@@ -13912,7 +13954,8 @@
         "2026-11-10",
         "2026-11-18",
         "2026-11-26",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-12"
       ],
       "tourist_trap": [
         "2026-09-01",
@@ -14133,6 +14176,9 @@
       ],
       "ganpatipule": [
         "2026-12-11"
+      ],
+      "shirdi": [
+        "2026-12-12"
       ]
     },
     "audience_tags": {
@@ -14184,7 +14230,8 @@
         "2026-11-07",
         "2026-11-14",
         "2026-11-21",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-12"
       ],
       "adventurers": [
         "2026-05-29",
@@ -14466,7 +14513,8 @@
       "old-goa": [
         "2026-12-10"
       ]
-    }
+    },
+    "routes": {}
   },
   "infographic": {
     "last_topic_idx": 2,
@@ -14480,11 +14528,11 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "mollem",
+    "shared_best": "shirdi",
     "collection": "unesco-north-india"
   },
   "manual_skip_dests": {},
-  "data_carousel_floor_last": "2026-12-04",
+  "data_carousel_floor_last": "2026-12-12",
   "reel_studio_routes": {
     "khardung-la-nubra-circuit": "2026-08-05",
     "ladakh-manali-biker": "2026-08-07",

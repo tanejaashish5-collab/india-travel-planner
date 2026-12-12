@@ -37076,3 +37076,59 @@ Date range: 2026-04-15 → 2026-12-11
 2026-12-12 00:44:08  INFO      Carousel run complete (fmt=cost, posted=True).
 2026-12-12 00:44:08  INFO      ════════════════════════════════════════════════════════════
 2026-12-12 06:33:37  INFO      LEGACY REELS OFF (nakshiq-autoposter/LEGACY_REELS_OFF) — --yt-short stands down
+2026-12-12 07:10:33  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-12 07:10:33  INFO      ════════════════════════════════════════════════════════════
+2026-12-12 07:10:33  INFO      Nakshiq Autoposter · EVENING · 2026-12-12 · weekday=5
+2026-12-12 07:10:33  INFO      ════════════════════════════════════════════════════════════
+2026-12-12 07:10:33  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-12 07:11:15  INFO      Synced → 20 destinations · 100 traps · 6 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-12 07:11:15  INFO      brand_stamp: registered 440 destinations for overlay lookup
+2026-12-12 07:11:17  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-12 07:11:17  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-12 07:11:18  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-12 07:11:30  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-12 07:11:30  INFO      Evening format (weekly carousel floor): data_carousel
+2026-12-12 07:11:30  INFO      Formats — IG: data_carousel  ·  FB: data_carousel  ·  Story: route_spotlight  ·  Audience: families
+2026-12-12 07:11:30  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 49
+2026-12-12 07:11:30  INFO      Audience filter 'families' → 19 destinations match.
+2026-12-12 07:11:30  INFO      Fingerprint dedup snapshot — 47 dests in 7d · 107 (dest,fmt) pairs in 30d · 260 media in 60d
+2026-12-12 07:11:30  INFO      Route locked: Buddhist Circuit Road Trip
+2026-12-12 07:11:31  INFO      Shared best destination locked: Shirdi
+2026-12-12 07:11:31  INFO          Skipped (no image) → morgaon, ozar
+2026-12-12 07:11:31  INFO      Carousel locked (data_carousel): shirdi, mollem, kashid, nandi-hills, colva-benaulim
+2026-12-12 07:11:31  INFO      [facebook/Nakshiq] Generating data_carousel post...
+2026-12-12 07:11:31  INFO      [facebook/Nakshiq] Caption ready (680 chars, dest=shirdi)
+2026-12-12 07:11:31  INFO      [facebook/Nakshiq] Rendering branded carousel (data_carousel, 5 dests)...
+2026-12-12 07:11:32  INFO      [facebook/Nakshiq] Rendered 7 branded slides · uploading to Outstand...
+2026-12-12 07:11:32  INFO          Requesting upload URL for data_carousel_01_title.jpg (55,153 bytes, image/jpeg)
+2026-12-12 07:11:33  INFO          Uploading to R2 (timeout=120s)...
+2026-12-12 07:11:33  INFO          R2 PUT OK. Confirming...
+2026-12-12 07:11:35  INFO          Media ready: JHgVY (55,153 bytes · data_carousel_01_title.jpg)
+2026-12-12 07:11:35  INFO          Requesting upload URL for data_carousel_02_shirdi.jpg (311,066 bytes, image/jpeg)
+2026-12-12 07:11:36  INFO          Uploading to R2 (timeout=120s)...
+2026-12-12 07:11:37  INFO          R2 PUT OK. Confirming...
+2026-12-12 07:11:38  INFO          Media ready: 7ODXd (311,066 bytes · data_carousel_02_shirdi.jpg)
+2026-12-12 07:11:38  INFO          Requesting upload URL for data_carousel_03_mollem.jpg (437,121 bytes, image/jpeg)
+2026-12-12 07:11:39  INFO          Uploading to R2 (timeout=120s)...
+2026-12-12 07:11:40  INFO          R2 PUT OK. Confirming...
+2026-12-12 07:11:41  INFO          Media ready: Zt6gf (437,121 bytes · data_carousel_03_mollem.jpg)
+2026-12-12 07:11:41  INFO          Requesting upload URL for data_carousel_04_kashid.jpg (165,577 bytes, image/jpeg)
+2026-12-12 07:11:42  INFO          Uploading to R2 (timeout=120s)...
+2026-12-12 07:11:43  INFO          R2 PUT OK. Confirming...
+2026-12-12 07:11:44  INFO          Media ready: NZ2zE (165,577 bytes · data_carousel_04_kashid.jpg)
+2026-12-12 07:11:44  INFO          Requesting upload URL for data_carousel_05_nandi-hills.jpg (228,678 bytes, image/jpeg)
+2026-12-12 07:11:45  INFO          Uploading to R2 (timeout=120s)...
+2026-12-12 07:11:45  INFO          R2 PUT OK. Confirming...
+2026-12-12 07:11:46  INFO          Media ready: 8KFSy (228,678 bytes · data_carousel_05_nandi-hills.jpg)
+2026-12-12 07:11:46  INFO          Requesting upload URL for data_carousel_06_colva-benaulim.jpg (287,178 bytes, image/jpeg)
+2026-12-12 07:11:48  INFO          Uploading to R2 (timeout=120s)...
+2026-12-12 07:11:48  INFO          R2 PUT OK. Confirming...
+2026-12-12 07:11:49  INFO          Media ready: I9ZJS (287,178 bytes · data_carousel_06_colva-benaulim.jpg)
+2026-12-12 07:11:49  INFO          Requesting upload URL for data_carousel_07_cta.jpg (33,411 bytes, image/jpeg)
+2026-12-12 07:11:50  INFO          Uploading to R2 (timeout=120s)...
+2026-12-12 07:11:51  INFO          R2 PUT OK. Confirming...
+2026-12-12 07:11:52  INFO          Media ready: vBpyy (33,411 bytes · data_carousel_07_cta.jpg)
+2026-12-12 07:11:52  INFO      [facebook/Nakshiq] Publishing 7-slide carousel...
+2026-12-12 07:12:21  INFO      [facebook/Nakshiq] ✅ Published · Outstand=z8Oef · Platform=1040562729145369_122132036138700092
+2026-12-12 07:12:21  INFO      State saved. Run complete.
+2026-12-12 07:12:21  INFO      ════════════════════════════════════════════════════════════
