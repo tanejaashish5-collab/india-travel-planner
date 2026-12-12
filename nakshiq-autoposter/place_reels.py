@@ -393,9 +393,14 @@ HEAT_MOTION = ("The hot, bright scene stays still and sharp in clear, dry air; t
 # smoke across Bhitarkanika's sunset (2 of 14 opener clips); same priming as the heat line.
 OPENER_MOTION = "water ripples, clouds drift slowly, leaves stir"
 OPENER_HOLD = "The air, light and season stay exactly as in the first frame."
+# 2026-12-12: "Blossoms sway gently in the breeze." made Veo grow blossom the start still did not have:
+# Sakleshpur's March slopes burst into red flame-trees mid-clip and Bhalukpong's February riverbank grew
+# a flowering branch, each twice (the still keeps the photo's real trees, so the line asks for new ones).
+BLOOM_MOTION = "Leaves stir gently in a light breeze; the trees, light and colours stay exactly as in the first frame."
 RETIRED_MOTION = {"Fog rolls slowly across.": FOG_MOTION, "Heat haze shimmers over the ground.": HEAT_MOTION,
                   "water ripples, clouds drift, leaves stir, mist or smoke moves": OPENER_MOTION,
-                  "The light and season stay exactly as in the first frame.": OPENER_HOLD}
+                  "The light and season stay exactly as in the first frame.": OPENER_HOLD,
+                  "Blossoms sway gently in the breeze.": BLOOM_MOTION}
 CUES = [
     (r"heavy monsoon|monsoon|heavy rain|downpour|rain", "heavy monsoon rain pouring down, low dark grey clouds, wet glistening ground and puddles",
      "Heavy rain falls in sheets and low clouds drift across.", "steady heavy rain and distant thunder"),
@@ -415,7 +420,7 @@ CUES = [
     (r"clear sk|clear blue|clear view|clarity|crisp|sunny|sunshine|bright", "a clear deep-blue sky and crisp sharp light", "Soft clouds drift high and leaves stir in a light breeze.",
      "light wind and birdsong"),
     (r"fall colou?rs|autumn|golden", "trees in autumn gold, orange and red", "Autumn leaves stir in a light breeze.", "light wind in dry leaves"),
-    (r"bloom|blossom|wildflower|rhododendron|flowers", "trees and slopes in full bloom", "Blossoms sway gently in the breeze.", "birdsong and a light breeze"),
+    (r"bloom|blossom|wildflower|rhododendron|flowers", "trees and slopes in full bloom", BLOOM_MOTION, "birdsong and a light breeze"),
     (r"lush|green|verdant", "lush green hills and fields", "Green slopes ripple in the breeze.", "birdsong and running water"),
 ]
 CROWD_NOTE = re.compile(r"crowd|packed|peak|busy|rush|jam|queue|tourist rush|overcrowd", re.I)
