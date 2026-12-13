@@ -37247,3 +37247,37 @@ Date range: 2026-04-15 → 2026-12-12
 2026-12-12 23:18:58  INFO      Carousel run complete (fmt=collection, posted=False).
 2026-12-12 23:18:58  INFO      ════════════════════════════════════════════════════════════
 2026-12-13 06:33:45  INFO      LEGACY REELS OFF (nakshiq-autoposter/LEGACY_REELS_OFF) — --yt-short stands down
+2026-12-13 06:39:22  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-13 06:39:22  INFO      ════════════════════════════════════════════════════════════
+2026-12-13 06:39:22  INFO      Nakshiq Autoposter · EVENING · 2026-12-13 · weekday=6
+2026-12-13 06:39:22  INFO      ════════════════════════════════════════════════════════════
+2026-12-13 06:39:22  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-13 06:40:21  INFO      Synced → 20 destinations · 100 traps · 5 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-13 06:40:21  INFO      brand_stamp: registered 440 destinations for overlay lookup
+2026-12-13 06:40:24  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-13 06:40:24  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-13 06:40:25  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-13 06:40:44  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-13 06:40:44  INFO      [diversity] feed: 37 → 28 options · cooldown dropped 9 (carousel, pillar:moment, pillar:scenario_odd_thing, pillar:scenario_window seen <2d)
+2026-12-13 06:40:44  INFO      Evening format (balance→verification): confidence_intel [14% vs target 35%] (0/15 never featured)
+2026-12-13 06:40:44  INFO      Formats — IG: confidence_intel  ·  FB: confidence_intel  ·  Story: kids_intel
+2026-12-13 06:40:44  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 54
+2026-12-13 06:40:44  INFO      Fingerprint dedup snapshot — 48 dests in 7d · 106 (dest,fmt) pairs in 30d · 256 media in 60d
+2026-12-13 06:40:44  INFO      Kids destination locked: Mumbai
+2026-12-13 06:40:45  INFO      Shared best destination locked: Mumbai
+2026-12-13 06:40:45  INFO      [facebook/Nakshiq] Generating confidence_intel post...
+2026-12-13 06:40:45  INFO      confidence_intel for Mumbai: only 0 card rows — SKIPPING
+2026-12-13 06:40:46  WARNING   [facebook/Nakshiq] confidence_intel: mumbai inside its cooldown (in-season pool exhausted) — relaxed to stalest dest 'mollem' as score_card to keep the slot live.
+2026-12-13 06:40:46  INFO      [facebook/Nakshiq] Caption ready (515 chars, dest=mollem)
+2026-12-13 06:40:46  INFO      [facebook/Nakshiq] Video available — uploading for Reel  (evening mode)...
+2026-12-13 06:40:46  INFO          Downloading: https://pub-bcda9bac2f63408880ee3f23aa3548e5.r2.dev/mollem.mp4?v=20260915
+2026-12-13 06:40:49  INFO          Brand-stamp applied: mollem.mp4 (15,394,869 → 7,927,578 bytes)
+2026-12-13 06:40:49  INFO          Requesting upload URL for mollem.mp4 (7,927,578 bytes, video/mp4)
+2026-12-13 06:40:51  INFO          Uploading to R2 (timeout=300s)...
+2026-12-13 06:40:53  INFO          R2 PUT OK. Confirming...
+2026-12-13 06:40:54  INFO          Media ready: iSPAv (7,927,578 bytes · mollem.mp4)
+2026-12-13 06:40:54  INFO      [facebook/Nakshiq] Publishing Reel...
+2026-12-13 06:41:00  WARNING   [facebook/Nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-13 06:41:18  INFO      [facebook/Nakshiq] ✅ Published · Outstand=jR61G · Platform=2742289852893124
+2026-12-13 06:41:18  INFO      State saved. Run complete.
+2026-12-13 06:41:18  INFO      ════════════════════════════════════════════════════════════

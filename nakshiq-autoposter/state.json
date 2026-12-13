@@ -36,16 +36,12 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-12",
-    "PdMu0_evening": "2026-12-12",
+    "PdMu0": "2026-12-13",
+    "PdMu0_evening": "2026-12-13",
     "PdMu0_carousel": "2026-12-12"
   },
-  "last_sync": "2026-12-12T07:11:15.770393+00:00",
+  "last_sync": "2026-12-13T06:40:21.682488+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "pune",
-      "date": "2026-11-28"
-    },
     {
       "destination_id": "dwarka",
       "date": "2026-11-29"
@@ -181,6 +177,10 @@
     {
       "destination_id": "colva-benaulim",
       "date": "2026-12-12"
+    },
+    {
+      "destination_id": "mollem",
+      "date": "2026-12-13"
     }
   ],
   "posted_formats": {
@@ -212,7 +212,6 @@
       "score_card",
       "score_card",
       "score_card",
-      "score_card",
       "data_carousel",
       "v4_dw_archival_modern_carousel",
       "score_card",
@@ -228,7 +227,8 @@
       "score_card",
       "v2_local_knows",
       "score_card",
-      "data_carousel"
+      "data_carousel",
+      "score_card"
     ]
   },
   "post_log": [
@@ -13340,6 +13340,17 @@
       "destination": "kutch",
       "format": "scenario_window",
       "media_id": "VF2pu"
+    },
+    {
+      "timestamp": "2026-12-13T06:41:18.774067+00:00",
+      "date": "2026-12-13",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "jR61G",
+      "destination": "mollem",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "mollem.mp4"
     }
   ],
   "theme_usage": {
@@ -13712,7 +13723,8 @@
         "2026-12-12"
       ],
       "mollem": [
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ],
       "kashid": [
         "2026-12-12"
@@ -13893,7 +13905,8 @@
         "2026-12-05",
         "2026-12-06",
         "2026-12-09",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-13"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -14197,6 +14210,9 @@
       ],
       "shirdi": [
         "2026-12-12"
+      ],
+      "mollem": [
+        "2026-12-13"
       ]
     },
     "audience_tags": {
@@ -14545,7 +14561,7 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "shirdi",
+    "shared_best": "mumbai",
     "collection": "unesco-north-india"
   },
   "manual_skip_dests": {},
