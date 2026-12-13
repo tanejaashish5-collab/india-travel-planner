@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T22:51:28.658Z",
+  "generated_at": "2026-12-13T22:51:28.882Z",
   "totals": {
-    "A": 370,
+    "A": 373,
     "HS-B": 29,
-    "B": 134,
+    "B": 131,
     "C": 0,
     "total": 533
   },
@@ -90,9 +90,9 @@
       "state": "jammu-kashmir",
       "A": 0,
       "HS-B": 3,
-      "B": 2,
+      "B": 0,
       "C": 0,
-      "total": 5
+      "total": 3
     },
     {
       "state": "jharkhand",
@@ -191,14 +191,6 @@
       "total": 15
     },
     {
-      "state": "rajasthan",
-      "A": 0,
-      "HS-B": 0,
-      "B": 1,
-      "C": 0,
-      "total": 1
-    },
-    {
       "state": "sikkim",
       "A": 0,
       "HS-B": 3,
@@ -253,11 +245,11 @@
       "count": 152
     },
     {
-      "field": "stays",
-      "count": 11
+      "field": "gems",
+      "count": 8
     },
     {
-      "field": "gems",
+      "field": "stays",
       "count": 8
     }
   ],
@@ -470,27 +462,6 @@
       "hs_confirmed": [],
       "missing": [
         "eats:4/5"
-      ]
-    },
-    {
-      "id": "barmer",
-      "name": "Barmer",
-      "state": "rajasthan",
-      "tier": "B",
-      "counts": {
-        "months_scored": 12,
-        "months_prose": 12,
-        "gems": 3,
-        "eats": 5,
-        "stays": 2
-      },
-      "has": {
-        "tagline": true,
-        "why_special": true
-      },
-      "hs_confirmed": [],
-      "missing": [
-        "stays:2/3"
       ]
     },
     {
@@ -1390,7 +1361,7 @@
         "months_prose": 12,
         "gems": 2,
         "eats": 5,
-        "stays": 3
+        "stays": 4
       },
       "has": {
         "tagline": true,
@@ -3041,48 +3012,6 @@
       "hs_confirmed": [],
       "missing": [
         "eats:3/5"
-      ]
-    },
-    {
-      "id": "verinag",
-      "name": "Verinag",
-      "state": "jammu-kashmir",
-      "tier": "B",
-      "counts": {
-        "months_scored": 12,
-        "months_prose": 12,
-        "gems": 3,
-        "eats": 5,
-        "stays": 2
-      },
-      "has": {
-        "tagline": true,
-        "why_special": true
-      },
-      "hs_confirmed": [],
-      "missing": [
-        "stays:2/3"
-      ]
-    },
-    {
-      "id": "yusmarg",
-      "name": "Yusmarg",
-      "state": "jammu-kashmir",
-      "tier": "B",
-      "counts": {
-        "months_scored": 12,
-        "months_prose": 12,
-        "gems": 3,
-        "eats": 5,
-        "stays": 2
-      },
-      "has": {
-        "tagline": true,
-        "why_special": true
-      },
-      "hs_confirmed": [],
-      "missing": [
-        "stays:2/3"
       ]
     },
     {

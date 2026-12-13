@@ -1,8 +1,8 @@
-# Cinematic readiness — 2026-12-06
+# Cinematic readiness — 2026-12-13
 
-Total: **533** dests · A=**370** · HS-B=**29** · B=**134** · C=**0**
+Total: **533** dests · A=**373** · HS-B=**29** · B=**131** · C=**0**
 
-Cinematic-eligible (A + HS-B): **399**
+Cinematic-eligible (A + HS-B): **402**
 
 Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 
@@ -11,8 +11,8 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | Field | Dests blocked |
 |---|---:|
 | eats | 152 |
-| stays | 11 |
 | gems | 8 |
+| stays | 8 |
 
 ## By state (destinations below tier A only)
 
@@ -27,7 +27,7 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | gujarat | 0 | 0 | 14 | 0 | 14 |
 | haryana | 0 | 1 | 0 | 0 | 1 |
 | himachal-pradesh | 0 | 0 | 1 | 0 | 1 |
-| jammu-kashmir | 0 | 3 | 2 | 0 | 5 |
+| jammu-kashmir | 0 | 3 | 0 | 0 | 3 |
 | jharkhand | 0 | 0 | 1 | 0 | 1 |
 | karnataka | 0 | 0 | 10 | 0 | 10 |
 | kerala | 0 | 2 | 9 | 0 | 11 |
@@ -40,7 +40,6 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | mizoram | 0 | 1 | 0 | 0 | 1 |
 | nagaland | 0 | 1 | 1 | 0 | 2 |
 | odisha | 0 | 0 | 15 | 0 | 15 |
-| rajasthan | 0 | 0 | 1 | 0 | 1 |
 | sikkim | 0 | 3 | 5 | 0 | 8 |
 | tamil-nadu | 0 | 0 | 10 | 0 | 10 |
 | telangana | 0 | 0 | 8 | 0 | 8 |
@@ -67,7 +66,6 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | Bandhavgarh National Park (bandhavgarh) | madhya-pradesh | eats:4/5 |
 | Bandipur National Park (bandipur) | karnataka | eats:3/5 |
 | Baripada (baripada) | odisha | eats:4/5 |
-| Barmer (barmer) | rajasthan | stays:2/3 |
 | Barnawapara (barnawapara) | chhattisgarh | eats:4/5 |
 | Basara (basara) | telangana | eats:3/5 |
 | Belum Caves (belum-caves) | andhra-pradesh | eats:3/5 · stays:1/3 |
@@ -189,8 +187,6 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | Vagamon (vagamon) | kerala | eats:4/5 |
 | Vedanthangal Bird Sanctuary (vedanthangal) | tamil-nadu | eats:3/5 · stays:2/3 |
 | Velavadar (velavadar) | gujarat | eats:3/5 |
-| Verinag (verinag) | jammu-kashmir | stays:2/3 |
-| Yusmarg (yusmarg) | jammu-kashmir | stays:2/3 |
 
 ## Tier HS-B destinations (cinematic-eligible with scarcity panels)
 
@@ -226,4 +222,4 @@ Thresholds: gems ≥ 3 · eateries ≥ 5 · stay picks ≥ 3
 | Tsomgo Lake (tsomgo-lake) | sikkim | eats |
 | Umlingla (umlingla) | ladakh | eats |
 
-## Tier A destinations (magazine-ready): 370
+## Tier A destinations (magazine-ready): 373
