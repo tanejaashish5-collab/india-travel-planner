@@ -25422,7 +25422,71 @@
           "posted_url": ""
         }
       ]
+    },
+    {
+      "post_id": "jRDsh",
+      "created_at": "2026-12-14T05:12:32.234Z",
+      "content_type": "feed_post",
+      "format": "unknown",
+      "campaign": "score-card",
+      "platforms": [
+        {
+          "platform": "facebook",
+          "username": "Nakshiq",
+          "status": "failed",
+          "error": "Error publishing post to Facebook: Failed to upload Facebook video: 400 - Service temporarily unavailable",
+          "posted_url": ""
+        }
+      ]
+    },
+    {
+      "post_id": "S5oVD",
+      "created_at": "2026-12-13T23:04:13.890Z",
+      "content_type": "feed_post",
+      "format": "unknown",
+      "campaign": "",
+      "platforms": [
+        {
+          "platform": "facebook",
+          "username": "Nakshiq",
+          "status": "published",
+          "error": null,
+          "posted_url": ""
+        }
+      ]
+    },
+    {
+      "post_id": "y66IO",
+      "created_at": "2026-12-13T14:37:18.325Z",
+      "content_type": "feed_post",
+      "format": "unknown",
+      "campaign": "email_cta",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "username": "@naksh-iq",
+          "status": "published",
+          "error": null,
+          "posted_url": ""
+        }
+      ]
+    },
+    {
+      "post_id": "nhhOC",
+      "created_at": "2026-12-13T14:35:56.950Z",
+      "content_type": "feed_post",
+      "format": "unknown",
+      "campaign": "email_cta",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "username": "nakshiq",
+          "status": "published",
+          "error": null,
+          "posted_url": ""
+        }
+      ]
     }
   ],
-  "last_sync": "2026-12-13T07:39:01.870043"
+  "last_sync": "2026-12-14T07:57:51.380617"
 }
