@@ -19,6 +19,7 @@ on:
       - "apps/web/**"
       - "packages/**"
       - "scripts/audit-render-modes.mjs"
+      - "scripts/audit-hreflang.mjs"
 
 env:
   BASE: https://www.nakshiq.com

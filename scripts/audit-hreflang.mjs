@@ -18,12 +18,16 @@ if (!BASE) {
   process.exit(2);
 }
 
+// `hi: false` marks a page whose /hi twin is on the noindex list
+// (apps/web/src/lib/hi-noindex.ts: month and festival pages since 2026-11-05).
+// Its English page deliberately declares no hreflang="hi", so the audit must
+// not demand one there. Keep these in step with that file.
 const URLS = [
   { path: "/en", expect: ["Organization", "WebSite", "SearchAction"] },
   { path: "/hi", expect: ["Organization", "WebSite", "SearchAction"] },
   { path: "/en/destination/manali", expect: ["TouristDestination", "FAQPage", "BreadcrumbList"] },
-  { path: "/en/destination/manali/march", expect: ["Article", "FAQPage", "BreadcrumbList"] },
-  { path: "/en/festivals/state/rajasthan/october", expect: ["ItemList", "Event"] },
+  { path: "/en/destination/manali/march", hi: false, expect: ["Article", "FAQPage", "BreadcrumbList"] },
+  { path: "/en/festivals/state/rajasthan/october", hi: false, expect: ["ItemList", "Event"] },
   { path: "/en/about/team", expect: ["AboutPage", "Person"] },
   { path: "/en/press", expect: ["Dataset"] },
 ];
@@ -47,10 +51,18 @@ for (const u of URLS) {
 
   const result = { url, status: "OK", missing: [] };
 
-  const hasEn = /<link[^>]+rel="alternate"[^>]+hreflang="en"/.test(html);
-  const hasHi = /<link[^>]+rel="alternate"[^>]+hreflang="hi"/.test(html);
-  if (!hasEn) result.missing.push("hreflang=en");
-  if (!hasHi) result.missing.push("hreflang=hi");
+  // React (Next metadata) writes the attribute as `hrefLang="en"`, camelCase.
+  // HTML attribute names are case-insensitive, so match without case. The old
+  // case-sensitive /hreflang="en"/ never matched, so every run failed on
+  // every page even though the tags were there.
+  const alt = (lang) =>
+    new RegExp(`<link(?=[^>]*\\brel="alternate")(?=[^>]*\\bhreflang="${lang}")[^>]*>`, "i").test(html);
+  if (!alt("en")) result.missing.push("hreflang=en");
+  if (u.hi === false) {
+    if (alt("hi")) result.missing.push("no hreflang=hi expected (noindexed /hi twin)");
+  } else if (!alt("hi")) {
+    result.missing.push("hreflang=hi");
+  }
 
   for (const expectedType of u.expect) {
     const re = new RegExp(`"@type"\\s*:\\s*"${expectedType}"`);
