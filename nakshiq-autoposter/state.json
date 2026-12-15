@@ -38,18 +38,10 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-14",
     "PdMu0_evening": "2026-12-14",
-    "PdMu0_carousel": "2026-12-13"
+    "PdMu0_carousel": "2026-12-15"
   },
   "last_sync": "2026-12-14T05:12:07.464127+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "murudeshwar",
-      "date": "2026-11-30"
-    },
-    {
-      "destination_id": "dudhwa-national-park",
-      "date": "2026-11-30"
-    },
     {
       "destination_id": "barmer",
       "date": "2026-12-01"
@@ -181,6 +173,10 @@
     {
       "destination_id": "dakor",
       "date": "2026-12-14"
+    },
+    {
+      "destination_id": "kovalam",
+      "date": "2026-12-15"
     }
   ],
   "posted_formats": {
@@ -13389,6 +13385,33 @@
       "format": "score_card",
       "has_media": true,
       "media_id": "dakor.mp4"
+    },
+    {
+      "timestamp": "2026-12-14T14:37:06.200015+00:00",
+      "date": "2026-12-14",
+      "platform": "instagram",
+      "post_id": "jRckj",
+      "destination": "bijapur",
+      "format": "scenario_hidden_gems",
+      "media_id": "vBAiK"
+    },
+    {
+      "timestamp": "2026-12-14T14:37:52.091056+00:00",
+      "date": "2026-12-14",
+      "platform": "youtube",
+      "post_id": "rSUKh",
+      "destination": "panaji",
+      "format": "scenario_swap",
+      "media_id": "42fjq"
+    },
+    {
+      "timestamp": "2026-12-15T03:56:07.120487+00:00",
+      "date": "2026-12-15",
+      "platform": "facebook",
+      "post_id": "3oTCt",
+      "destination": "kovalam",
+      "format": "carousel.collection",
+      "media_id": "carousel_collection_2026-12-15"
     }
   ],
   "theme_usage": {
@@ -14676,7 +14699,8 @@
       "weekend-from-kolkata",
       "autumn-destinations",
       "offbeat-romantic",
-      "weekend-from-chandigarh"
+      "weekend-from-chandigarh",
+      "ayurveda-wellness"
     ],
     "food": [
       "Keshloor Dhaba|jagdalpur",
