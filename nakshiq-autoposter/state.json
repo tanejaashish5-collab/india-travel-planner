@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-14",
-    "PdMu0_evening": "2026-12-14",
+    "PdMu0": "2026-12-15",
+    "PdMu0_evening": "2026-12-15",
     "PdMu0_carousel": "2026-12-15"
   },
-  "last_sync": "2026-12-14T05:12:07.464127+00:00",
+  "last_sync": "2026-12-15T11:38:03.977337+00:00",
   "posted_destinations": [
     {
       "destination_id": "barmer",
@@ -177,6 +177,10 @@
     {
       "destination_id": "kovalam",
       "date": "2026-12-15"
+    },
+    {
+      "destination_id": "kashid",
+      "date": "2026-12-15"
     }
   ],
   "posted_formats": {
@@ -206,7 +210,6 @@
     "PdMu0": [
       "score_card",
       "score_card",
-      "score_card",
       "data_carousel",
       "v4_dw_archival_modern_carousel",
       "score_card",
@@ -223,6 +226,7 @@
       "v2_local_knows",
       "score_card",
       "data_carousel",
+      "score_card",
       "score_card",
       "score_card"
     ]
@@ -13412,6 +13416,17 @@
       "destination": "kovalam",
       "format": "carousel.collection",
       "media_id": "carousel_collection_2026-12-15"
+    },
+    {
+      "timestamp": "2026-12-15T11:38:56.873044+00:00",
+      "date": "2026-12-15",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "x9kNV",
+      "destination": "kashid",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "kashid.mp4"
     }
   ],
   "theme_usage": {
@@ -13789,7 +13804,8 @@
         "2026-12-13"
       ],
       "kashid": [
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-15"
       ]
     },
     "morning_formats": {
@@ -13969,7 +13985,8 @@
         "2026-12-09",
         "2026-12-11",
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -14279,6 +14296,9 @@
       ],
       "dakor": [
         "2026-12-14"
+      ],
+      "kashid": [
+        "2026-12-15"
       ]
     },
     "audience_tags": {
@@ -14472,6 +14492,9 @@
       ],
       "unesco-north-india": [
         "2026-12-10"
+      ],
+      "india-wildlife-safari": [
+        "2026-12-15"
       ]
     },
     "collection_carousel_dests:best-honeymoon": {
@@ -14614,7 +14637,8 @@
       "old-goa": [
         "2026-12-10"
       ]
-    }
+    },
+    "collection_carousel_dests:india-wildlife-safari": {}
   },
   "infographic": {
     "last_topic_idx": 2,
@@ -14628,8 +14652,8 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "dakor",
-    "collection": "unesco-north-india"
+    "shared_best": "mumbai",
+    "collection": "india-wildlife-safari"
   },
   "manual_skip_dests": {},
   "data_carousel_floor_last": "2026-12-12",

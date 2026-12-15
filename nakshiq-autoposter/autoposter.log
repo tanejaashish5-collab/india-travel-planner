@@ -37551,3 +37551,38 @@ Date range: 2026-04-15 → 2026-12-14
 2026-12-15 03:56:07  INFO      [facebook/Nakshiq] ✅ carousel published (collection) · post_id=3oTCt
 2026-12-15 03:56:07  INFO      Carousel run complete (fmt=collection, posted=True).
 2026-12-15 03:56:07  INFO      ════════════════════════════════════════════════════════════
+2026-12-15 11:37:18  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-15 11:37:18  INFO      ════════════════════════════════════════════════════════════
+2026-12-15 11:37:18  INFO      Nakshiq Autoposter · EVENING · 2026-12-15 · weekday=1
+2026-12-15 11:37:18  INFO      ════════════════════════════════════════════════════════════
+2026-12-15 11:37:18  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-15 11:38:03  INFO      Synced → 20 destinations · 100 traps · 5 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-15 11:38:03  INFO      brand_stamp: registered 439 destinations for overlay lookup
+2026-12-15 11:38:07  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-15 11:38:07  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-15 11:38:07  INFO      Festivals filtered (past/post-window): Gita Jayanti, Winter Festival Mount Abu, Osian Camel Safari Festival, Pinjore Heritage Festival, Mussoorie Winterline Carnival, Hornbill Festival, Feast of St Francis Xavier, Sunburn Festival (+37 more)
+2026-12-15 11:38:07  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-15 11:38:22  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-15 11:38:22  INFO      Evening format (balance→verification): confidence_intel [0% vs target 35%] (0/15 never featured)
+2026-12-15 11:38:22  INFO      Formats — IG: confidence_intel  ·  FB: confidence_intel  ·  Story: collection_spotlight
+2026-12-15 11:38:22  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 50
+2026-12-15 11:38:22  INFO      Fingerprint dedup snapshot — 45 dests in 7d · 104 (dest,fmt) pairs in 30d · 255 media in 60d
+2026-12-15 11:38:22  INFO      Collection locked: India's Best Wildlife Safari Destinations (66/100 never featured)
+2026-12-15 11:38:23  INFO      Shared best destination locked: Mumbai
+2026-12-15 11:38:23  INFO      Carousel locked (collection_spotlight): no valid images found
+2026-12-15 11:38:23  INFO      [facebook/Nakshiq] Generating confidence_intel post...
+2026-12-15 11:38:23  INFO      confidence_intel for Mumbai: only 0 card rows — SKIPPING
+2026-12-15 11:38:24  WARNING   [facebook/Nakshiq] confidence_intel: mumbai inside its cooldown (in-season pool exhausted) — relaxed to stalest dest 'kashid' as score_card to keep the slot live.
+2026-12-15 11:38:24  INFO      [facebook/Nakshiq] Caption ready (501 chars, dest=kashid)
+2026-12-15 11:38:24  INFO      [facebook/Nakshiq] Video available — uploading for Reel  (evening mode)...
+2026-12-15 11:38:24  INFO          Downloading: https://pub-bcda9bac2f63408880ee3f23aa3548e5.r2.dev/kashid.mp4?v=20260915
+2026-12-15 11:38:27  INFO          Brand-stamp applied: kashid.mp4 (8,940,783 → 4,354,656 bytes)
+2026-12-15 11:38:27  INFO          Requesting upload URL for kashid.mp4 (4,354,656 bytes, video/mp4)
+2026-12-15 11:38:29  INFO          Uploading to R2 (timeout=300s)...
+2026-12-15 11:38:30  INFO          R2 PUT OK. Confirming...
+2026-12-15 11:38:32  INFO          Media ready: HT3xW (4,354,656 bytes · kashid.mp4)
+2026-12-15 11:38:32  INFO      [facebook/Nakshiq] Publishing Reel...
+2026-12-15 11:38:40  WARNING   [facebook/Nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-15 11:38:56  INFO      [facebook/Nakshiq] ✅ Published · Outstand=x9kNV · Platform=2623104224840847
+2026-12-15 11:38:56  INFO      State saved. Run complete.
+2026-12-15 11:38:56  INFO      ════════════════════════════════════════════════════════════
