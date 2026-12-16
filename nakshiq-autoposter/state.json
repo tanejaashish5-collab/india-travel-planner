@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-15",
-    "PdMu0_evening": "2026-12-15",
+    "PdMu0": "2026-12-16",
+    "PdMu0_evening": "2026-12-16",
     "PdMu0_carousel": "2026-12-16"
   },
-  "last_sync": "2026-12-15T11:38:03.977337+00:00",
+  "last_sync": "2026-12-16T07:05:02.230600+00:00",
   "posted_destinations": [
     {
       "destination_id": "kurukshetra",
@@ -181,6 +181,10 @@
     {
       "destination_id": "raghurajpur",
       "date": "2026-12-16"
+    },
+    {
+      "destination_id": "nandi-hills",
+      "date": "2026-12-16"
     }
   ],
   "posted_formats": {
@@ -209,7 +213,6 @@
     ],
     "PdMu0": [
       "score_card",
-      "score_card",
       "data_carousel",
       "v4_dw_archival_modern_carousel",
       "score_card",
@@ -226,6 +229,7 @@
       "v2_local_knows",
       "score_card",
       "data_carousel",
+      "score_card",
       "score_card",
       "score_card",
       "score_card"
@@ -13454,6 +13458,17 @@
       "destination": "raghurajpur",
       "format": "carousel.festival",
       "media_id": "carousel_festival_2026-12-16"
+    },
+    {
+      "timestamp": "2026-12-16T07:05:42.478256+00:00",
+      "date": "2026-12-16",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "oC02H",
+      "destination": "nandi-hills",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "nandi-hills.mp4"
     }
   ],
   "theme_usage": {
@@ -13662,7 +13677,8 @@
         "2026-10-01",
         "2026-10-17",
         "2026-10-24",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-16"
       ],
       "bengaluru": [
         "2026-10-03",
@@ -14013,7 +14029,8 @@
         "2026-12-11",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -14218,7 +14235,8 @@
         "2026-10-22"
       ],
       "nandi-hills": [
-        "2026-10-24"
+        "2026-10-24",
+        "2026-12-16"
       ],
       "kolhapur": [
         "2026-10-25"
@@ -14664,7 +14682,8 @@
       "old-goa": [
         "2026-12-10"
       ]
-    }
+    },
+    "articles": {}
   },
   "infographic": {
     "last_topic_idx": 2,
