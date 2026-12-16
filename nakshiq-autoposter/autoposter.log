@@ -37875,3 +37875,24 @@ Date range: 2026-04-15 → 2026-12-16
 2026-12-16 18:12:51  INFO      [facebook/Nakshiq] already posted a carousel today — skipping.
 2026-12-16 18:12:51  INFO      Carousel run complete (fmt=route, posted=False).
 2026-12-16 18:12:51  INFO      ════════════════════════════════════════════════════════════
+2026-12-16 22:18:55  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-16 22:18:55  INFO      ════════════════════════════════════════════════════════════
+2026-12-16 22:18:55  INFO      Nakshiq Autoposter · EVENING · 2026-12-16 · weekday=2
+2026-12-16 22:18:55  INFO      ════════════════════════════════════════════════════════════
+2026-12-16 22:18:55  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-16 22:19:37  INFO      Synced → 20 destinations · 100 traps · 4 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-16 22:19:37  INFO      brand_stamp: registered 439 destinations for overlay lookup
+2026-12-16 22:19:39  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-16 22:19:39  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-16 22:19:39  INFO      Festivals filtered (past/post-window): Gita Jayanti, Winter Festival Mount Abu, Osian Camel Safari Festival, Pinjore Heritage Festival, Mussoorie Winterline Carnival, Hornbill Festival, Feast of St Francis Xavier, Sunburn Festival (+37 more)
+2026-12-16 22:19:39  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-16 22:19:53  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-16 22:19:53  INFO      Evening format (balance→verification): confidence_intel [0% vs target 35%] (0/15 never featured)
+2026-12-16 22:19:53  INFO      Formats — IG: confidence_intel  ·  FB: confidence_intel  ·  Story: blog_promo
+2026-12-16 22:19:53  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 50
+2026-12-16 22:19:53  INFO      Fingerprint dedup snapshot — 47 dests in 7d · 105 (dest,fmt) pairs in 30d · 255 media in 60d
+2026-12-16 22:19:53  INFO      Article locked: नेतरहाट घूमने का खर्च — सीज़न के हिसाब से असली आंकड़े (4/4 never featured)
+2026-12-16 22:19:53  INFO      Shared best destination locked: Mumbai
+2026-12-16 22:19:53  INFO      [facebook/Nakshiq] Already posted today (evening) — skipping.
+2026-12-16 22:19:53  INFO      State saved. Run complete.
+2026-12-16 22:19:53  INFO      ════════════════════════════════════════════════════════════
