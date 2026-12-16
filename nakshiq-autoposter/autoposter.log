@@ -37814,3 +37814,24 @@ Date range: 2026-04-15 → 2026-12-16
 2026-12-17 01:37:15  INFO          R2 PUT OK. Confirming...
 2026-12-17 01:37:18  INFO          Media ready: Oi0C0 (38,249,442 bytes · kasauli__vs__voiced__en.mp4)
 2026-12-17 01:37:29  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-16 17:34:57  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-16 17:34:57  INFO      ════════════════════════════════════════════════════════════
+2026-12-16 17:34:57  INFO      Nakshiq Autoposter · EVENING · 2026-12-16 · weekday=2
+2026-12-16 17:34:57  INFO      ════════════════════════════════════════════════════════════
+2026-12-16 17:34:57  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-16 17:35:49  INFO      Synced → 20 destinations · 100 traps · 4 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-16 17:35:49  INFO      brand_stamp: registered 439 destinations for overlay lookup
+2026-12-16 17:35:52  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-16 17:35:52  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-16 17:35:52  INFO      Festivals filtered (past/post-window): Gita Jayanti, Winter Festival Mount Abu, Osian Camel Safari Festival, Pinjore Heritage Festival, Mussoorie Winterline Carnival, Hornbill Festival, Feast of St Francis Xavier, Sunburn Festival (+37 more)
+2026-12-16 17:35:52  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-16 17:36:09  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-16 17:36:09  INFO      Evening format (balance→discovery): v2_hidden_gem_reveal_atmo [0% vs target 25%] (0/15 never featured)
+2026-12-16 17:36:09  INFO      Formats — IG: v2_hidden_gem_reveal_atmo  ·  FB: v2_hidden_gem_reveal_atmo  ·  Story: blog_promo
+2026-12-16 17:36:09  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 50
+2026-12-16 17:36:09  INFO      Fingerprint dedup snapshot — 47 dests in 7d · 105 (dest,fmt) pairs in 30d · 255 media in 60d
+2026-12-16 17:36:09  INFO      Article locked: Is Rann of Kutch in January worth it? (4/4 never featured)
+2026-12-16 17:36:09  INFO      Shared best destination locked: Mumbai
+2026-12-16 17:36:09  INFO      [facebook/Nakshiq] Already posted today (evening) — skipping.
+2026-12-16 17:36:09  INFO      State saved. Run complete.
+2026-12-16 17:36:09  INFO      ════════════════════════════════════════════════════════════
