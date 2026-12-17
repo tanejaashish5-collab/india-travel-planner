@@ -38,18 +38,10 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-16",
     "PdMu0_evening": "2026-12-16",
-    "PdMu0_carousel": "2026-12-16"
+    "PdMu0_carousel": "2026-12-17"
   },
   "last_sync": "2026-12-16T22:19:37.906824+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "kurukshetra",
-      "date": "2026-12-02"
-    },
-    {
-      "destination_id": "wayanad",
-      "date": "2026-12-02"
-    },
     {
       "destination_id": "chettinad",
       "date": "2026-12-03"
@@ -185,6 +177,10 @@
     {
       "destination_id": "nandi-hills",
       "date": "2026-12-16"
+    },
+    {
+      "destination_id": "hyderabad",
+      "date": "2026-12-17"
     }
   ],
   "posted_formats": {
@@ -13487,6 +13483,15 @@
       "destination": "kasauli",
       "format": "scenario_vs",
       "media_id": "Oi0C0"
+    },
+    {
+      "timestamp": "2026-12-17T14:34:53.162171+00:00",
+      "date": "2026-12-17",
+      "platform": "facebook",
+      "post_id": "LZgy2",
+      "destination": "hyderabad",
+      "format": "carousel.route",
+      "media_id": "carousel_route_2026-12-17"
     }
   ],
   "theme_usage": {
@@ -14700,8 +14705,7 @@
       "old-goa": [
         "2026-12-10"
       ]
-    },
-    "articles": {}
+    }
   },
   "infographic": {
     "last_topic_idx": 2,
