@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-16",
-    "PdMu0_evening": "2026-12-16",
+    "PdMu0": "2026-12-17",
+    "PdMu0_evening": "2026-12-17",
     "PdMu0_carousel": "2026-12-17"
   },
-  "last_sync": "2026-12-16T22:19:37.906824+00:00",
+  "last_sync": "2026-12-17T19:07:43.977244+00:00",
   "posted_destinations": [
     {
       "destination_id": "chettinad",
@@ -181,6 +181,10 @@
     {
       "destination_id": "hyderabad",
       "date": "2026-12-17"
+    },
+    {
+      "destination_id": "colva-benaulim",
+      "date": "2026-12-17"
     }
   ],
   "posted_formats": {
@@ -208,7 +212,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "score_card",
       "data_carousel",
       "v4_dw_archival_modern_carousel",
       "score_card",
@@ -225,6 +228,7 @@
       "v2_local_knows",
       "score_card",
       "data_carousel",
+      "score_card",
       "score_card",
       "score_card",
       "score_card",
@@ -13492,6 +13496,35 @@
       "destination": "hyderabad",
       "format": "carousel.route",
       "media_id": "carousel_route_2026-12-17"
+    },
+    {
+      "timestamp": "2026-12-17T14:37:31.437411+00:00",
+      "date": "2026-12-17",
+      "platform": "instagram",
+      "post_id": "XjoE3",
+      "destination": "gangtok",
+      "format": "scenario_sos",
+      "media_id": "kDJqs"
+    },
+    {
+      "timestamp": "2026-12-17T14:38:03.184226+00:00",
+      "date": "2026-12-17",
+      "platform": "youtube",
+      "post_id": "3oE8e",
+      "destination": "chandipur",
+      "format": "scenario_odd_thing",
+      "media_id": "zg7wh"
+    },
+    {
+      "timestamp": "2026-12-17T19:08:30.846778+00:00",
+      "date": "2026-12-17",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "XjcuS",
+      "destination": "colva-benaulim",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "colva-benaulim.mp4"
     }
   ],
   "theme_usage": {
@@ -13512,7 +13545,8 @@
         "2026-08-27",
         "2026-10-15",
         "2026-11-18",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-17"
       ],
       "chennai": [
         "2026-05-20",
@@ -13793,7 +13827,8 @@
       ],
       "colva-benaulim": [
         "2026-11-12",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-17"
       ],
       "spiti-valley": [
         "2026-11-15"
@@ -13839,7 +13874,8 @@
       ],
       "ganpatipule": [
         "2026-12-04",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-17"
       ],
       "nalsarovar": [
         "2026-12-05"
@@ -13856,7 +13892,8 @@
         "2026-12-14"
       ],
       "murud-janjira": [
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-17"
       ],
       "nashik": [
         "2026-12-08",
@@ -14053,7 +14090,8 @@
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -14291,7 +14329,8 @@
         "2026-11-11"
       ],
       "colva-benaulim": [
-        "2026-11-12"
+        "2026-11-12",
+        "2026-12-17"
       ],
       "somnath": [
         "2026-11-13"
@@ -14563,6 +14602,9 @@
       ],
       "india-wildlife-safari": [
         "2026-12-15"
+      ],
+      "konkan-coast": [
+        "2026-12-17"
       ]
     },
     "collection_carousel_dests:best-honeymoon": {
@@ -14705,6 +14747,17 @@
       "old-goa": [
         "2026-12-10"
       ]
+    },
+    "collection_carousel_dests:konkan-coast": {
+      "mumbai": [
+        "2026-12-17"
+      ],
+      "murud-janjira": [
+        "2026-12-17"
+      ],
+      "ganpatipule": [
+        "2026-12-17"
+      ]
     }
   },
   "infographic": {
@@ -14720,7 +14773,7 @@
   "ugc_music_history": [],
   "last_picked": {
     "shared_best": "mumbai",
-    "collection": "india-wildlife-safari"
+    "collection": "konkan-coast"
   },
   "manual_skip_dests": {},
   "data_carousel_floor_last": "2026-12-12",
