@@ -37991,3 +37991,19 @@ Date range: 2026-04-15 → 2026-12-16
 2026-12-17 14:34:53  INFO      [facebook/Nakshiq] ✅ carousel published (route) · post_id=LZgy2
 2026-12-17 14:34:53  INFO      Carousel run complete (fmt=route, posted=True).
 2026-12-17 14:34:53  INFO      ════════════════════════════════════════════════════════════
+2026-12-18 01:35:17  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-18 01:35:17  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-18 01:35:18  INFO          Requesting upload URL for gangtok__sos__voiced__hinglish.mp4 (60,964,603 bytes, video/mp4)
+2026-12-18 01:35:21  INFO          Uploading to R2 (timeout=300s)...
+2026-12-18 01:35:47  INFO          R2 PUT OK. Confirming...
+2026-12-18 01:35:51  INFO          Media ready: kDJqs (60,964,603 bytes · gangtok__sos__voiced__hinglish.mp4)
+2026-12-18 01:35:51  INFO          Requesting upload URL for gangtok__sos__voiced__cover.jpg (730,318 bytes, image/jpeg)
+2026-12-18 01:35:53  INFO          Uploading to R2 (timeout=120s)...
+2026-12-18 01:35:55  INFO          R2 PUT OK. Confirming...
+2026-12-18 01:35:59  INFO          Media ready: HT6xC (730,318 bytes · gangtok__sos__voiced__cover.jpg)
+2026-12-18 01:36:08  WARNING   [instagram/nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-18 01:37:31  INFO          Requesting upload URL for chandipur__odd_thing__voiced__en.mp4 (10,929,972 bytes, video/mp4)
+2026-12-18 01:37:34  INFO          Uploading to R2 (timeout=300s)...
+2026-12-18 01:37:40  INFO          R2 PUT OK. Confirming...
+2026-12-18 01:37:43  INFO          Media ready: zg7wh (10,929,972 bytes · chandipur__odd_thing__voiced__en.mp4)
+2026-12-18 01:37:54  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
