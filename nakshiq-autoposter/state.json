@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-17",
-    "PdMu0_evening": "2026-12-17",
+    "PdMu0": "2026-12-18",
+    "PdMu0_evening": "2026-12-18",
     "PdMu0_carousel": "2026-12-18"
   },
-  "last_sync": "2026-12-17T19:07:43.977244+00:00",
+  "last_sync": "2026-12-18T19:03:24.780385+00:00",
   "posted_destinations": [
     {
       "destination_id": "mawsynram",
@@ -181,6 +181,10 @@
     {
       "destination_id": "porbandar",
       "date": "2026-12-18"
+    },
+    {
+      "destination_id": "mumbai",
+      "date": "2026-12-18"
     }
   ],
   "posted_formats": {
@@ -208,7 +212,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "data_carousel",
       "v4_dw_archival_modern_carousel",
       "score_card",
       "score_card",
@@ -224,6 +227,7 @@
       "v2_local_knows",
       "score_card",
       "data_carousel",
+      "score_card",
       "score_card",
       "score_card",
       "score_card",
@@ -13530,6 +13534,17 @@
       "destination": "porbandar",
       "format": "carousel.food",
       "media_id": "carousel_food_2026-12-18"
+    },
+    {
+      "timestamp": "2026-12-18T19:04:13.578176+00:00",
+      "date": "2026-12-18",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "aAivk",
+      "destination": "mumbai",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "mumbai.mp4"
     }
   ],
   "theme_usage": {
@@ -13551,7 +13566,8 @@
         "2026-10-15",
         "2026-11-18",
         "2026-11-24",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
       "chennai": [
         "2026-05-20",
@@ -14096,7 +14112,8 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -14216,7 +14233,8 @@
         "2026-05-26",
         "2026-08-27",
         "2026-10-15",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-18"
       ],
       "chennai": [
         "2026-05-26",
@@ -14491,7 +14509,8 @@
         "2026-11-20",
         "2026-11-27",
         "2026-12-04",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-18"
       ]
     },
     "collections": {
