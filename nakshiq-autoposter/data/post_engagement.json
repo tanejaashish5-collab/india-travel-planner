@@ -592,13 +592,13 @@
     "account": "nakshiq",
     "account_count": 1,
     "aggregated": {
-      "average_engagement_rate": 0.8064516129032258,
+      "average_engagement_rate": 1.6,
       "total_comments": 0,
       "total_impressions": 0,
-      "total_likes": 1,
-      "total_reach": 124,
+      "total_likes": 2,
+      "total_reach": 125,
       "total_shares": 0,
-      "total_views": 141
+      "total_views": 142
     },
     "destination": "kutch",
     "format": "scenario_window",
@@ -606,17 +606,17 @@
       "comments": 0,
       "engagement_total": 0,
       "impressions": 0,
-      "likes": 1,
-      "reach": 124,
+      "likes": 2,
+      "reach": 125,
       "saves": 0,
       "shares": 0,
-      "views": 141
+      "views": 142
     },
     "network": "instagram",
     "platform_post_id": "18386575747301211",
     "post_id": "2HhKB",
     "published_at": "2026-12-11T14:37:39.548Z",
-    "pulled_at": "2026-12-17T01:53:10.729302+00:00",
+    "pulled_at": "2026-12-18T00:42:52.731887+00:00",
     "utm_content": "scenario_window"
   },
   "2UBO8": {
@@ -1053,6 +1053,37 @@
     "pulled_at": "2026-10-08T01:09:08.512207+00:00",
     "utm_content": "scenario_month_later"
   },
+  "3oE8e": {
+    "account": "@naksh-iq",
+    "account_count": 1,
+    "aggregated": {
+      "average_engagement_rate": 0,
+      "total_comments": 0,
+      "total_impressions": 0,
+      "total_likes": 6,
+      "total_reach": 0,
+      "total_shares": 0,
+      "total_views": 663
+    },
+    "destination": "chandipur",
+    "format": "scenario_odd_thing",
+    "metrics": {
+      "comments": 0,
+      "engagement_total": 0,
+      "impressions": 0,
+      "likes": 6,
+      "reach": 0,
+      "saves": 0,
+      "shares": 0,
+      "views": 663
+    },
+    "network": "youtube",
+    "platform_post_id": "41ylMqMfQX4",
+    "post_id": "3oE8e",
+    "published_at": "2026-12-17T14:37:56.722Z",
+    "pulled_at": "2026-12-18T00:43:41.560237+00:00",
+    "utm_content": "scenario_odd_thing"
+  },
   "3oTCt": {
     "account": "Nakshiq",
     "account_count": 1,
@@ -1081,7 +1112,7 @@
     "platform_post_id": "1040562729145369_122132296184700092",
     "post_id": "3oTCt",
     "published_at": "2026-12-15T03:56:35.416Z",
-    "pulled_at": "2026-12-17T01:53:34.319695+00:00",
+    "pulled_at": "2026-12-18T00:43:21.897138+00:00",
     "utm_content": "kovalam-carousel_collection-20261215"
   },
   "3s0Yj": {
@@ -1701,7 +1732,7 @@
     "platform_post_id": "1040562729145369_122132386274700092",
     "post_id": "4JHaz",
     "published_at": "2026-12-16T03:06:51.789Z",
-    "pulled_at": "2026-12-17T01:53:40.194227+00:00",
+    "pulled_at": "2026-12-18T00:43:29.042288+00:00",
     "utm_content": "raghurajpur-carousel_festival-20261216"
   },
   "4JjN8": {
@@ -1732,7 +1763,7 @@
     "platform_post_id": "18424564258082972",
     "post_id": "4JjN8",
     "published_at": "2026-12-12T14:37:36.127Z",
-    "pulled_at": "2026-12-17T01:53:20.062533+00:00",
+    "pulled_at": "2026-12-18T00:43:05.066834+00:00",
     "utm_content": "scenario_odd_thing"
   },
   "4KBDd": {
@@ -4256,7 +4287,7 @@
       "total_likes": 1,
       "total_reach": 0,
       "total_shares": 0,
-      "total_views": 169
+      "total_views": 173
     },
     "destination": "bijapur",
     "format": "scenario_hidden_gems",
@@ -4268,13 +4299,13 @@
       "reach": 0,
       "saves": 0,
       "shares": 0,
-      "views": 169
+      "views": 173
     },
     "network": "youtube",
     "platform_post_id": "nqYpaKmcIb0",
     "post_id": "9sLhg",
     "published_at": "2026-12-15T14:38:29.699Z",
-    "pulled_at": "2026-12-17T01:53:38.605776+00:00",
+    "pulled_at": "2026-12-18T00:43:26.829492+00:00",
     "utm_content": "scenario_hidden_gems"
   },
   "9shMc": {
@@ -4287,7 +4318,7 @@
       "total_likes": 8,
       "total_reach": 0,
       "total_shares": 0,
-      "total_views": 176
+      "total_views": 177
     },
     "destination": "kutch",
     "format": "scenario_window",
@@ -4299,13 +4330,13 @@
       "reach": 0,
       "saves": 0,
       "shares": 0,
-      "views": 176
+      "views": 177
     },
     "network": "youtube",
     "platform_post_id": "g2WLJGhQgYQ",
     "post_id": "9shMc",
     "published_at": "2026-12-12T14:38:26.053Z",
-    "pulled_at": "2026-12-17T01:53:22.716545+00:00",
+    "pulled_at": "2026-12-18T00:43:07.238030+00:00",
     "utm_content": "scenario_window"
   },
   "A2d17": {
@@ -4628,7 +4659,7 @@
       "total_likes": 0,
       "total_reach": 0,
       "total_shares": 0,
-      "total_views": 31
+      "total_views": 34
     },
     "destination": "kasauli",
     "format": "scenario_vs",
@@ -4640,13 +4671,13 @@
       "reach": 0,
       "saves": 0,
       "shares": 0,
-      "views": 31
+      "views": 34
     },
     "network": "youtube",
     "platform_post_id": "CadVgZAul38",
     "post_id": "Avl4X",
     "published_at": "2026-12-16T14:37:32.268Z",
-    "pulled_at": "2026-12-17T01:53:44.645398+00:00",
+    "pulled_at": "2026-12-18T00:43:34.420126+00:00",
     "utm_content": "scenario_vs"
   },
   "Az9Xz": {
@@ -5552,13 +5583,13 @@
     "account": "nakshiq",
     "account_count": 1,
     "aggregated": {
-      "average_engagement_rate": 1.7857142857142856,
+      "average_engagement_rate": 2.4390243902439024,
       "total_comments": 0,
       "total_impressions": 0,
-      "total_likes": 2,
-      "total_reach": 112,
+      "total_likes": 3,
+      "total_reach": 123,
       "total_shares": 0,
-      "total_views": 123
+      "total_views": 134
     },
     "destination": "chandipur",
     "format": "scenario_odd_thing",
@@ -5566,17 +5597,17 @@
       "comments": 0,
       "engagement_total": 0,
       "impressions": 0,
-      "likes": 2,
-      "reach": 112,
+      "likes": 3,
+      "reach": 123,
       "saves": 0,
       "shares": 0,
-      "views": 123
+      "views": 134
     },
     "network": "instagram",
     "platform_post_id": "18117495176126705",
     "post_id": "DMq7C",
     "published_at": "2026-12-16T14:36:39.958Z",
-    "pulled_at": "2026-12-17T01:53:43.034035+00:00",
+    "pulled_at": "2026-12-18T00:43:32.219334+00:00",
     "utm_content": "scenario_odd_thing"
   },
   "DaYjc": {
@@ -5930,7 +5961,7 @@
       "total_likes": 0,
       "total_reach": 0,
       "total_shares": 0,
-      "total_views": 81
+      "total_views": 82
     },
     "destination": "hyderabad",
     "format": "scenario_eat_here",
@@ -5942,13 +5973,13 @@
       "reach": 0,
       "saves": 0,
       "shares": 0,
-      "views": 81
+      "views": 82
     },
     "network": "youtube",
     "platform_post_id": "rVAgjhuTjWk",
     "post_id": "EOPCx",
     "published_at": "2026-12-11T14:38:50.427Z",
-    "pulled_at": "2026-12-17T01:53:13.155258+00:00",
+    "pulled_at": "2026-12-18T00:42:54.921934+00:00",
     "utm_content": "scenario_eat_here"
   },
   "EPVNX": {
@@ -8435,13 +8466,13 @@
     "account": "nakshiq",
     "account_count": 1,
     "aggregated": {
-      "average_engagement_rate": 0.9615384615384616,
+      "average_engagement_rate": 1.8867924528301887,
       "total_comments": 0,
       "total_impressions": 0,
-      "total_likes": 0,
-      "total_reach": 104,
+      "total_likes": 1,
+      "total_reach": 106,
       "total_shares": 1,
-      "total_views": 114
+      "total_views": 116
     },
     "destination": "kasauli",
     "format": "scenario_vs",
@@ -8449,17 +8480,17 @@
       "comments": 0,
       "engagement_total": 0,
       "impressions": 0,
-      "likes": 0,
-      "reach": 104,
+      "likes": 1,
+      "reach": 106,
       "saves": 0,
       "shares": 1,
-      "views": 114
+      "views": 116
     },
     "network": "instagram",
     "platform_post_id": "18115739963249501",
     "post_id": "JD1RM",
     "published_at": "2026-12-15T14:37:29.542Z",
-    "pulled_at": "2026-12-17T01:53:36.956399+00:00",
+    "pulled_at": "2026-12-18T00:43:24.638320+00:00",
     "utm_content": "scenario_vs"
   },
   "JH5Fr": {
@@ -9546,6 +9577,37 @@
     "published_at": "2026-06-24T07:59:40.238Z",
     "pulled_at": "2026-06-30T22:44:06.835317+00:00",
     "utm_content": "srinagar-yt_short-20260624"
+  },
+  "LZgy2": {
+    "account": "Nakshiq",
+    "account_count": 1,
+    "aggregated": {
+      "average_engagement_rate": 0,
+      "total_comments": 0,
+      "total_impressions": 0,
+      "total_likes": 0,
+      "total_reach": 0,
+      "total_shares": 0,
+      "total_views": 0
+    },
+    "destination": "hyderabad",
+    "format": "carousel.route",
+    "metrics": {
+      "comments": 0,
+      "engagement_total": 0,
+      "impressions": 0,
+      "likes": 0,
+      "reach": 0,
+      "saves": 0,
+      "shares": 0,
+      "views": 0
+    },
+    "network": "facebook",
+    "platform_post_id": "1040562729145369_122132522840700092",
+    "post_id": "LZgy2",
+    "published_at": "2026-12-17T14:35:07.622Z",
+    "pulled_at": "2026-12-18T00:43:36.652239+00:00",
+    "utm_content": "hyderabad-carousel_route-20261217"
   },
   "LaBDy": {
     "account": "nakshiq",
@@ -12272,7 +12334,7 @@
     "platform_post_id": "1040562729145369_122132012594700092",
     "post_id": "R1Vrh",
     "published_at": "2026-12-12T00:44:25.562Z",
-    "pulled_at": "2026-12-17T01:53:15.054344+00:00",
+    "pulled_at": "2026-12-18T00:42:58.956307+00:00",
     "utm_content": "ajmer-carousel_cost-20261212"
   },
   "R7oUH": {
@@ -12644,7 +12706,7 @@
     "platform_post_id": "1040562729145369_122132183192700092",
     "post_id": "S5oVD",
     "published_at": "2026-12-13T23:04:39.753Z",
-    "pulled_at": "2026-12-17T01:53:28.707842+00:00",
+    "pulled_at": "2026-12-18T00:43:14.601512+00:00",
     "utm_content": "panaji-carousel_window-20261213"
   },
   "SHcpN": {
@@ -14599,6 +14661,37 @@
     "published_at": "2026-08-15T07:48:14.775Z",
     "pulled_at": "2026-08-21T21:43:07.409686+00:00",
     "utm_content": "port-blair-greeting_independence-day-20260815"
+  },
+  "XjoE3": {
+    "account": "nakshiq",
+    "account_count": 1,
+    "aggregated": {
+      "average_engagement_rate": 2.2598870056497176,
+      "total_comments": 0,
+      "total_impressions": 0,
+      "total_likes": 3,
+      "total_reach": 177,
+      "total_shares": 0,
+      "total_views": 194
+    },
+    "destination": "gangtok",
+    "format": "scenario_sos",
+    "metrics": {
+      "comments": 0,
+      "engagement_total": 0,
+      "impressions": 0,
+      "likes": 3,
+      "reach": 177,
+      "saves": 1,
+      "shares": 0,
+      "views": 194
+    },
+    "network": "instagram",
+    "platform_post_id": "18200874643392844",
+    "post_id": "XjoE3",
+    "published_at": "2026-12-17T14:37:29.199Z",
+    "pulled_at": "2026-12-18T00:43:39.366361+00:00",
+    "utm_content": "scenario_sos"
   },
   "XlPCP": {
     "account": "Nakshiq",
@@ -19898,7 +19991,7 @@
     "platform_post_id": "17977387548194935",
     "post_id": "jRckj",
     "published_at": "2026-12-14T14:37:03.379Z",
-    "pulled_at": "2026-12-17T01:53:31.086298+00:00",
+    "pulled_at": "2026-12-18T00:43:17.372196+00:00",
     "utm_content": "scenario_hidden_gems"
   },
   "jUDfA": {
@@ -21975,7 +22068,7 @@
     "platform_post_id": "18129711707316199",
     "post_id": "nhhOC",
     "published_at": "2026-12-13T14:36:48.430Z",
-    "pulled_at": "2026-12-17T01:53:25.355476+00:00",
+    "pulled_at": "2026-12-18T00:43:10.259509+00:00",
     "utm_content": "scenario_swap"
   },
   "njiaH": {
@@ -23662,7 +23755,7 @@
       "total_likes": 0,
       "total_reach": 0,
       "total_shares": 0,
-      "total_views": 188
+      "total_views": 229
     },
     "destination": "panaji",
     "format": "scenario_swap",
@@ -23674,13 +23767,13 @@
       "reach": 0,
       "saves": 0,
       "shares": 0,
-      "views": 188
+      "views": 229
     },
     "network": "youtube",
     "platform_post_id": "hg4KxIIYkrA",
     "post_id": "rSUKh",
     "published_at": "2026-12-14T14:37:46.655Z",
-    "pulled_at": "2026-12-17T01:53:32.669143+00:00",
+    "pulled_at": "2026-12-18T00:43:19.645682+00:00",
     "utm_content": "scenario_swap"
   },
   "rbDG4": {
@@ -26098,7 +26191,7 @@
     "platform_post_id": "GAqNlknJ5zk",
     "post_id": "y66IO",
     "published_at": "2026-12-13T14:37:26.131Z",
-    "pulled_at": "2026-12-17T01:53:27.099649+00:00",
+    "pulled_at": "2026-12-18T00:43:12.380985+00:00",
     "utm_content": "scenario_odd_thing"
   },
   "yCQCj": {
@@ -26625,7 +26718,7 @@
     "platform_post_id": "1040562729145369_122132036138700092",
     "post_id": "z8Oef",
     "published_at": "2026-12-12T07:12:19.501Z",
-    "pulled_at": "2026-12-17T01:53:17.381827+00:00",
+    "pulled_at": "2026-12-18T00:43:01.249300+00:00",
     "utm_content": "shirdi-data_carousel-20261212"
   },
   "zO8Ue": {
