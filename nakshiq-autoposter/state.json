@@ -40,7 +40,7 @@
     "PdMu0_evening": "2026-12-19",
     "PdMu0_carousel": "2026-12-19"
   },
-  "last_sync": "2026-12-19T17:23:43.914906+00:00",
+  "last_sync": "2026-12-19T18:35:08.001623+00:00",
   "posted_destinations": [
     {
       "destination_id": "nalsarovar",
@@ -13956,6 +13956,11 @@
       ]
     },
     "morning_formats": {
+      "hidden_gem_reveal": [
+        "2026-05-22",
+        "2026-06-22",
+        "2026-12-19"
+      ],
       "tourist_map": [
         "2026-05-22",
         "2026-06-15",
@@ -14222,9 +14227,6 @@
         "2026-09-01",
         "2026-10-20",
         "2026-12-01"
-      ],
-      "hidden_gem_reveal": [
-        "2026-12-19"
       ]
     },
     "reels": {
@@ -14811,8 +14813,7 @@
         "2026-12-17"
       ]
     },
-    "routes": {},
-    "hidden_gem_reveal": {}
+    "routes": {}
   },
   "infographic": {
     "last_topic_idx": 2,
