@@ -38278,3 +38278,19 @@ Date range: 2026-04-15 → 2026-12-18
 2026-12-19 13:30:08  INFO      [facebook/Nakshiq] ✅ carousel published (festival) · post_id=NEB2U
 2026-12-19 13:30:08  INFO      Carousel run complete (fmt=festival, posted=True).
 2026-12-19 13:30:08  INFO      ════════════════════════════════════════════════════════════
+2026-12-19 20:05:18  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-19 20:05:18  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-19 20:05:19  INFO          Requesting upload URL for aurangabad__list_of_3__voiced__hinglish.mp4 (73,514,239 bytes, video/mp4)
+2026-12-19 20:05:22  INFO          Uploading to R2 (timeout=300s)...
+2026-12-19 20:06:04  INFO          R2 PUT OK. Confirming...
+2026-12-19 20:06:07  INFO          Media ready: lhj3g (73,514,239 bytes · aurangabad__list_of_3__voiced__hinglish.mp4)
+2026-12-19 20:06:07  INFO          Requesting upload URL for aurangabad__list_of_3__voiced__cover.jpg (361,346 bytes, image/jpeg)
+2026-12-19 20:06:10  INFO          Uploading to R2 (timeout=120s)...
+2026-12-19 20:06:13  INFO          R2 PUT OK. Confirming...
+2026-12-19 20:06:17  INFO          Media ready: aEpZc (361,346 bytes · aurangabad__list_of_3__voiced__cover.jpg)
+2026-12-19 20:06:25  WARNING   [instagram/nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-19 20:07:56  INFO          Requesting upload URL for gangtok__sos__voiced__en.mp4 (60,911,521 bytes, video/mp4)
+2026-12-19 20:07:59  INFO          Uploading to R2 (timeout=300s)...
+2026-12-19 20:08:36  INFO          R2 PUT OK. Confirming...
+2026-12-19 20:08:39  INFO          Media ready: glenB (60,911,521 bytes · gangtok__sos__voiced__en.mp4)
+2026-12-19 20:08:48  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
