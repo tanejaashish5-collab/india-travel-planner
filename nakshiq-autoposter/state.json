@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-18",
-    "PdMu0_evening": "2026-12-18",
+    "PdMu0": "2026-12-19",
+    "PdMu0_evening": "2026-12-19",
     "PdMu0_carousel": "2026-12-19"
   },
-  "last_sync": "2026-12-18T19:03:24.780385+00:00",
+  "last_sync": "2026-12-19T17:23:43.914906+00:00",
   "posted_destinations": [
     {
       "destination_id": "nalsarovar",
@@ -165,6 +165,10 @@
     {
       "destination_id": "nagarjuna-sagar",
       "date": "2026-12-19"
+    },
+    {
+      "destination_id": "modhera",
+      "date": "2026-12-19"
     }
   ],
   "posted_formats": {
@@ -192,7 +196,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "v4_dw_archival_modern_carousel",
       "score_card",
       "score_card",
       "tourist_trap",
@@ -212,7 +215,8 @@
       "score_card",
       "score_card",
       "score_card",
-      "score_card"
+      "score_card",
+      "hidden_gem_reveal"
     ]
   },
   "post_log": [
@@ -13534,6 +13538,35 @@
       "destination": "nagarjuna-sagar",
       "format": "carousel.festival",
       "media_id": "carousel_festival_2026-12-19"
+    },
+    {
+      "timestamp": "2026-12-19T14:37:56.683793+00:00",
+      "date": "2026-12-19",
+      "platform": "instagram",
+      "post_id": "2Hz9p",
+      "destination": "aurangabad",
+      "format": "scenario_list_of_3",
+      "media_id": "lhj3g"
+    },
+    {
+      "timestamp": "2026-12-19T14:38:57.261054+00:00",
+      "date": "2026-12-19",
+      "platform": "youtube",
+      "post_id": "x9NdZ",
+      "destination": "gangtok",
+      "format": "scenario_sos",
+      "media_id": "glenB"
+    },
+    {
+      "timestamp": "2026-12-19T17:24:25.475361+00:00",
+      "date": "2026-12-19",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "8QbUg",
+      "destination": "modhera",
+      "format": "hidden_gem_reveal",
+      "has_media": true,
+      "media_id": "modhera.mp4"
     }
   ],
   "theme_usage": {
@@ -13803,7 +13836,8 @@
       ],
       "modhera": [
         "2026-11-02",
-        "2026-11-14"
+        "2026-11-14",
+        "2026-12-19"
       ],
       "pondicherry": [
         "2026-11-02"
@@ -14188,6 +14222,9 @@
         "2026-09-01",
         "2026-10-20",
         "2026-12-01"
+      ],
+      "hidden_gem_reveal": [
+        "2026-12-19"
       ]
     },
     "reels": {
@@ -14348,7 +14385,8 @@
         "2026-11-13"
       ],
       "modhera": [
-        "2026-11-14"
+        "2026-11-14",
+        "2026-12-19"
       ],
       "spiti-valley": [
         "2026-11-15"
@@ -14471,7 +14509,8 @@
         "2026-11-14",
         "2026-11-21",
         "2026-12-05",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-19"
       ],
       "adventurers": [
         "2026-05-29",
@@ -14771,7 +14810,9 @@
       "ganpatipule": [
         "2026-12-17"
       ]
-    }
+    },
+    "routes": {},
+    "hidden_gem_reveal": {}
   },
   "infographic": {
     "last_topic_idx": 2,
@@ -14785,7 +14826,7 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "mumbai",
+    "shared_best": "old-goa",
     "collection": "konkan-coast"
   },
   "manual_skip_dests": {},
