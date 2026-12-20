@@ -1,4 +1,4 @@
-# Cinematic readiness — 2026-12-13
+# Cinematic readiness — 2026-12-20
 
 Total: **533** dests · A=**373** · HS-B=**29** · B=**131** · C=**0**
 
