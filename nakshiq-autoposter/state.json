@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-19",
-    "PdMu0_evening": "2026-12-19",
+    "PdMu0": "2026-12-20",
+    "PdMu0_evening": "2026-12-20",
     "PdMu0_carousel": "2026-12-20"
   },
-  "last_sync": "2026-12-19T18:35:08.001623+00:00",
+  "last_sync": "2026-12-20T15:54:58.340903+00:00",
   "posted_destinations": [
     {
       "destination_id": "neemrana",
@@ -165,6 +165,10 @@
     {
       "destination_id": "gandikota",
       "date": "2026-12-20"
+    },
+    {
+      "destination_id": "badami",
+      "date": "2026-12-20"
     }
   ],
   "posted_formats": {
@@ -193,7 +197,6 @@
     ],
     "PdMu0": [
       "score_card",
-      "score_card",
       "tourist_trap",
       "score_card",
       "score_card",
@@ -212,7 +215,8 @@
       "score_card",
       "score_card",
       "score_card",
-      "hidden_gem_reveal"
+      "hidden_gem_reveal",
+      "score_card"
     ]
   },
   "post_log": [
@@ -13572,6 +13576,35 @@
       "destination": "gandikota",
       "format": "carousel.window",
       "media_id": "carousel_window_2026-12-20"
+    },
+    {
+      "timestamp": "2026-12-20T14:38:27.507196+00:00",
+      "date": "2026-12-20",
+      "platform": "instagram",
+      "post_id": "KwWcu",
+      "destination": "jagdalpur",
+      "format": "scenario_map_reveal",
+      "media_id": "ej9H4"
+    },
+    {
+      "timestamp": "2026-12-20T14:40:44.282828+00:00",
+      "date": "2026-12-20",
+      "platform": "youtube",
+      "post_id": "jRqan",
+      "destination": "aurangabad",
+      "format": "scenario_list_of_3",
+      "media_id": "koHFr"
+    },
+    {
+      "timestamp": "2026-12-20T15:55:41.125980+00:00",
+      "date": "2026-12-20",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "jRq06",
+      "destination": "badami",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "badami.mp4"
     }
   ],
   "theme_usage": {
@@ -13905,11 +13938,13 @@
         "2026-12-06"
       ],
       "badami": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-20"
       ],
       "old-goa": [
         "2026-12-04",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-20"
       ],
       "diamond-triangle": [
         "2026-12-04"
@@ -14146,7 +14181,8 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-20"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -14426,7 +14462,8 @@
         "2026-12-02"
       ],
       "badami": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-20"
       ],
       "old-goa": [
         "2026-12-04"
@@ -14835,7 +14872,7 @@
     "collection": "konkan-coast"
   },
   "manual_skip_dests": {},
-  "data_carousel_floor_last": "2026-12-12",
+  "data_carousel_floor_last": "2026-12-20",
   "reel_studio_routes": {
     "khardung-la-nubra-circuit": "2026-08-05",
     "ladakh-manali-biker": "2026-08-07",
