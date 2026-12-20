@@ -1,9 +1,9 @@
-# SOS backlog run: 11 numbers sourced across 10 rows
+# SOS backlog run: 13 numbers sourced across 12 rows
 
 **Date:** 2026-12-20
-**Trigger:** scheduled sos-backlog run (1h before the Monday `sos-auto-reverify` cron)
-**Outcome:** 11 numbers sourced (12 number-row pairs, 10 rows) via `sos-source-map-insert.mjs`.
-Backlog was 119 rows: 114 `needs_source`, 5 `source_unreachable`, 0 `number_changed`.
+**Trigger:** scheduled sos-backlog run
+**Outcome:** 13 numbers sourced (14 number-row pairs, 12 rows) via two sequential `sos-source-map-insert.mjs` runs.
+Backlog was ~118 rows: ~114 `needs_source`, ~4 `source_unreachable`, 0 `number_changed`.
 
 ## What happened
 
@@ -22,7 +22,7 @@ locally where `.gov.in`/`.nic.in` hosts are reachable.
 |---|---|---|
 | agartala | westtripura.gov.in/helpline/ | still unreachable (HTTP non-200) |
 | champhai | champhai.nic.in/helpline/ | still unreachable (HTTP non-200) |
-| haflong | dimahasao.assam.gov.in/all-helplines-numbers | HTTP 200 but `03673236324` appears as `/236324` suffix in the string `03673-1077/236324` — tokenizer cannot emit it as a labeled token; not matchable |
+| haflong | dimahasao.assam.gov.in/all-helplines-numbers | Initially assessed "not matchable" (03673236324 suffix). Second pass found that **036731077** and **9435530412** ARE on the page ("Disaster Mgmt: 03673-1077/236324, 9435530412") and both pass `numberMatchesPage`. Written in second run. |
 | manas-national-park | forest.assam.gov.in (404) | source replaced: found Barpeta DDMA `03665236085` on barpeta.assam.gov.in; row now `confirmed` |
 | pfutsero | phek.nic.in/helpline/ | number `7085063771` not on helpline page; found on phek.nic.in/police/ instead; row now `confirmed` |
 
@@ -42,7 +42,14 @@ locally where `.gov.in`/`.nic.in` hosts are reachable.
 | `7866800737` | s24pgs.gov.in/disaster-management/ | rescue_contact | sundarbans |
 | `03782222021` | westkameng.nic.in/helpline/ | rescue_contact | bhalukpong / bomdila |
 
-All 11 were re-verified live by `sos-source-map-insert.mjs` before writing.
+| `036731077` | dimahasao.assam.gov.in/all-helplines-numbers | rescue_contact | haflong |
+| `9435530412` | dimahasao.assam.gov.in/all-helplines-numbers | rescue_contact | haflong |
+
+All 13 were re-verified live by `sos-source-map-insert.mjs` before writing.
+
+Additionally confirmed on live pages but already in `source_map` with the same URL (no write needed):
+- `08912501233` (visakhapatnam.ap.gov.in/helpline/ — "COVID19 Control Room")
+- `18001030222` (pune.gov.in/helpline/ — "Pune Muncipal Corporation : 1800-1030-222")
 
 ### Key failures / unconfirmed
 
@@ -59,14 +66,37 @@ All 11 were re-verified live by `sos-source-map-insert.mjs` before writing.
 | Palani `04545-240581` | Known dead end — excluded upfront |
 | Walajah `04172-232538` | Known dead end — excluded upfront |
 
-Remaining backlog ~108 `needs_source` + 3 `source_unreachable` (agartala, champhai, haflong)
-after this run. Geo-blocked numbers (Andaman, Kolkata) remain unresolvable from AU without
-a VPN/India proxy.
+Remaining backlog ~106 `needs_source` + 2 `source_unreachable` (agartala, champhai)
+after this run. Haflong is now resolved. Geo-blocked numbers (Andaman, Kolkata) remain
+unresolvable from AU without a VPN/India proxy.
 
 ## What needs founder attention
 
 None — this run made progress. The 3 known dead ends remain permanently excluded.
-Haflong `03673236324` and Tripura `03812322971` are not broken — they are on the official
-pages in formats the tokenizer cannot reconstruct. Fixing them would require either a manual
-source entry (bypassing the cron's match requirement) or a tokenizer patch. Neither is
-urgent.
+Tripura `03812322971` is on the official page in a format the tokenizer cannot reconstruct.
+Fixing it would require a tokenizer patch. Not urgent.
+
+## Script output (second run — added haflong)
+
+```
+allow-list: 3 extra host(s) from f7147da8 (pinned before the run)
+re-verifying 15 entries against their live pages…
+  ✓ 06752222025  rtiodisha.gov.in
+  ✓ 06782262011  rtiodisha.gov.in
+  ✓ 06764236218  rtiodisha.gov.in
+  ✓ 03665236085  barpeta.assam.gov.in
+  ✓ 7085063771  phek.nic.in
+  ✓ 06852250901  koraput.odisha.gov.in
+  ✓ 9438916790  koraput.odisha.gov.in
+  ✓ 8486280037  charaideo.assam.gov.in
+  ✓ 03324488051  s24pgs.gov.in
+  ✓ 7866800737  s24pgs.gov.in
+  ✓ 03782222021  westkameng.nic.in
+  ✓ 036731077  dimahasao.assam.gov.in
+  ✓ 9435530412  dimahasao.assam.gov.in
+  ✓ 08912501233  visakhapatnam.ap.gov.in
+  ✓ 18001030222  pune.gov.in
+all 15 confirmed on their live pages
+
+SOURCED 15 numbers across 2 rows (2 number-row pairs).
+```
