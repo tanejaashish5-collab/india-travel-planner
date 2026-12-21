@@ -1,0 +1,496 @@
+{
+  "ok": true,
+  "date": "2026-12-21",
+  "controlQuery": "lansdowne vs kasauli",
+  "controlStatus": "pass",
+  "probed": 20,
+  "succeeded": 15,
+  "blocked": 5,
+  "errored": 0,
+  "withAiOverview": 15,
+  "citedCount": 4,
+  "citationRate": 26.7,
+  "results": [
+    {
+      "query": "lansdowne vs kasauli",
+      "page": "/en/vs/lansdowne-vs-kasauli",
+      "impressions": null,
+      "position": null,
+      "isControl": true,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": true,
+      "citedSources": [
+        "The Mountains Calling",
+        "Quora",
+        "NakshIQ Lansdowne vs Kasauli comparison"
+      ],
+      "firstOrganicY": 958,
+      "pageHeight": 2993,
+      "organicRankVisible": null,
+      "topOrganic": [
+        "AI Mode replied:",
+        "Everyone Goes to Mussoorie… But These 4 Hidden Hill ...",
+        "Nainital vs Lansdowne: Which is Better for Your Trip?",
+        "Lansdowne Vs Mussoorie for Travel",
+        "Kasauli Shimla: Which Hill Station to Visit in 2026?",
+        "Why Are Travelers Suddenly Choosing Kasauli Over Shimla? ..."
+      ],
+      "aiOverviewExcerpt": "AI Overview [Highlight start] Kasauli is usually the better pick if you want easier road access [Highlight end] , a slightly higher elevation (around 1,927 m), and heritage cafes/walks, while Lansdowne wins if you want a quieter, less commercialized cantonment retreat with pine forests and slow family/senior-friendly downtime.⁠ Tripoto +4 Quick Comparison Vibe & crowds: Both are calm cantonment to"
+    },
+    {
+      "query": "जैसलमेर घूमने का खर्चा",
+      "page": "/hi/cost/jaisalmer",
+      "impressions": 678,
+      "position": 8.6,
+      "isControl": false,
+      "status": "blocked"
+    },
+    {
+      "query": "मसूरी घूमने का खर्च",
+      "page": "/hi/cost/mussoorie",
+      "impressions": 284,
+      "position": 7.2,
+      "isControl": false,
+      "status": "blocked"
+    },
+    {
+      "query": "vietnam vs india",
+      "page": "/en/india-vs/vietnam",
+      "impressions": 250,
+      "position": 7.3,
+      "isControl": false,
+      "status": "blocked"
+    },
+    {
+      "query": "india vs vietnam",
+      "page": "/en/india-vs/vietnam",
+      "impressions": 112,
+      "position": 5.9,
+      "isControl": false,
+      "status": "blocked"
+    },
+    {
+      "query": "jaisalmer trip cost",
+      "page": "/hi/cost/jaisalmer",
+      "impressions": 100,
+      "position": 9.6,
+      "isControl": false,
+      "status": "blocked"
+    },
+    {
+      "query": "jaisalmer ghumne ka kharcha",
+      "page": "/hi/cost/jaisalmer",
+      "impressions": 96,
+      "position": 6.3,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": true,
+      "citedSources": [
+        "Nakshiq जैसलमेर बजट गाइड",
+        "49s",
+        "YouTube"
+      ],
+      "firstOrganicY": 2315,
+      "pageHeight": 4210,
+      "organicRankVisible": null,
+      "topOrganic": [
+        "AI Mode replied:",
+        "AI Mode replied:",
+        "जैसलमेर 2 दिन का पूरा बजट | ₹8000 में जैसलमेर घूम सकते हैं?",
+        "जैसलमेर में 4 लोगों के 4 दिन घूमने का खर्च कितना होगा?",
+        "Jaisalmer Budget Trip 2026: Complete Cost Guide",
+        "जैसलमेर घूमने में 5 जनो कितना खर्चा का सकता है - Facebook"
+      ],
+      "aiOverviewExcerpt": "AI Overview जैसलमेर (राजस्थान) [Highlight start] घूमने का 2 से 3 दिन का खर्च आमतौर पर ₹3,500 से ₹7,000 प्रति व्यक्ति [Highlight end] (बजट से मध्यम स्तर पर, शहर आने-जाने के किराए के बिना) तक आ सकता है। वहीं, दो लोगों के 4 दिन के मध्यम बजट की यात्रा लगभग ₹27,000–₹28,000 के आसपास बैठ सकती है।⁠ Facebook ·दीपिका चौधरी +4 मुख्य खर्चों का अंदाज़ा रहना (होटल और डेजर्ट कैंप): शहर में बजट होटल या गेस्ट हाउस"
+    },
+    {
+      "query": "nagpur vs pune",
+      "page": "/en/vs/nagpur-vs-pune",
+      "impressions": 92,
+      "position": 7.5,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": false,
+      "citedSources": [
+        "Reddit",
+        "Quora",
+        "Versus Nagpur vs Pune"
+      ],
+      "firstOrganicY": 1358,
+      "pageHeight": 3056,
+      "organicRankVisible": null,
+      "topOrganic": [
+        "AI Mode replied:",
+        "AI Mode replied:",
+        "Median age of population - Nagpur vs Pune",
+        "Nagpur Vs Pune Which Is Better",
+        "Walk to Work in Pune or Nagpur: Is It Realistic? - HomeVerse",
+        "Population: how does Nagpur compare to Pune?"
+      ],
+      "aiOverviewExcerpt": "AI Overview [Highlight start] Pune generally wins for career scale, higher salaries, and milder year-round weather, while Nagpur stands out for lower living costs, calmer streets, and central rail/logistics connectivity [Highlight end] .⁠ Facebook ·UPSC With Nikhil_official +3 Quick Comparison Jobs & Economy: Pune has a much deeper private-sector market (IT, ITES, automotive, pharma, startups) and"
+    },
+    {
+      "query": "shimla vs mussoorie",
+      "page": "/en/vs/shimla-vs-mussoorie",
+      "impressions": 90,
+      "position": 8.8,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": false,
+      "citedSources": [
+        "Quora",
+        "TravelCoffee Shimla vs Mussoorie guide"
+      ],
+      "firstOrganicY": 927,
+      "pageHeight": 3095,
+      "organicRankVisible": 9,
+      "topOrganic": [
+        "AI Mode replied:",
+        "AI Mode replied:",
+        "Shimla vs Mussoorie in 2026: Which Hill Station Is Better?",
+        "Shimla vs Manali vs Mussoorie: Which is the Best Hill ...",
+        "Shimla vs Manali vs Mussoorie vs Dalhousie vs Nainital",
+        "Shimla Vs Mussourie - Which of them has better Mall Road?"
+      ],
+      "aiOverviewExcerpt": "AI Overview [Highlight start] Choose Shimla if you want wider heritage streets, toy-train charm, and easy day trips (like Kufri or Naldehra), and choose Mussoorie if you want a slightly shorter drive from Delhi, Doon Valley views, and café-heavy walks around Landour [Highlight end] .⁠ Travel Coffee +2 Quick Comparison Vibe & layout: Shimla feels more like a full mountain city with a larger connect"
+    },
+    {
+      "query": "manali jane ka kharcha",
+      "page": "/hi/cost/manali",
+      "impressions": 84,
+      "position": 10,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": false,
+      "citedSources": [
+        "Suzu Travels की मनाली बजट गाइड",
+        "Bajaj Finserv की मनाली यात्रा लागत गाइड",
+        "YouTube"
+      ],
+      "firstOrganicY": 1721,
+      "pageHeight": 3937,
+      "organicRankVisible": null,
+      "topOrganic": [
+        "AI Mode reply for manali jane ka kharcha",
+        "AI Mode replied:",
+        "मनाली यात्रा का खर्च - जानिए मनाली घूमने का कितना खर्चा आएगा",
+        "Manali Trip Cost - Know How Much It Costs to Visit Manali",
+        "मनाली यात्रा का खर्च 2027: जोड़ों और परिवारों के लिए बजट",
+        "Manali Trip Cost 2027: Budget for Couples & Families"
+      ],
+      "aiOverviewExcerpt": "AI Overview [Highlight start] दिल्ली से मनाली की 3 से 5 दिन की ट्रिप का खर्च आमतौर पर ₹7,000 से ₹24,000 प्रति व्यक्ति [Highlight end] के बीच आता है, जो आपके होटल, ट्रैवल और एक्टिविटीज़ पर निर्भर करता है।⁠ Travel Coffee +2 बजट के हिसाब से कुल अंदाज़ा बजट / बैकपैकर: लगभग ₹7,000 – ₹11,000 प्रति व्यक्ति (वोल्वो बस, हॉस्टल/गेस्टहाउस, ढाबा खाना) मिड-रेंज (आरामदायक): लगभग ₹13,000 – ₹24,000 प्रति व्यक्ति "
+    },
+    {
+      "query": "jaisalmer ghumne me kitna kharcha aayega",
+      "page": "/hi/cost/jaisalmer",
+      "impressions": 80,
+      "position": 5.4,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": true,
+      "citedSources": [
+        "Nakshiq जैसलमेर बजट गाइड",
+        "49s",
+        "YouTube",
+        "Jaisalmer Low Budget Tour Plan 2026",
+        "10"
+      ],
+      "firstOrganicY": 1770,
+      "pageHeight": 4562,
+      "organicRankVisible": 3,
+      "topOrganic": [
+        "AI Mode replied:",
+        "AI Mode replied:",
+        "जैसलमेर घूमने का खर्चा: कितना खर्च आता है",
+        "जैसलमेर की बजट यात्रा 2026: संपूर्ण लागत गाइड",
+        "Jaisalmer Budget Trip 2026: Complete Cost Guide",
+        "जैसलमेर के 3 और 4 दिन के टूर पैकेज ₹2999 प्रति व्यक्ति (सभी ..."
+      ],
+      "aiOverviewExcerpt": "AI Overview जैसलमेर (राजस्थान) [Highlight start] घूमने का 2 से 3 दिन का खर्च आमतौर पर ₹3,500 से ₹7,000 प्रति व्यक्ति [Highlight end] (बजट से मध्यम स्तर पर, शहर आने-जाने के किराए के बिना) तक आ सकता है। वहीं, दो लोगों के 4 दिन के मध्यम बजट की यात्रा लगभग ₹27,000–₹28,000 के आसपास बैठ सकती है।⁠ Facebook ·दीपिका चौधरी +4 मुख्य खर्चों का अंदाज़ा रहना (होटल और डेजर्ट कैंप): शहर में बजट होटल या गेस्ट हाउस"
+    },
+    {
+      "query": "mussoorie vs shimla",
+      "page": "/en/vs/shimla-vs-mussoorie",
+      "impressions": 75,
+      "position": 8.2,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": false,
+      "citedSources": [
+        "TravelCoffee Shimla vs Mussoorie guide",
+        "Quora",
+        "Reddit"
+      ],
+      "firstOrganicY": 1795,
+      "pageHeight": 3916,
+      "organicRankVisible": 9,
+      "topOrganic": [
+        "AI Mode reply for mussoorie vs shimla",
+        "AI Mode replied:",
+        "Shimla vs Mussoorie in 2026: Which Hill Station Is Better?",
+        "Which one is most beautiful Shimla or Mussoorie?",
+        "Shimla vs Manali vs Mussoorie: Which is the Best Hill ...",
+        "Shimla Vs Mussourie - Which of them has better Mall Road?"
+      ],
+      "aiOverviewExcerpt": "AI Overview [Highlight start] Choose Mussoorie for a closer, quicker getaway from Delhi with relaxed café walks and Landour views, and choose Shimla for broader colonial heritage, a bigger pedestrian Ridge/Mall zone, and better winter/snow odds [Highlight end] .⁠ Travel Coffee +2 At a Glance Factor Mussoorie Shimla Distance from Delhi ~280–299 km (shorter road trip) ~342–350 km Elevation ~2,005 m "
+    },
+    {
+      "query": "shimla or mussoorie which is better",
+      "page": "/en/vs/shimla-vs-mussoorie",
+      "impressions": 73,
+      "position": 7.7,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": false,
+      "citedSources": [
+        "Shimla vs Mussoorie comparison guide"
+      ],
+      "firstOrganicY": 1695,
+      "pageHeight": 3872,
+      "organicRankVisible": 9,
+      "topOrganic": [
+        "AI Mode reply for shimla or mussoorie which is better",
+        "AI Mode replied:",
+        "Shimla vs Mussoorie in 2026: Which Hill Station Is Better?",
+        "Which one is most beautiful Shimla or Mussoorie?",
+        "Shimla vs Manali vs Mussoorie: Which is the Best Hill ...",
+        "Shimla vs Manali vs Mussoorie vs Dalhousie vs Nainital"
+      ],
+      "aiOverviewExcerpt": "AI Overview [Highlight start] Mussoorie is usually better for a quick Delhi NCR weekend with cafés, viewpoints, and quiet walks, while Shimla wins for a longer 3–4 day trip with colonial heritage, the toy train, and wider day-trip circuits [Highlight end] .⁠ Travel Coffee +1 Quick Comparison Factor Shimla Mussoorie Best vibe Bigger hill city, colonial heritage, car-free Ridge/Mall Road Laid-back v"
+    },
+    {
+      "query": "manali jane ka kharcha kitna hai",
+      "page": "/hi/cost/manali",
+      "impressions": 72,
+      "position": 9.8,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": false,
+      "citedSources": [
+        "Loving Trails ki Delhi–Manali cost guide",
+        "MakeMyTrip ke Manali tour packages"
+      ],
+      "firstOrganicY": 1607,
+      "pageHeight": 3887,
+      "organicRankVisible": null,
+      "topOrganic": [
+        "AI Mode reply for manali jane ka kharcha kitna hai",
+        "मनाली यात्रा का खर्च - जानिए मनाली घूमने का कितना खर्चा आएगा",
+        "Manali Trip Cost - Know How Much It Costs to Visit Manali",
+        "मनाली यात्रा का खर्च 2027: जोड़ों और परिवारों के लिए बजट",
+        "Manali Trip Cost 2027: Budget for Couples & Families",
+        "मनाली की यात्रा में कितना खर्च आता है?"
+      ],
+      "aiOverviewExcerpt": "AI Overview Delhi se Manali ki 3–5 din ki trip ka aam kharcha aam taur par [Highlight start] ₹6,500 se ₹22,000 प्रति व्यक्ति ke beech aata hai [Highlight end] —budget trip ₹7,000–₹11,000 mein ho sakti hai, jabki comfortable ya peak-season trip aasani se zyada jaati hai.⁠ Travel Coffee +3 Budget vs Comfortable (Per Person) Budget / Backpacker (3–4 din): ~₹7,000–₹11,000 (bus, hostel/dorm ya basic gu"
+    },
+    {
+      "query": "is vietnam better than india",
+      "page": "/en/india-vs/vietnam",
+      "impressions": 64,
+      "position": 6.8,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": false,
+      "citedSources": [
+        "Reddit r/india thread",
+        "Quora",
+        "Country comparison: India / Vietnam",
+        "YouTube",
+        "Cost of Living in India vs Vietnam 2026",
+        "10",
+        "Details"
+      ],
+      "firstOrganicY": 1799,
+      "pageHeight": 4728,
+      "organicRankVisible": 7,
+      "topOrganic": [
+        "AI Mode reply for is vietnam better than india",
+        "AI Mode replied:",
+        "Country comparison: India / Vietnam",
+        "Why does Vietnam look much more modern and ...",
+        "We need to have every Indian travel to a “lesser developed ...",
+        "India vs Vietnam: What is the difference?"
+      ],
+      "aiOverviewExcerpt": "AI Overview Whether Vietnam is \"better\" than India depends on what you're measuring— [Highlight start] Vietnam leads on several per-capita development, income, and day-to-day convenience metrics, while India wins on overall scale, diversity, and lower everyday living costs [Highlight end] .⁠ YouTube ·The Bond Economist - by Dr. Aurodeep Nandi +4 Where Vietnam tends to edge ahead Income & unemploym"
+    },
+    {
+      "query": "coorg vs kodaikanal",
+      "page": "/en/vs/coorg-vs-kodaikanal",
+      "impressions": 61,
+      "position": 6.6,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": false,
+      "citedSources": [],
+      "firstOrganicY": 2154,
+      "pageHeight": 4329,
+      "organicRankVisible": 6,
+      "topOrganic": [
+        "AI Mode reply for coorg vs kodaikanal",
+        "AI Mode replied:",
+        "Ooty-Coorg VS Ooty-Kodaikanal Trip in May - Tamil Nadu ...",
+        "Which place is better to visit in March, Coorg or Kodaikanal?",
+        "Coorg vs Kodaikanal — Coffee Country or Princess of Hills ...",
+        "Coorg (Kodagu) vs Kodaikanal: which is better? (2026)"
+      ],
+      "aiOverviewExcerpt": "AI Overview [Highlight start] Pick Coorg if you want immersive coffee-estate stays, distinct Kodava food, and an easier road trip from Bengaluru/Mysuru; pick Kodaikanal if you want higher-altitude panoramic viewpoints, pine forests, a classic lake town feel, and tighter budget guesthouses [Highlight end] .⁠ Travel Trip Tourist +3 Quick Comparison Factor Coorg (Karnataka) Kodaikanal (Tamil Nadu) Vi"
+    },
+    {
+      "query": "pune vs nagpur",
+      "page": "/en/vs/nagpur-vs-pune",
+      "impressions": 59,
+      "position": 7.9,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": false,
+      "citedSources": [
+        "Quora",
+        "Versus's Nagpur vs. Pune record",
+        "Which is a better city Pune or Nagpur?",
+        "Nagpur vs Pune",
+        "Nagpur vs Pune: What is the difference?",
+        "YouTube",
+        "10"
+      ],
+      "firstOrganicY": 919,
+      "pageHeight": 3316,
+      "organicRankVisible": 6,
+      "topOrganic": [
+        "AI Mode reply for pune vs nagpur",
+        "AI Mode replied:",
+        "Which is a better city Pune or Nagpur?",
+        "Nagpur vs Pune",
+        "Nagpur vs Pune: What is the difference?",
+        "Nagpur vs Pune: which is better? (2026)"
+      ],
+      "aiOverviewExcerpt": "AI Overview [Highlight start] Pune is better for career scale, tech/auto jobs, and mild year-round weather, while Nagpur wins on lower rent, central rail/logistics connectivity, and a calmer, more budget-friendly pace [Highlight end] .⁠ Facebook +4 Side-by-Side Snapshot Scale & Economy: Pune is Maharashtra's second-largest city (metro region 75 lakh+; larger GDP) with deep IT, manufacturing, and s"
+    },
+    {
+      "query": "coorg or kodaikanal which is better",
+      "page": "/en/vs/coorg-vs-kodaikanal",
+      "impressions": 58,
+      "position": 6.9,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": true,
+      "citedSources": [
+        "Facebook group thread",
+        "r/SoloTravel_India on Reddit",
+        "kodaikanal or coorg which is best",
+        "10"
+      ],
+      "firstOrganicY": 1710,
+      "pageHeight": 3821,
+      "organicRankVisible": 6,
+      "topOrganic": [
+        "AI Mode reply for coorg or kodaikanal which is better",
+        "AI Mode replied:",
+        "kodaikanal or coorg which is best",
+        "Which place is better to visit in March, Coorg or Kodaikanal?",
+        "Coorg vs Kodaikanal — Coffee Country or Princess of Hills ...",
+        "Coorg (Kodagu) vs Kodaikanal: which is better? (2026)"
+      ],
+      "aiOverviewExcerpt": "AI Overview [Highlight start] Coorg is usually the better pick for an immersive estate stay, distinctive local food, and a shorter drive from Bengaluru [Highlight end] —while Kodaikanal wins if you want higher-altitude scenery, a classic lake town feel, and quieter pockets outside the main hub.⁠ Travel Trip Tourist +4 Side-by-side breakdown Vibe & scenery: Coorg leans into misty coffee estates, sp"
+    },
+    {
+      "query": "manali jane me kitna kharcha aayega",
+      "page": "/hi/cost/manali",
+      "impressions": 56,
+      "position": 9.4,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": false,
+      "citedSources": [
+        "Suzu Travels Manali Trip Cost Guide",
+        "Loving Trails Delhi to Manali Cost",
+        "Manali घूमने में कितना खर्च आएगा?",
+        "YouTube"
+      ],
+      "firstOrganicY": 1779,
+      "pageHeight": 4288,
+      "organicRankVisible": 7,
+      "topOrganic": [
+        "AI Mode reply for manali jane me kitna kharcha aayega",
+        "AI Mode replied:",
+        "मनाली यात्रा का खर्च - जानिए मनाली घूमने का कितना खर्चा आएगा",
+        "Manali Trip Cost - Know How Much It Costs to Visit Manali",
+        "मनाली यात्रा का खर्च 2027: जोड़ों और परिवारों के लिए बजट",
+        "Manali Trip Cost 2027: Budget for Couples & Families"
+      ],
+      "aiOverviewExcerpt": "AI Overview [Highlight start] Delhi se Manali ghumne mein aam taur par ₹6,500 se ₹20,000 per person [Highlight end] (3 se 5 din ke liye) lagte hain, aur agar aap 5–7 din ya luxury stay chahte hain to yeh ₹24,000–₹40,000+ tak ja sakta hai.⁠ Loving Trails +2 Budget Breakdown (Anumanit) Aana-jaana (Delhi–Manali): AC Volvo/sleeper bus ka round-trip kiraaya aksar ₹2,000–₹5,000 per person padta hai (dat"
+    },
+    {
+      "query": "mussoorie vs nainital",
+      "page": "/en/vs/mussoorie-vs-nainital",
+      "impressions": 54,
+      "position": 9.7,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": false,
+      "citedSources": [
+        "Mussoorie",
+        "Nainital",
+        "Dehradun",
+        "Quora",
+        "YouTube",
+        "10"
+      ],
+      "firstOrganicY": 919,
+      "pageHeight": 3390,
+      "organicRankVisible": null,
+      "topOrganic": [
+        "AI Mode reply for mussoorie vs nainital",
+        "AI Mode replied:",
+        "Which one is the best Mussoorie or Nainital?",
+        "Nainital or Mussoorie?",
+        "Mussoorie vs Nainital: Which Hill Station Is Better for ...",
+        "Nainital vs Mussoorie 2026: Real Costs, Verdict & Itinerary"
+      ],
+      "aiOverviewExcerpt": "AI Overview [Highlight start] Pick Mussoorie if you want ridge walks, café-hopping, valley views, and a quick Landour escape; pick Nainital if you want a lake-centered trip, boating, temples, and easy add-ons like Bhimtal or Jim Corbett [Highlight end] .⁠ Authentic Journeys India +3 Both are roughly 290–310 km (about 6–8 hours by road) from Delhi, and both work well for 2–3 night trips.⁠ SnazzyTri"
+    },
+    {
+      "query": "haflong trip cost",
+      "page": "/en/cost/haflong",
+      "impressions": 51,
+      "position": 5.6,
+      "isControl": false,
+      "status": "ok",
+      "hasAiOverview": true,
+      "citedInAiOverview": true,
+      "citedSources": [
+        "IRCTC Tourism package EGR008",
+        "TrypDeals 1-Day Haflong Tour Package",
+        "haflong trip now just for only ₹ 4000/-",
+        "10",
+        "Details"
+      ],
+      "firstOrganicY": 950,
+      "pageHeight": 3541,
+      "organicRankVisible": 4,
+      "topOrganic": [
+        "AI Mode reply for haflong trip cost",
+        "AI Mode replied:",
+        "IRCTC Tourism Tour Packages | Book Package Online",
+        "Haflong trip cost (2026): budget for 2–10 days",
+        "Haflong Lake Tour Package - Antriksh Travel",
+        "Haflong, Assam | Guwahati - What to Expect | Timings | Tips"
+      ],
+      "aiOverviewExcerpt": "AI Overview A trip to Haflong typically costs around [Highlight start] ₹4,000–₹9,100 per person on a DIY budget or backpacker trip, ₹13,240–₹22,120+ per person for organized packages (depending on group size and inclusions), and up to ₹36,670 per person for peak-season luxury travel [Highlight end] .⁠ Instagram ·Moumita Singha +4 Budget Comparison (DIY vs. Packages) Trip Type / Option Duration / B"
+    }
+  ]
+}
