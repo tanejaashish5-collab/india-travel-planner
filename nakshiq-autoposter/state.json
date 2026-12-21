@@ -38,7 +38,7 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-21",
     "PdMu0_evening": "2026-12-21",
-    "PdMu0_carousel": "2026-12-20"
+    "PdMu0_carousel": "2026-12-21"
   },
   "last_sync": "2026-12-21T16:02:50.520622+00:00",
   "posted_destinations": [
@@ -164,6 +164,10 @@
     },
     {
       "destination_id": "old-goa",
+      "date": "2026-12-21"
+    },
+    {
+      "destination_id": "yuksom",
       "date": "2026-12-21"
     }
   ],
@@ -13630,6 +13634,15 @@
       "format": "v2_wildlife_moment",
       "has_media": true,
       "media_id": "old-goa.mp4"
+    },
+    {
+      "timestamp": "2026-12-21T17:06:05.450871+00:00",
+      "date": "2026-12-21",
+      "platform": "facebook",
+      "post_id": "IyZxd",
+      "destination": "yuksom",
+      "format": "carousel.skip_list",
+      "media_id": "carousel_skip_list_2026-12-21"
     }
   ],
   "theme_usage": {
@@ -14271,6 +14284,10 @@
         "2026-06-12",
         "2026-11-12"
       ],
+      "v2_wildlife_moment": [
+        "2026-06-12",
+        "2026-12-21"
+      ],
       "reel_map": [
         "2026-06-13",
         "2026-08-05",
@@ -14294,9 +14311,6 @@
         "2026-09-01",
         "2026-10-20",
         "2026-12-01"
-      ],
-      "v2_wildlife_moment": [
-        "2026-12-21"
       ]
     },
     "reels": {
