@@ -36,20 +36,12 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-20",
-    "PdMu0_evening": "2026-12-20",
+    "PdMu0": "2026-12-21",
+    "PdMu0_evening": "2026-12-21",
     "PdMu0_carousel": "2026-12-20"
   },
-  "last_sync": "2026-12-20T18:31:30.351589+00:00",
+  "last_sync": "2026-12-21T16:02:50.520622+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "neemrana",
-      "date": "2026-12-06"
-    },
-    {
-      "destination_id": "lothal",
-      "date": "2026-12-06"
-    },
     {
       "destination_id": "murud-janjira",
       "date": "2026-12-07"
@@ -169,6 +161,10 @@
     {
       "destination_id": "badami",
       "date": "2026-12-20"
+    },
+    {
+      "destination_id": "old-goa",
+      "date": "2026-12-21"
     }
   ],
   "posted_formats": {
@@ -196,7 +192,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "score_card",
       "tourist_trap",
       "score_card",
       "score_card",
@@ -216,7 +211,8 @@
       "score_card",
       "score_card",
       "hidden_gem_reveal",
-      "score_card"
+      "score_card",
+      "v2_wildlife_moment"
     ]
   },
   "post_log": [
@@ -13605,6 +13601,35 @@
       "format": "score_card",
       "has_media": true,
       "media_id": "badami.mp4"
+    },
+    {
+      "timestamp": "2026-12-21T14:37:26.217874+00:00",
+      "date": "2026-12-21",
+      "platform": "instagram",
+      "post_id": "5plO3",
+      "destination": "thekkady",
+      "format": "scenario_swap",
+      "media_id": "LFZBY"
+    },
+    {
+      "timestamp": "2026-12-21T14:39:02.750133+00:00",
+      "date": "2026-12-21",
+      "platform": "youtube",
+      "post_id": "cFQ8e",
+      "destination": "jagdalpur",
+      "format": "scenario_map_reveal",
+      "media_id": "DpM4K"
+    },
+    {
+      "timestamp": "2026-12-21T16:03:42.072639+00:00",
+      "date": "2026-12-21",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "LZy34",
+      "destination": "old-goa",
+      "format": "v2_wildlife_moment",
+      "has_media": true,
+      "media_id": "old-goa.mp4"
     }
   ],
   "theme_usage": {
@@ -13944,7 +13969,8 @@
       "old-goa": [
         "2026-12-04",
         "2026-12-10",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "diamond-triangle": [
         "2026-12-04"
@@ -14268,6 +14294,9 @@
         "2026-09-01",
         "2026-10-20",
         "2026-12-01"
+      ],
+      "v2_wildlife_moment": [
+        "2026-12-21"
       ]
     },
     "reels": {
@@ -14466,7 +14495,8 @@
         "2026-12-20"
       ],
       "old-goa": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-21"
       ],
       "nalsarovar": [
         "2026-12-05"
@@ -14526,7 +14556,8 @@
         "2026-11-23",
         "2026-11-30",
         "2026-12-07",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-21"
       ],
       "families": [
         "2026-05-23",

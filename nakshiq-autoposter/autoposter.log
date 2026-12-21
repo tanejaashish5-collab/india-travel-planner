@@ -38600,3 +38600,58 @@ Date range: 2026-04-15 → 2026-12-20
 2026-12-21 20:08:41  INFO          R2 PUT OK. Confirming...
 2026-12-21 20:08:44  INFO          Media ready: DpM4K (52,394,739 bytes · jagdalpur__map_reveal__voiced__en.mp4)
 2026-12-21 20:08:54  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-21 16:01:52  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-21 16:01:52  INFO      ════════════════════════════════════════════════════════════
+2026-12-21 16:01:52  INFO      Nakshiq Autoposter · EVENING · 2026-12-21 · weekday=0
+2026-12-21 16:01:52  INFO      ════════════════════════════════════════════════════════════
+2026-12-21 16:01:52  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-21 16:02:50  INFO      Synced → 20 destinations · 100 traps · 5 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-21 16:02:50  INFO      brand_stamp: registered 439 destinations for overlay lookup
+2026-12-21 16:02:53  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-21 16:02:53  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-21 16:02:53  INFO      Festivals filtered (past/post-window): Gita Jayanti, Winter Festival Mount Abu, Osian Camel Safari Festival, Pinjore Heritage Festival, Mussoorie Winterline Carnival, Hornbill Festival, Feast of St Francis Xavier, Sunburn Festival (+37 more)
+2026-12-21 16:02:53  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-21 16:03:09  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-21 16:03:09  INFO      Evening format (balance→moment): v2_wildlife_moment [0% vs target 5%] (0/15 never featured)
+2026-12-21 16:03:09  INFO      Formats — IG: v2_wildlife_moment  ·  FB: v2_wildlife_moment  ·  Story: festival_alert  ·  Audience: backpackers
+2026-12-21 16:03:09  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 45
+2026-12-21 16:03:09  INFO      Audience filter 'backpackers' → no matches, using full pool.
+2026-12-21 16:03:09  INFO      Fingerprint dedup snapshot — 45 dests in 7d · 96 (dest,fmt) pairs in 30d · 245 media in 60d
+2026-12-21 16:03:09  INFO      Festivals filtered (past/post-window): Gita Jayanti, Winter Festival Mount Abu, Osian Camel Safari Festival, Pinjore Heritage Festival, Mussoorie Winterline Carnival, Hornbill Festival, Feast of St Francis Xavier, Sunburn Festival (+37 more)
+2026-12-21 16:03:09  INFO      Festival locked: Republic Day Parade (53/55 active festivals never featured)
+2026-12-21 16:03:10  INFO      Shared best destination locked: Old Goa
+2026-12-21 16:03:10  INFO      [facebook/Nakshiq] Generating v2_wildlife_moment post...
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: achabal has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: tungnath has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: pahalgam has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: madurai has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: munnar has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: hampi has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: darjeeling has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: manali has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: anandpur-sahib has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: coorg has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: mussoorie has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: nainital has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: kasol has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: gurez-valley has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: chopta has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: ooty has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: leh has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: kalimpong has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: tawang has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  INFO      v2_wildlife_moment: munsiyari has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-21 16:03:10  WARNING   v2_wildlife_moment: no eligible dest at render time — falling back to safe format 'score_card'
+2026-12-21 16:03:10  INFO      [facebook/Nakshiq] Caption ready (476 chars, dest=old-goa)
+2026-12-21 16:03:10  INFO      [facebook/Nakshiq] Video available — uploading for Reel  (evening mode)...
+2026-12-21 16:03:10  INFO          Downloading: https://pub-bcda9bac2f63408880ee3f23aa3548e5.r2.dev/old-goa.mp4?v=20260915
+2026-12-21 16:03:13  INFO          Brand-stamp applied: old-goa.mp4 (6,350,527 → 2,994,259 bytes)
+2026-12-21 16:03:13  INFO          Requesting upload URL for old-goa.mp4 (2,994,259 bytes, video/mp4)
+2026-12-21 16:03:15  INFO          Uploading to R2 (timeout=300s)...
+2026-12-21 16:03:16  INFO          R2 PUT OK. Confirming...
+2026-12-21 16:03:18  INFO          Media ready: glKtW (2,994,259 bytes · old-goa.mp4)
+2026-12-21 16:03:18  INFO      [facebook/Nakshiq] Publishing Reel...
+2026-12-21 16:03:24  WARNING   [facebook/Nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-21 16:03:42  INFO      [facebook/Nakshiq] ✅ Published · Outstand=LZy34 · Platform=1206039608773858
+2026-12-21 16:03:42  INFO      State saved. Run complete.
+2026-12-21 16:03:42  INFO      ════════════════════════════════════════════════════════════
