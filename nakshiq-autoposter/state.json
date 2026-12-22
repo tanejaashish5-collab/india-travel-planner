@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-21",
-    "PdMu0_evening": "2026-12-21",
+    "PdMu0": "2026-12-22",
+    "PdMu0_evening": "2026-12-22",
     "PdMu0_carousel": "2026-12-22"
   },
-  "last_sync": "2026-12-21T22:12:00.233394+00:00",
+  "last_sync": "2026-12-22T20:33:24.514877+00:00",
   "posted_destinations": [
     {
       "destination_id": "raigad-fort",
@@ -165,6 +165,10 @@
     {
       "destination_id": "puri",
       "date": "2026-12-22"
+    },
+    {
+      "destination_id": "jodhpur",
+      "date": "2026-12-22"
     }
   ],
   "posted_formats": {
@@ -192,7 +196,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "tourist_trap",
       "score_card",
       "score_card",
       "data_carousel",
@@ -212,7 +215,8 @@
       "score_card",
       "hidden_gem_reveal",
       "score_card",
-      "v2_wildlife_moment"
+      "v2_wildlife_moment",
+      "route_spotlight_short"
     ]
   },
   "post_log": [
@@ -13666,6 +13670,17 @@
       "destination": "puri",
       "format": "carousel.best_month",
       "media_id": "carousel_best_month_2026-12-22"
+    },
+    {
+      "timestamp": "2026-12-22T20:34:03.096644+00:00",
+      "date": "2026-12-22",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "WxbcB",
+      "destination": "jodhpur",
+      "format": "route_spotlight_short",
+      "has_media": true,
+      "media_id": "jodhpur.mp4"
     }
   ],
   "theme_usage": {
@@ -13849,7 +13864,8 @@
         "2026-10-17",
         "2026-10-24",
         "2026-12-12",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-22"
       ],
       "bengaluru": [
         "2026-10-03",
@@ -13964,7 +13980,8 @@
         "2026-12-02"
       ],
       "jodhpur": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-22"
       ],
       "neemrana": [
         "2026-12-03",
@@ -14306,6 +14323,9 @@
         "2026-09-01",
         "2026-10-20",
         "2026-12-01"
+      ],
+      "route_spotlight_short": [
+        "2026-12-22"
       ]
     },
     "reels": {
@@ -14535,6 +14555,9 @@
       ],
       "kashid": [
         "2026-12-15"
+      ],
+      "jodhpur": [
+        "2026-12-22"
       ]
     },
     "audience_tags": {
@@ -14731,6 +14754,9 @@
       ],
       "konkan-coast": [
         "2026-12-17"
+      ],
+      "weekend-from-bengaluru": [
+        "2026-12-22"
       ]
     },
     "collection_carousel_dests:best-honeymoon": {
@@ -14884,6 +14910,12 @@
       "ganpatipule": [
         "2026-12-17"
       ]
+    },
+    "route_spotlight_short": {},
+    "collection_carousel_dests:weekend-from-bengaluru": {
+      "nandi-hills": [
+        "2026-12-22"
+      ]
     }
   },
   "infographic": {
@@ -14898,8 +14930,8 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "morgaon",
-    "collection": "konkan-coast"
+    "shared_best": "jodhpur",
+    "collection": "weekend-from-bengaluru"
   },
   "manual_skip_dests": {},
   "data_carousel_floor_last": "2026-12-20",
