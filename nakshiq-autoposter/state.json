@@ -38,18 +38,10 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-21",
     "PdMu0_evening": "2026-12-21",
-    "PdMu0_carousel": "2026-12-21"
+    "PdMu0_carousel": "2026-12-22"
   },
   "last_sync": "2026-12-21T22:12:00.233394+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "murud-janjira",
-      "date": "2026-12-07"
-    },
-    {
-      "destination_id": "dhanaulti",
-      "date": "2026-12-07"
-    },
     {
       "destination_id": "raigad-fort",
       "date": "2026-12-08"
@@ -169,6 +161,10 @@
     {
       "destination_id": "yuksom",
       "date": "2026-12-21"
+    },
+    {
+      "destination_id": "puri",
+      "date": "2026-12-22"
     }
   ],
   "posted_formats": {
@@ -13643,6 +13639,33 @@
       "destination": "yuksom",
       "format": "carousel.skip_list",
       "media_id": "carousel_skip_list_2026-12-21"
+    },
+    {
+      "timestamp": "2026-12-22T14:37:49.159944+00:00",
+      "date": "2026-12-22",
+      "platform": "instagram",
+      "post_id": "GP6us",
+      "destination": "aizawl",
+      "format": "scenario_window",
+      "media_id": "r2UaB"
+    },
+    {
+      "timestamp": "2026-12-22T14:38:50.316877+00:00",
+      "date": "2026-12-22",
+      "platform": "youtube",
+      "post_id": "i3tyY",
+      "destination": "thekkady",
+      "format": "scenario_swap",
+      "media_id": "89Jcf"
+    },
+    {
+      "timestamp": "2026-12-22T15:12:25.662831+00:00",
+      "date": "2026-12-22",
+      "platform": "facebook",
+      "post_id": "b7w0h",
+      "destination": "puri",
+      "format": "carousel.best_month",
+      "media_id": "carousel_best_month_2026-12-22"
     }
   ],
   "theme_usage": {
@@ -13756,15 +13779,6 @@
         "2026-10-09",
         "2026-10-25"
       ],
-      "kargil": [
-        "2026-06-04",
-        "2026-06-05",
-        "2026-06-06",
-        "2026-06-21",
-        "2026-07-02",
-        "2026-07-20",
-        "2026-09-22"
-      ],
       "tosamaidan": [
         "2026-06-09",
         "2026-06-11",
@@ -13794,25 +13808,6 @@
       "manali": [
         "2026-06-22",
         "2026-10-27"
-      ],
-      "hogenakkal": [
-        "2026-07-01",
-        "2026-07-13",
-        "2026-07-25",
-        "2026-07-30",
-        "2026-08-19",
-        "2026-09-22"
-      ],
-      "kolad": [
-        "2026-07-01",
-        "2026-07-05",
-        "2026-07-17",
-        "2026-07-19",
-        "2026-07-21",
-        "2026-08-10",
-        "2026-08-17",
-        "2026-08-28",
-        "2026-09-22"
       ],
       "kalpa": [
         "2026-09-03",
@@ -14371,10 +14366,6 @@
         "2026-07-24",
         "2026-09-26"
       ],
-      "jibhi": [
-        "2026-09-01",
-        "2026-09-22"
-      ],
       "ooty": [
         "2026-09-04",
         "2026-09-27",
@@ -14668,12 +14659,6 @@
       "french-india-trail": [
         "2026-08-20",
         "2026-11-24"
-      ],
-      "jyotirlinga-pilgrimage": [
-        "2026-09-22"
-      ],
-      "kakatiya-heritage-circuit": [
-        "2026-09-22"
       ],
       "offbeat-romantic": [
         "2026-09-24"
