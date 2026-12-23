@@ -38,18 +38,10 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-22",
     "PdMu0_evening": "2026-12-22",
-    "PdMu0_carousel": "2026-12-22"
+    "PdMu0_carousel": "2026-12-23"
   },
   "last_sync": "2026-12-22T20:33:24.514877+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "raigad-fort",
-      "date": "2026-12-08"
-    },
-    {
-      "destination_id": "mangalore",
-      "date": "2026-12-08"
-    },
     {
       "destination_id": "osian",
       "date": "2026-12-09"
@@ -169,6 +161,10 @@
     {
       "destination_id": "jodhpur",
       "date": "2026-12-22"
+    },
+    {
+      "destination_id": "dhanaulti",
+      "date": "2026-12-23"
     }
   ],
   "posted_formats": {
@@ -13681,6 +13677,15 @@
       "format": "route_spotlight_short",
       "has_media": true,
       "media_id": "jodhpur.mp4"
+    },
+    {
+      "timestamp": "2026-12-23T15:05:11.124087+00:00",
+      "date": "2026-12-23",
+      "platform": "facebook",
+      "post_id": "rSOoe",
+      "destination": "dhanaulti",
+      "format": "carousel.comparison",
+      "media_id": "carousel_comparison_2026-12-23"
     }
   ],
   "theme_usage": {
@@ -13782,12 +13787,6 @@
         "2026-05-31",
         "2026-11-02",
         "2026-11-16"
-      ],
-      "yusmarg": [
-        "2026-06-01",
-        "2026-06-21",
-        "2026-09-22",
-        "2026-09-23"
       ],
       "tungnath": [
         "2026-06-02",
@@ -14082,6 +14081,11 @@
         "2026-08-27",
         "2026-12-08"
       ],
+      "route_spotlight_short": [
+        "2026-05-25",
+        "2026-09-03",
+        "2026-12-22"
+      ],
       "v4_dw_walk_itinerary_day_by_day": [
         "2026-05-25",
         "2026-10-19"
@@ -14323,9 +14327,6 @@
         "2026-09-01",
         "2026-10-20",
         "2026-12-01"
-      ],
-      "route_spotlight_short": [
-        "2026-12-22"
       ]
     },
     "reels": {
@@ -14375,10 +14376,6 @@
         "2026-06-14",
         "2026-09-05",
         "2026-10-02"
-      ],
-      "yusmarg": [
-        "2026-06-21",
-        "2026-09-23"
       ],
       "gurez-valley": [
         "2026-06-24",
@@ -14911,7 +14908,6 @@
         "2026-12-17"
       ]
     },
-    "route_spotlight_short": {},
     "collection_carousel_dests:weekend-from-bengaluru": {
       "nandi-hills": [
         "2026-12-22"
