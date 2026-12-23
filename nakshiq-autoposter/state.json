@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-22",
-    "PdMu0_evening": "2026-12-22",
+    "PdMu0": "2026-12-23",
+    "PdMu0_evening": "2026-12-23",
     "PdMu0_carousel": "2026-12-23"
   },
-  "last_sync": "2026-12-22T20:33:24.514877+00:00",
+  "last_sync": "2026-12-23T20:06:45.414107+00:00",
   "posted_destinations": [
     {
       "destination_id": "osian",
@@ -165,6 +165,10 @@
     {
       "destination_id": "dhanaulti",
       "date": "2026-12-23"
+    },
+    {
+      "destination_id": "nalsarovar",
+      "date": "2026-12-23"
     }
   ],
   "posted_formats": {
@@ -193,7 +197,6 @@
     ],
     "PdMu0": [
       "score_card",
-      "score_card",
       "data_carousel",
       "score_card",
       "score_card",
@@ -212,7 +215,8 @@
       "hidden_gem_reveal",
       "score_card",
       "v2_wildlife_moment",
-      "route_spotlight_short"
+      "route_spotlight_short",
+      "score_card"
     ]
   },
   "post_log": [
@@ -13686,6 +13690,17 @@
       "destination": "dhanaulti",
       "format": "carousel.comparison",
       "media_id": "carousel_comparison_2026-12-23"
+    },
+    {
+      "timestamp": "2026-12-23T20:07:20.889405+00:00",
+      "date": "2026-12-23",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "cFYwy",
+      "destination": "nalsarovar",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "nalsarovar.mp4"
     }
   ],
   "theme_usage": {
@@ -14012,7 +14027,8 @@
         "2026-12-17"
       ],
       "nalsarovar": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-23"
       ],
       "tarkarli": [
         "2026-12-05"
@@ -14237,7 +14253,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-23"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -14521,7 +14538,8 @@
         "2026-12-21"
       ],
       "nalsarovar": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-23"
       ],
       "neemrana": [
         "2026-12-06"
@@ -14912,7 +14930,8 @@
       "nandi-hills": [
         "2026-12-22"
       ]
-    }
+    },
+    "articles": {}
   },
   "infographic": {
     "last_topic_idx": 2,
@@ -14926,7 +14945,7 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "jodhpur",
+    "shared_best": "raigad-fort",
     "collection": "weekend-from-bengaluru"
   },
   "manual_skip_dests": {},
