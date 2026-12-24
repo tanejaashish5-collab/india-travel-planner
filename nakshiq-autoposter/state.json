@@ -38,18 +38,10 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-23",
     "PdMu0_evening": "2026-12-23",
-    "PdMu0_carousel": "2026-12-23"
+    "PdMu0_carousel": "2026-12-24"
   },
   "last_sync": "2026-12-23T20:06:45.414107+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "osian",
-      "date": "2026-12-09"
-    },
-    {
-      "destination_id": "puri",
-      "date": "2026-12-09"
-    },
     {
       "destination_id": "nashik",
       "date": "2026-12-10"
@@ -169,6 +161,10 @@
     {
       "destination_id": "nalsarovar",
       "date": "2026-12-23"
+    },
+    {
+      "destination_id": "tamenglong",
+      "date": "2026-12-24"
     }
   ],
   "posted_formats": {
@@ -13701,20 +13697,37 @@
       "format": "score_card",
       "has_media": true,
       "media_id": "nalsarovar.mp4"
+    },
+    {
+      "timestamp": "2026-12-24T14:37:06.692439+00:00",
+      "date": "2026-12-24",
+      "platform": "instagram",
+      "post_id": "MqGIg",
+      "destination": "somnath",
+      "format": "scenario_odd_thing",
+      "media_id": "oMv6D"
+    },
+    {
+      "timestamp": "2026-12-24T14:39:39.791779+00:00",
+      "date": "2026-12-24",
+      "platform": "youtube",
+      "post_id": "mitSa",
+      "destination": "aizawl",
+      "format": "scenario_window",
+      "media_id": "Cql1O"
+    },
+    {
+      "timestamp": "2026-12-24T15:02:06.544269+00:00",
+      "date": "2026-12-24",
+      "platform": "facebook",
+      "post_id": "HG6mG",
+      "destination": "tamenglong",
+      "format": "carousel.festival",
+      "media_id": "carousel_festival_2026-12-24"
     }
   ],
   "theme_usage": {
     "destinations": {
-      "chopta": [
-        "2026-05-19",
-        "2026-05-20",
-        "2026-05-21",
-        "2026-05-23",
-        "2026-05-26",
-        "2026-06-02",
-        "2026-09-05",
-        "2026-09-24"
-      ],
       "mumbai": [
         "2026-05-20",
         "2026-05-26",
@@ -14405,10 +14418,6 @@
         "2026-09-27",
         "2026-11-27"
       ],
-      "chopta": [
-        "2026-09-05",
-        "2026-09-24"
-      ],
       "ranthambore": [
         "2026-09-29"
       ],
@@ -14665,10 +14674,6 @@
         "2026-07-09",
         "2026-11-17"
       ],
-      "borders-worth-visiting": [
-        "2026-05-20",
-        "2026-09-24"
-      ],
       "andaman-diving-snorkeling": [
         "2026-05-20",
         "2026-07-07",
@@ -14697,9 +14702,6 @@
       "french-india-trail": [
         "2026-08-20",
         "2026-11-24"
-      ],
-      "offbeat-romantic": [
-        "2026-09-24"
       ],
       "monsoon-magic": [
         "2026-09-29"
@@ -14849,11 +14851,6 @@
         "2026-12-03"
       ]
     },
-    "collection_carousel_dests:offbeat-romantic": {
-      "munsiyari": [
-        "2026-09-24"
-      ]
-    },
     "collection_carousel_dests:monsoon-magic": {
       "tosamaidan": [
         "2026-09-29"
@@ -14930,8 +14927,7 @@
       "nandi-hills": [
         "2026-12-22"
       ]
-    },
-    "articles": {}
+    }
   },
   "infographic": {
     "last_topic_idx": 2,
@@ -15020,7 +15016,12 @@
       "Water Festival - Rani ki Vav",
       "Champa Shashti (Shasti)",
       "Karavali Utsav",
-      "Tansen Samaroh"
+      "Tansen Samaroh",
+      "Orange Festival",
+      "Kumbhalgarh Festival",
+      "Arudra Darshan (Margazhi Tiruvadhirai)",
+      "Vaikunta Ekadasi",
+      "Poush Mela"
     ],
     "collection": [
       "dwadasa-jyotirlinga",
