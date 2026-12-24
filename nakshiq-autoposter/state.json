@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-23",
-    "PdMu0_evening": "2026-12-23",
+    "PdMu0": "2026-12-24",
+    "PdMu0_evening": "2026-12-24",
     "PdMu0_carousel": "2026-12-24"
   },
-  "last_sync": "2026-12-23T20:06:45.414107+00:00",
+  "last_sync": "2026-12-24T20:06:48.210979+00:00",
   "posted_destinations": [
     {
       "destination_id": "nashik",
@@ -165,6 +165,10 @@
     {
       "destination_id": "tamenglong",
       "date": "2026-12-24"
+    },
+    {
+      "destination_id": "ozar",
+      "date": "2026-12-24"
     }
   ],
   "posted_formats": {
@@ -192,7 +196,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "score_card",
       "data_carousel",
       "score_card",
       "score_card",
@@ -212,7 +215,8 @@
       "score_card",
       "v2_wildlife_moment",
       "route_spotlight_short",
-      "score_card"
+      "score_card",
+      "v2_myth_bust_oneline"
     ]
   },
   "post_log": [
@@ -13724,6 +13728,17 @@
       "destination": "tamenglong",
       "format": "carousel.festival",
       "media_id": "carousel_festival_2026-12-24"
+    },
+    {
+      "timestamp": "2026-12-24T20:07:23.873897+00:00",
+      "date": "2026-12-24",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "p0p7U",
+      "destination": "ozar",
+      "format": "v2_myth_bust_oneline",
+      "has_media": true,
+      "media_id": "ozar.mp4"
     }
   ],
   "theme_usage": {
@@ -13929,7 +13944,8 @@
         "2026-12-03"
       ],
       "ozar": [
-        "2026-10-14"
+        "2026-10-14",
+        "2026-12-24"
       ],
       "kasauli": [
         "2026-10-17"
@@ -14292,7 +14308,8 @@
         "2026-06-17",
         "2026-07-04",
         "2026-10-02",
-        "2026-11-07"
+        "2026-11-07",
+        "2026-12-24"
       ],
       "v2_cost_index_handwritten": [
         "2026-06-08",
@@ -14449,7 +14466,8 @@
         "2026-10-13"
       ],
       "ozar": [
-        "2026-10-14"
+        "2026-10-14",
+        "2026-12-24"
       ],
       "kasauli": [
         "2026-10-17"
@@ -14774,6 +14792,9 @@
       ],
       "weekend-from-bengaluru": [
         "2026-12-22"
+      ],
+      "mughal-trail": [
+        "2026-12-24"
       ]
     },
     "collection_carousel_dests:best-honeymoon": {
@@ -14927,7 +14948,8 @@
       "nandi-hills": [
         "2026-12-22"
       ]
-    }
+    },
+    "collection_carousel_dests:mughal-trail": {}
   },
   "infographic": {
     "last_topic_idx": 2,
@@ -14941,8 +14963,8 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "raigad-fort",
-    "collection": "weekend-from-bengaluru"
+    "shared_best": "murud-janjira",
+    "collection": "mughal-trail"
   },
   "manual_skip_dests": {},
   "data_carousel_floor_last": "2026-12-20",

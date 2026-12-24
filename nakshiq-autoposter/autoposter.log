@@ -39113,3 +39113,57 @@ Date range: 2026-04-15 → 2026-12-23
 2026-12-24 15:02:06  INFO      [facebook/Nakshiq] ✅ carousel published (festival) · post_id=HG6mG
 2026-12-24 15:02:06  INFO      Carousel run complete (fmt=festival, posted=True).
 2026-12-24 15:02:06  INFO      ════════════════════════════════════════════════════════════
+2026-12-24 20:05:54  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-24 20:05:54  INFO      ════════════════════════════════════════════════════════════
+2026-12-24 20:05:54  INFO      Nakshiq Autoposter · EVENING · 2026-12-24 · weekday=3
+2026-12-24 20:05:54  INFO      ════════════════════════════════════════════════════════════
+2026-12-24 20:05:54  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-24 20:06:48  INFO      Synced → 20 destinations · 100 traps · 3 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-24 20:06:48  INFO      brand_stamp: registered 439 destinations for overlay lookup
+2026-12-24 20:06:48  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-24 20:06:48  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-24 20:06:48  INFO      Festivals filtered (past/post-window): Gita Jayanti, Winter Festival Mount Abu, Osian Camel Safari Festival, Pinjore Heritage Festival, Mussoorie Winterline Carnival, Hornbill Festival, Feast of St Francis Xavier, Sunburn Festival (+37 more)
+2026-12-24 20:06:48  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-24 20:07:05  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-24 20:07:05  INFO      Evening format (balance→anti_trap): v2_myth_bust_oneline [0% vs target 15%] (0/15 never featured)
+2026-12-24 20:07:05  INFO      Formats — IG: v2_myth_bust_oneline  ·  FB: v2_myth_bust_oneline  ·  Story: collection_spotlight
+2026-12-24 20:07:05  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 44
+2026-12-24 20:07:05  INFO      Fingerprint dedup snapshot — 44 dests in 7d · 92 (dest,fmt) pairs in 30d · 245 media in 60d
+2026-12-24 20:07:05  INFO      Collection locked: The Mughal Trail (67/100 never featured)
+2026-12-24 20:07:06  INFO      Shared best destination locked: Murud-Janjira
+2026-12-24 20:07:06  INFO      Carousel locked (collection_spotlight): no valid images found
+2026-12-24 20:07:06  INFO      [facebook/Nakshiq] Generating v2_myth_bust_oneline post...
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: achabal has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: tungnath has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: pahalgam has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: madurai has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: munnar has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: hampi has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: darjeeling has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: manali has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: anandpur-sahib has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: coorg has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: mussoorie has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: nainital has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: kasol has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: gurez-valley has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: chopta has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: ooty has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: leh has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: kalimpong has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: tawang has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: shimla has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      v2_myth_bust_oneline: munsiyari has no current-month row — SKIPPING (won't render a stale December score/note)
+2026-12-24 20:07:06  INFO      [facebook/Nakshiq] Caption ready (382 chars, dest=ozar)
+2026-12-24 20:07:07  INFO      [facebook/Nakshiq] CSV video format (v2_myth_bust_oneline) — using dest Ken Burns clip as fallback
+2026-12-24 20:07:07  INFO          Downloading: https://pub-bcda9bac2f63408880ee3f23aa3548e5.r2.dev/ozar.mp4?v=20260915
+2026-12-24 20:07:08  INFO          Brand-stamp applied: ozar.mp4 (5,345,614 → 2,447,348 bytes)
+2026-12-24 20:07:08  INFO          Requesting upload URL for ozar.mp4 (2,447,348 bytes, video/mp4)
+2026-12-24 20:07:09  INFO          Uploading to R2 (timeout=300s)...
+2026-12-24 20:07:09  INFO          R2 PUT OK. Confirming...
+2026-12-24 20:07:10  INFO          Media ready: m45lq (2,447,348 bytes · ozar.mp4)
+2026-12-24 20:07:10  INFO      [facebook/Nakshiq] Publishing Reel...
+2026-12-24 20:07:12  WARNING   [facebook/Nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-24 20:07:23  INFO      [facebook/Nakshiq] ✅ Published · Outstand=p0p7U · Platform=1473424998284314
+2026-12-24 20:07:23  INFO      State saved. Run complete.
+2026-12-24 20:07:23  INFO      ════════════════════════════════════════════════════════════
