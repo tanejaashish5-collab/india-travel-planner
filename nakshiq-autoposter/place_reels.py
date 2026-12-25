@@ -283,12 +283,19 @@ def ref_photo(slug: str) -> dict | None:
     return None
 
 
+# Commons has no usable second photo of these (looked 2026-12-24/25): each re-pick was worse, ending with
+# Osian Ellis, a Welsh harpist, for Osian and strangers at night for Vagator.
+NO_SECOND_PHOTO = {"osian", "vagator", "reis-magos"}
+
+
 def ref_photo2(slug: str) -> dict | None:
     """A SECOND real Commons photo of the place, different from every photo already behind its clips
     (opener, two_months), for the second opener: the filler that keeps the daily 350 Veo credits in use
     once every place has its first opener (runway fell to 144 places on 2026-12-07). Same title rules as
     ref_photo; cached as ref2.jpg; a cached pick that is rejected since, or that another storyboard of
     the place now uses, is dropped and re-picked."""
+    if slug in NO_SECOND_PHOTO:
+        return None
     import guide_reel as GR
     dest = PHOTOS / slug / "ref2.jpg"
     meta = dest.with_suffix(".json")
