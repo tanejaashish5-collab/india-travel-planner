@@ -38,14 +38,11 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-24",
     "PdMu0_evening": "2026-12-24",
-    "PdMu0_carousel": "2026-12-24"
+    "PdMu0_carousel": "2026-12-25",
+    "PdMu0_greeting": "2026-12-25"
   },
   "last_sync": "2026-12-24T20:06:48.210979+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "nashik",
-      "date": "2026-12-10"
-    },
     {
       "destination_id": "srirangam",
       "date": "2026-12-11"
@@ -169,6 +166,14 @@
     {
       "destination_id": "ozar",
       "date": "2026-12-24"
+    },
+    {
+      "destination_id": "medak",
+      "date": "2026-12-25"
+    },
+    {
+      "destination_id": "puri",
+      "date": "2026-12-25"
     }
   ],
   "posted_formats": {
@@ -13739,6 +13744,42 @@
       "format": "v2_myth_bust_oneline",
       "has_media": true,
       "media_id": "ozar.mp4"
+    },
+    {
+      "timestamp": "2026-12-25T14:38:37.863498+00:00",
+      "date": "2026-12-25",
+      "platform": "instagram",
+      "post_id": "G0ZkM",
+      "destination": "mumbai",
+      "format": "scenario_eat_here",
+      "media_id": "vnaEI"
+    },
+    {
+      "timestamp": "2026-12-25T14:39:08.507103+00:00",
+      "date": "2026-12-25",
+      "platform": "youtube",
+      "post_id": "9YSq7",
+      "destination": "somnath",
+      "format": "scenario_odd_thing",
+      "media_id": "r2Cqr"
+    },
+    {
+      "timestamp": "2026-12-25T14:59:15.999903+00:00",
+      "date": "2026-12-25",
+      "platform": "facebook",
+      "post_id": "Ag0Vz",
+      "destination": "medak",
+      "format": "greeting.christmas",
+      "media_id": "greeting_christmas_2026-12-25"
+    },
+    {
+      "timestamp": "2026-12-25T15:00:28.187989+00:00",
+      "date": "2026-12-25",
+      "platform": "facebook",
+      "post_id": "TzCs5",
+      "destination": "puri",
+      "format": "carousel.persona",
+      "media_id": "carousel_persona_2026-12-25"
     }
   ],
   "theme_usage": {
@@ -14948,8 +14989,7 @@
       "nandi-hills": [
         "2026-12-22"
       ]
-    },
-    "collection_carousel_dests:mughal-trail": {}
+    }
   },
   "infographic": {
     "last_topic_idx": 2,
