@@ -39221,3 +39221,19 @@ Date range: 2026-04-15 → 2026-12-23
 Date range: 2026-04-15 → 2026-12-24
 2026-12-24 23:00:01  INFO      ════════════════════════════════════════════════════════════
 2026-12-25 09:37:48  INFO      LEGACY REELS OFF (nakshiq-autoposter/LEGACY_REELS_OFF) — --yt-short stands down
+2026-12-25 20:05:25  INFO      Facebook mirror disabled (NAKSHIQ_FB_ENABLED!=1) — skipping Nakshiq
+2026-12-25 20:05:25  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-25 20:05:30  INFO          Requesting upload URL for mumbai__eat_here__voiced__hinglish.mp4 (34,547,071 bytes, video/mp4)
+2026-12-25 20:05:31  INFO          Uploading to R2 (timeout=300s)...
+2026-12-25 20:06:58  INFO          R2 PUT OK. Confirming...
+2026-12-25 20:06:59  INFO          Media ready: vnaEI (34,547,071 bytes · mumbai__eat_here__voiced__hinglish.mp4)
+2026-12-25 20:07:00  INFO          Requesting upload URL for mumbai__eat_here__voiced__cover.jpg (310,512 bytes, image/jpeg)
+2026-12-25 20:07:01  INFO          Uploading to R2 (timeout=120s)...
+2026-12-25 20:07:03  INFO          R2 PUT OK. Confirming...
+2026-12-25 20:07:04  INFO          Media ready: j60Ib (310,512 bytes · mumbai__eat_here__voiced__cover.jpg)
+2026-12-25 20:07:06  WARNING   [instagram/nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-25 20:08:37  INFO          Requesting upload URL for somnath__odd_thing__voiced__en.mp4 (15,365,389 bytes, video/mp4)
+2026-12-25 20:08:38  INFO          Uploading to R2 (timeout=300s)...
+2026-12-25 20:08:59  INFO          R2 PUT OK. Confirming...
+2026-12-25 20:09:00  INFO          Media ready: r2Cqr (15,365,389 bytes · somnath__odd_thing__voiced__en.mp4)
+2026-12-25 20:09:02  WARNING   [youtube/@naksh-iq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
