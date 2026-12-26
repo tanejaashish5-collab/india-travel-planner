@@ -38,19 +38,11 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-25",
     "PdMu0_evening": "2026-12-25",
-    "PdMu0_carousel": "2026-12-25",
+    "PdMu0_carousel": "2026-12-26",
     "PdMu0_greeting": "2026-12-25"
   },
   "last_sync": "2026-12-25T19:58:09.072281+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "srirangam",
-      "date": "2026-12-11"
-    },
-    {
-      "destination_id": "ganpatipule",
-      "date": "2026-12-11"
-    },
     {
       "destination_id": "ajmer",
       "date": "2026-12-12"
@@ -178,6 +170,10 @@
     {
       "destination_id": "neemrana",
       "date": "2026-12-25"
+    },
+    {
+      "destination_id": "tiruttani",
+      "date": "2026-12-26"
     }
   ],
   "posted_formats": {
@@ -13795,6 +13791,15 @@
       "format": "score_card",
       "has_media": true,
       "media_id": "neemrana.mp4"
+    },
+    {
+      "timestamp": "2026-12-26T14:23:05.827747+00:00",
+      "date": "2026-12-26",
+      "platform": "facebook",
+      "post_id": "8y9NT",
+      "destination": "tiruttani",
+      "format": "carousel.cost",
+      "media_id": "carousel_cost_2026-12-26"
     }
   ],
   "theme_usage": {
@@ -13899,15 +13904,6 @@
         "2026-06-26",
         "2026-09-22",
         "2026-09-29"
-      ],
-      "gurez-valley": [
-        "2026-06-10",
-        "2026-06-11",
-        "2026-06-17",
-        "2026-06-24",
-        "2026-07-08",
-        "2026-07-24",
-        "2026-09-26"
       ],
       "darjeeling": [
         "2026-06-11",
@@ -14158,11 +14154,6 @@
         "2026-06-15",
         "2026-09-26",
         "2026-11-28"
-      ],
-      "v2_budget_receipt": [
-        "2026-05-23",
-        "2026-06-16",
-        "2026-09-26"
       ],
       "collection_series": [
         "2026-05-24",
@@ -14481,12 +14472,6 @@
         "2026-06-14",
         "2026-09-05",
         "2026-10-02"
-      ],
-      "gurez-valley": [
-        "2026-06-24",
-        "2026-07-08",
-        "2026-07-24",
-        "2026-09-26"
       ],
       "ooty": [
         "2026-09-04",
@@ -14871,17 +14856,11 @@
       ]
     },
     "tourist_map_states": {
-      "KL": [
-        "2026-09-26"
-      ],
       "AS": [
         "2026-11-28"
       ]
     },
     "tourist_map_combos": {
-      "KL_cartographic_dark": [
-        "2026-09-26"
-      ],
       "AS_editorial_dark": [
         "2026-11-28"
       ]
