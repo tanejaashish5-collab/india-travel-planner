@@ -36,12 +36,12 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-25",
-    "PdMu0_evening": "2026-12-25",
+    "PdMu0": "2026-12-26",
+    "PdMu0_evening": "2026-12-26",
     "PdMu0_carousel": "2026-12-26",
     "PdMu0_greeting": "2026-12-25"
   },
-  "last_sync": "2026-12-25T19:58:09.072281+00:00",
+  "last_sync": "2026-12-26T18:58:52.968036+00:00",
   "posted_destinations": [
     {
       "destination_id": "ajmer",
@@ -174,6 +174,10 @@
     {
       "destination_id": "tiruttani",
       "date": "2026-12-26"
+    },
+    {
+      "destination_id": "murud-janjira",
+      "date": "2026-12-26"
     }
   ],
   "posted_formats": {
@@ -202,7 +206,6 @@
     ],
     "PdMu0": [
       "score_card",
-      "score_card",
       "v4_dw_architecture_detail_deep_dive",
       "v3_tl_editorial_listicle",
       "score_card",
@@ -221,6 +224,7 @@
       "route_spotlight_short",
       "score_card",
       "v2_myth_bust_oneline",
+      "score_card",
       "score_card"
     ]
   },
@@ -13800,6 +13804,17 @@
       "destination": "tiruttani",
       "format": "carousel.cost",
       "media_id": "carousel_cost_2026-12-26"
+    },
+    {
+      "timestamp": "2026-12-26T18:59:26.437345+00:00",
+      "date": "2026-12-26",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "oFCBo",
+      "destination": "murud-janjira",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "murud-janjira.mp4"
     }
   ],
   "theme_usage": {
@@ -14125,7 +14140,8 @@
       ],
       "murud-janjira": [
         "2026-12-07",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-26"
       ],
       "nashik": [
         "2026-12-08",
@@ -14332,7 +14348,8 @@
         "2026-12-18",
         "2026-12-20",
         "2026-12-23",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -14616,7 +14633,8 @@
         "2026-12-25"
       ],
       "murud-janjira": [
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-26"
       ],
       "raigad-fort": [
         "2026-12-08"
@@ -14699,7 +14717,8 @@
         "2026-11-21",
         "2026-12-05",
         "2026-12-12",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-26"
       ],
       "adventurers": [
         "2026-05-29",
@@ -14987,7 +15006,8 @@
       "nandi-hills": [
         "2026-12-22"
       ]
-    }
+    },
+    "routes": {}
   },
   "infographic": {
     "last_topic_idx": 2,
@@ -15001,7 +15021,7 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "raigad-fort",
+    "shared_best": "nashik",
     "collection": "mughal-trail"
   },
   "manual_skip_dests": {},
