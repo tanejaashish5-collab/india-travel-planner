@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-26",
-    "PdMu0_evening": "2026-12-26",
+    "PdMu0": "2026-12-27",
+    "PdMu0_evening": "2026-12-27",
     "PdMu0_carousel": "2026-12-27"
   },
-  "last_sync": "2026-12-26T18:58:52.968036+00:00",
+  "last_sync": "2026-12-27T18:59:58.974305+00:00",
   "posted_destinations": [
     {
       "destination_id": "mollem",
@@ -157,6 +157,10 @@
     {
       "destination_id": "orchha",
       "date": "2026-12-27"
+    },
+    {
+      "destination_id": "raigad-fort",
+      "date": "2026-12-27"
     }
   ],
   "posted_formats": {
@@ -184,7 +188,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "score_card",
       "v4_dw_architecture_detail_deep_dive",
       "v3_tl_editorial_listicle",
       "score_card",
@@ -204,7 +207,8 @@
       "score_card",
       "v2_myth_bust_oneline",
       "score_card",
-      "score_card"
+      "score_card",
+      "v2_hidden_gem_reveal_atmo"
     ]
   },
   "post_log": [
@@ -13821,6 +13825,17 @@
       "destination": "orchha",
       "format": "carousel.window",
       "media_id": "carousel_window_2026-12-27"
+    },
+    {
+      "timestamp": "2026-12-27T19:01:09.176593+00:00",
+      "date": "2026-12-27",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "zIB3g",
+      "destination": "raigad-fort",
+      "format": "v2_hidden_gem_reveal_atmo",
+      "has_media": true,
+      "media_id": "raigad-fort.mp4"
     }
   ],
   "theme_usage": {
@@ -14138,7 +14153,8 @@
       ],
       "raigad-fort": [
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-27"
       ],
       "dakor": [
         "2026-12-07",
@@ -14446,6 +14462,9 @@
         "2026-09-01",
         "2026-10-20",
         "2026-12-01"
+      ],
+      "v2_hidden_gem_reveal_atmo": [
+        "2026-12-27"
       ]
     },
     "reels": {
@@ -14643,7 +14662,8 @@
         "2026-12-26"
       ],
       "raigad-fort": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-27"
       ],
       "osian": [
         "2026-12-09"
@@ -15026,7 +15046,7 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "nashik",
+    "shared_best": "raigad-fort",
     "collection": "mughal-trail"
   },
   "manual_skip_dests": {},

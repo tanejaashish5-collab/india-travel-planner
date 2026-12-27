@@ -39619,3 +39619,37 @@ Date range: 2026-04-15 → 2026-12-26
 2026-12-27 14:47:51  INFO      [facebook/Nakshiq] ✅ carousel published (window) · post_id=Q6o6f
 2026-12-27 14:47:51  INFO      Carousel run complete (fmt=window, posted=True).
 2026-12-27 14:47:51  INFO      ════════════════════════════════════════════════════════════
+2026-12-27 18:59:09  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-27 18:59:09  INFO      ════════════════════════════════════════════════════════════
+2026-12-27 18:59:09  INFO      Nakshiq Autoposter · EVENING · 2026-12-27 · weekday=6
+2026-12-27 18:59:09  INFO      ════════════════════════════════════════════════════════════
+2026-12-27 18:59:09  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-27 18:59:58  INFO      Synced → 20 destinations · 100 traps · 5 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-27 18:59:58  INFO      brand_stamp: registered 439 destinations for overlay lookup
+2026-12-27 18:59:59  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-27 18:59:59  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-27 18:59:59  INFO      Festivals filtered (past/post-window): Gita Jayanti, Winter Festival Mount Abu, Osian Camel Safari Festival, Pinjore Heritage Festival, Mussoorie Winterline Carnival, Hornbill Festival, Feast of St Francis Xavier, Sunburn Festival (+37 more)
+2026-12-27 18:59:59  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-27 19:00:17  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-27 19:00:17  INFO      Evening format (balance→discovery): v2_hidden_gem_reveal_atmo [14% vs target 25%] (0/15 never featured)
+2026-12-27 19:00:17  INFO      Formats — IG: v2_hidden_gem_reveal_atmo  ·  FB: v2_hidden_gem_reveal_atmo  ·  Story: kids_intel
+2026-12-27 19:00:17  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 44
+2026-12-27 19:00:17  INFO      Fingerprint dedup snapshot — 44 dests in 7d · 93 (dest,fmt) pairs in 30d · 246 media in 60d
+2026-12-27 19:00:17  INFO      Kids destination locked: Nashik
+2026-12-27 19:00:18  INFO      Shared best destination locked: Raigad Fort
+2026-12-27 19:00:18  INFO      [facebook/Nakshiq] Generating v2_hidden_gem_reveal_atmo post...
+2026-12-27 19:00:18  INFO      [csv_formats] endpoint-anchored: v2_hidden_gem_reveal_atmo → hidden_gems (50 candidates)
+2026-12-27 19:00:18  WARNING   v2_hidden_gem_reveal_atmo: no endpoint candidate passed eligibility — falling back to safe format 'score_card'
+2026-12-27 19:00:18  INFO      [facebook/Nakshiq] Caption ready (536 chars, dest=raigad-fort)
+2026-12-27 19:00:19  INFO      [facebook/Nakshiq] Video available — uploading for Reel  (evening mode)...
+2026-12-27 19:00:19  INFO          Downloading: https://pub-bcda9bac2f63408880ee3f23aa3548e5.r2.dev/raigad-fort.mp4?v=20260915
+2026-12-27 19:00:21  INFO          Brand-stamp applied: raigad-fort.mp4 (6,833,578 → 3,534,324 bytes)
+2026-12-27 19:00:21  INFO          Requesting upload URL for raigad-fort.mp4 (3,534,324 bytes, video/mp4)
+2026-12-27 19:00:22  INFO          Uploading to R2 (timeout=300s)...
+2026-12-27 19:00:22  INFO          R2 PUT OK. Confirming...
+2026-12-27 19:00:23  INFO          Media ready: vnW9j (3,534,324 bytes · raigad-fort.mp4)
+2026-12-27 19:00:23  INFO      [facebook/Nakshiq] Publishing Reel...
+2026-12-27 19:00:24  WARNING   [facebook/Nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-27 19:01:09  INFO      [facebook/Nakshiq] ✅ Published · Outstand=zIB3g · Platform=1815653856172396
+2026-12-27 19:01:09  INFO      State saved. Run complete.
+2026-12-27 19:01:09  INFO      ════════════════════════════════════════════════════════════
