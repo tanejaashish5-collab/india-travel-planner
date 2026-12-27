@@ -38,35 +38,10 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-26",
     "PdMu0_evening": "2026-12-26",
-    "PdMu0_carousel": "2026-12-26",
-    "PdMu0_greeting": "2026-12-25"
+    "PdMu0_carousel": "2026-12-27"
   },
   "last_sync": "2026-12-26T18:58:52.968036+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "ajmer",
-      "date": "2026-12-12"
-    },
-    {
-      "destination_id": "shirdi",
-      "date": "2026-12-12"
-    },
-    {
-      "destination_id": "mollem",
-      "date": "2026-12-12"
-    },
-    {
-      "destination_id": "kashid",
-      "date": "2026-12-12"
-    },
-    {
-      "destination_id": "nandi-hills",
-      "date": "2026-12-12"
-    },
-    {
-      "destination_id": "colva-benaulim",
-      "date": "2026-12-12"
-    },
     {
       "destination_id": "mollem",
       "date": "2026-12-13"
@@ -178,6 +153,10 @@
     {
       "destination_id": "murud-janjira",
       "date": "2026-12-26"
+    },
+    {
+      "destination_id": "orchha",
+      "date": "2026-12-27"
     }
   ],
   "posted_formats": {
@@ -13815,6 +13794,33 @@
       "format": "score_card",
       "has_media": true,
       "media_id": "murud-janjira.mp4"
+    },
+    {
+      "timestamp": "2026-12-27T07:35:42.591763+00:00",
+      "date": "2026-12-27",
+      "platform": "youtube",
+      "post_id": "eS3II",
+      "destination": "udaipur",
+      "format": "scenario_guide",
+      "media_id": "ejPmm"
+    },
+    {
+      "timestamp": "2026-12-27T14:37:33.855493+00:00",
+      "date": "2026-12-27",
+      "platform": "instagram",
+      "post_id": "VEPF2",
+      "destination": "lonavala",
+      "format": "scenario_vs",
+      "media_id": "EdNMj"
+    },
+    {
+      "timestamp": "2026-12-27T14:47:51.222323+00:00",
+      "date": "2026-12-27",
+      "platform": "facebook",
+      "post_id": "Q6o6f",
+      "destination": "orchha",
+      "format": "carousel.window",
+      "media_id": "carousel_window_2026-12-27"
     }
   ],
   "theme_usage": {
@@ -15006,8 +15012,7 @@
       "nandi-hills": [
         "2026-12-22"
       ]
-    },
-    "routes": {}
+    }
   },
   "infographic": {
     "last_topic_idx": 2,
