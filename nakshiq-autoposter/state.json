@@ -38,7 +38,7 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-28",
     "PdMu0_evening": "2026-12-28",
-    "PdMu0_carousel": "2026-12-27"
+    "PdMu0_carousel": "2026-12-28"
   },
   "last_sync": "2026-12-28T17:11:00.171476+00:00",
   "posted_destinations": [
@@ -160,6 +160,10 @@
     },
     {
       "destination_id": "shirdi",
+      "date": "2026-12-28"
+    },
+    {
+      "destination_id": "kurukshetra",
       "date": "2026-12-28"
     }
   ],
@@ -13865,6 +13869,15 @@
       "format": "data_carousel",
       "has_media": true,
       "media_id": "data_carousel_01_title.jpg"
+    },
+    {
+      "timestamp": "2026-12-28T18:03:05.125961+00:00",
+      "date": "2026-12-28",
+      "platform": "facebook",
+      "post_id": "eS5vW",
+      "destination": "kurukshetra",
+      "format": "carousel.festival",
+      "media_id": "carousel_festival_2026-12-28"
     }
   ],
   "theme_usage": {
@@ -15101,22 +15114,6 @@
   },
   "carousel_seen": {
     "festival": [
-      "Dev Deepawali",
-      "Pushkar Camel Fair",
-      "Deepotsav",
-      "Bundi Utsav",
-      "Matsya Festival",
-      "Lucknow Festival",
-      "Chandigarh Carnival",
-      "Rudraprayag Kartik Purnima Mela",
-      "Dudhwa Tharu Cultural Festival",
-      "Manikaran Guru Nanak Birthday",
-      "Darjeeling Tea & Tourism Festival",
-      "Sarnath Light & Sound Show Season",
-      "Sangai Festival",
-      "Wangala (100 Drums Festival)",
-      "Nongkrem Dance",
-      "Cherry Blossom Festival",
       "Gita Jayanti",
       "Winter Festival Mount Abu",
       "Osian Camel Safari Festival",
@@ -15124,44 +15121,7 @@
       "Mussoorie Winterline Carnival",
       "Hornbill Festival",
       "Feast of St Francis Xavier",
-      "Sunburn Festival",
-      "Kambala (Buffalo Race)",
-      "Siddheshwara Jatre",
-      "Kochi-Muziris Biennale",
-      "Cochin Carnival",
-      "Wayanad Food Festival",
-      "Varkala Sivagiri Pilgrimage",
-      "Kovalam Literary Festival",
-      "Margazhi Music Season",
-      "Vaikunta Ekadashi",
-      "Chettinad Heritage Walk Festival",
-      "Vaikuntha Ekadasi",
-      "Vizag Utsav / Deccan Festival",
-      "Vaikuntha Ekadasi at Bhadrachalam",
-      "Christmas at Medak Cathedral",
-      "Dandari / Gusadi Dance Festival",
-      "Konark Dance Festival",
-      "Raghurajpur Art Festival",
-      "Rann Utsav",
-      "Gir Jungle Trail Festival",
-      "Full Moon Rann Walk",
-      "Meditation Retreat Season",
-      "Christmas Carnival",
-      "Marine Heritage Festival",
-      "Orange Festival of Adventure & Music (OFAM)",
-      "Lumbini Festival",
-      "Podi-Barbi Festival",
-      "Shantadurga Temple Annual Fair",
-      "Mandvi Beach Festival",
-      "Water Festival - Rani ki Vav",
-      "Champa Shashti (Shasti)",
-      "Karavali Utsav",
-      "Tansen Samaroh",
-      "Orange Festival",
-      "Kumbhalgarh Festival",
-      "Arudra Darshan (Margazhi Tiruvadhirai)",
-      "Vaikunta Ekadasi",
-      "Poush Mela"
+      "Sunburn Festival"
     ],
     "collection": [
       "dwadasa-jyotirlinga",
