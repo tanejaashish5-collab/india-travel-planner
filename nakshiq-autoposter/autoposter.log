@@ -39770,3 +39770,50 @@ Date range: 2026-04-15 → 2026-12-27
 2026-12-28 20:11:09  INFO          R2 PUT OK. Confirming...
 2026-12-28 20:11:10  INFO          Media ready: IQdIu (71,318,496 bytes · rishikesh__hidden_gem__hi.mp4)
 2026-12-28 20:11:10  INFO      [youtube/@naksh-iq] youtube daily cap reached (1/1) — skipping publish.
+2026-12-28 17:10:07  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-28 17:10:07  INFO      ════════════════════════════════════════════════════════════
+2026-12-28 17:10:07  INFO      Nakshiq Autoposter · EVENING · 2026-12-28 · weekday=0
+2026-12-28 17:10:07  INFO      ════════════════════════════════════════════════════════════
+2026-12-28 17:10:07  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-28 17:11:00  INFO      Synced → 20 destinations · 100 traps · 4 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-28 17:11:00  INFO      brand_stamp: registered 439 destinations for overlay lookup
+2026-12-28 17:11:00  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-28 17:11:00  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-28 17:11:00  INFO      Festivals filtered (past/post-window): Gita Jayanti, Winter Festival Mount Abu, Osian Camel Safari Festival, Pinjore Heritage Festival, Mussoorie Winterline Carnival, Hornbill Festival, Feast of St Francis Xavier, Sunburn Festival (+37 more)
+2026-12-28 17:11:00  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-28 17:11:18  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-28 17:11:18  INFO      [diversity] feed: 37 → 25 options · cooldown dropped 12 (carousel, pillar:discovery, pillar:scenario_guide, pillar:scenario_vs, pillar:scenario_window seen <2d)
+2026-12-28 17:11:18  INFO      Evening format (weekly carousel floor): data_carousel
+2026-12-28 17:11:18  INFO      Formats — IG: data_carousel  ·  FB: data_carousel  ·  Story: festival_alert  ·  Audience: backpackers
+2026-12-28 17:11:18  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 45
+2026-12-28 17:11:19  INFO      Audience filter 'backpackers' → no matches, using full pool.
+2026-12-28 17:11:19  INFO      Fingerprint dedup snapshot — 45 dests in 7d · 92 (dest,fmt) pairs in 30d · 246 media in 60d
+2026-12-28 17:11:19  INFO      Festivals filtered (past/post-window): Gita Jayanti, Winter Festival Mount Abu, Osian Camel Safari Festival, Pinjore Heritage Festival, Mussoorie Winterline Carnival, Hornbill Festival, Feast of St Francis Xavier, Sunburn Festival (+37 more)
+2026-12-28 17:11:19  INFO      Festival locked: Adivasi Mela (54/56 active festivals never featured)
+2026-12-28 17:11:19  INFO      Shared best destination locked: Nashik
+2026-12-28 17:11:19  INFO          Skipped (no image) → morgaon
+2026-12-28 17:11:19  INFO      Carousel locked (data_carousel): nashik, shirdi
+2026-12-28 17:11:19  INFO      [facebook/Nakshiq] Generating data_carousel post...
+2026-12-28 17:11:19  INFO      [facebook/Nakshiq] Caption ready (607 chars, dest=nashik)
+2026-12-28 17:11:19  INFO      [facebook/Nakshiq] Rendering branded carousel (data_carousel, 2 dests)...
+2026-12-28 17:11:20  INFO      [facebook/Nakshiq] Rendered 4 branded slides · uploading to Outstand...
+2026-12-28 17:11:20  INFO          Requesting upload URL for data_carousel_01_title.jpg (55,153 bytes, image/jpeg)
+2026-12-28 17:11:20  INFO          Uploading to R2 (timeout=120s)...
+2026-12-28 17:11:21  INFO          R2 PUT OK. Confirming...
+2026-12-28 17:11:22  INFO          Media ready: r2xpl (55,153 bytes · data_carousel_01_title.jpg)
+2026-12-28 17:11:22  INFO          Requesting upload URL for data_carousel_02_nashik.jpg (281,527 bytes, image/jpeg)
+2026-12-28 17:11:22  INFO          Uploading to R2 (timeout=120s)...
+2026-12-28 17:11:23  INFO          R2 PUT OK. Confirming...
+2026-12-28 17:11:24  INFO          Media ready: umpkP (281,527 bytes · data_carousel_02_nashik.jpg)
+2026-12-28 17:11:24  INFO          Requesting upload URL for data_carousel_03_shirdi.jpg (311,231 bytes, image/jpeg)
+2026-12-28 17:11:24  INFO          Uploading to R2 (timeout=120s)...
+2026-12-28 17:11:25  INFO          R2 PUT OK. Confirming...
+2026-12-28 17:11:26  INFO          Media ready: 4S8MQ (311,231 bytes · data_carousel_03_shirdi.jpg)
+2026-12-28 17:11:26  INFO          Requesting upload URL for data_carousel_04_cta.jpg (33,411 bytes, image/jpeg)
+2026-12-28 17:11:26  INFO          Uploading to R2 (timeout=120s)...
+2026-12-28 17:11:27  INFO          R2 PUT OK. Confirming...
+2026-12-28 17:11:27  INFO          Media ready: LFHip (33,411 bytes · data_carousel_04_cta.jpg)
+2026-12-28 17:11:27  INFO      [facebook/Nakshiq] Publishing 4-slide carousel...
+2026-12-28 17:11:46  INFO      [facebook/Nakshiq] ✅ Published · Outstand=rJDAy · Platform=1040562729145369_122133549290700092
+2026-12-28 17:11:46  INFO      State saved. Run complete.
+2026-12-28 17:11:46  INFO      ════════════════════════════════════════════════════════════

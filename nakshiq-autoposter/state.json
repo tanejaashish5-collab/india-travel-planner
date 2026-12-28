@@ -36,20 +36,12 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-27",
-    "PdMu0_evening": "2026-12-27",
+    "PdMu0": "2026-12-28",
+    "PdMu0_evening": "2026-12-28",
     "PdMu0_carousel": "2026-12-27"
   },
-  "last_sync": "2026-12-27T18:59:58.974305+00:00",
+  "last_sync": "2026-12-28T17:11:00.171476+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "mollem",
-      "date": "2026-12-13"
-    },
-    {
-      "destination_id": "panaji",
-      "date": "2026-12-13"
-    },
     {
       "destination_id": "dakor",
       "date": "2026-12-14"
@@ -161,6 +153,14 @@
     {
       "destination_id": "raigad-fort",
       "date": "2026-12-27"
+    },
+    {
+      "destination_id": "nashik",
+      "date": "2026-12-28"
+    },
+    {
+      "destination_id": "shirdi",
+      "date": "2026-12-28"
     }
   ],
   "posted_formats": {
@@ -188,7 +188,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "v4_dw_architecture_detail_deep_dive",
       "v3_tl_editorial_listicle",
       "score_card",
       "v2_local_knows",
@@ -208,7 +207,8 @@
       "v2_myth_bust_oneline",
       "score_card",
       "score_card",
-      "v2_hidden_gem_reveal_atmo"
+      "v2_hidden_gem_reveal_atmo",
+      "data_carousel"
     ]
   },
   "post_log": [
@@ -13836,6 +13836,35 @@
       "format": "v2_hidden_gem_reveal_atmo",
       "has_media": true,
       "media_id": "raigad-fort.mp4"
+    },
+    {
+      "timestamp": "2026-12-28T07:36:06.401007+00:00",
+      "date": "2026-12-28",
+      "platform": "youtube",
+      "post_id": "Ol3MR",
+      "destination": "aurangabad",
+      "format": "scenario_guide",
+      "media_id": "M0NA7"
+    },
+    {
+      "timestamp": "2026-12-28T14:37:06.726343+00:00",
+      "date": "2026-12-28",
+      "platform": "instagram",
+      "post_id": "X2Rx1",
+      "destination": "kannur",
+      "format": "scenario_window",
+      "media_id": "oMYDi"
+    },
+    {
+      "timestamp": "2026-12-28T17:11:46.268727+00:00",
+      "date": "2026-12-28",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "rJDAy",
+      "destination": "nashik",
+      "format": "data_carousel",
+      "has_media": true,
+      "media_id": "data_carousel_01_title.jpg"
     }
   ],
   "theme_usage": {
@@ -14167,10 +14196,12 @@
       ],
       "nashik": [
         "2026-12-08",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-28"
       ],
       "shirdi": [
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-28"
       ],
       "mollem": [
         "2026-12-12",
@@ -14391,6 +14422,10 @@
         "2026-09-27",
         "2026-10-18"
       ],
+      "v2_hidden_gem_reveal_atmo": [
+        "2026-06-04",
+        "2026-12-27"
+      ],
       "v2_myth_bust_oneline": [
         "2026-06-06",
         "2026-06-17",
@@ -14456,15 +14491,13 @@
         "2026-11-18",
         "2026-11-26",
         "2026-12-04",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-28"
       ],
       "tourist_trap": [
         "2026-09-01",
         "2026-10-20",
         "2026-12-01"
-      ],
-      "v2_hidden_gem_reveal_atmo": [
-        "2026-12-27"
       ]
     },
     "reels": {
@@ -14669,7 +14702,8 @@
         "2026-12-09"
       ],
       "nashik": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-28"
       ],
       "ganpatipule": [
         "2026-12-11"
@@ -14715,7 +14749,8 @@
         "2026-11-30",
         "2026-12-07",
         "2026-12-14",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-28"
       ],
       "families": [
         "2026-05-23",
@@ -15046,11 +15081,11 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "raigad-fort",
+    "shared_best": "nashik",
     "collection": "mughal-trail"
   },
   "manual_skip_dests": {},
-  "data_carousel_floor_last": "2026-12-20",
+  "data_carousel_floor_last": "2026-12-28",
   "reel_studio_routes": {
     "khardung-la-nubra-circuit": "2026-08-05",
     "ladakh-manali-biker": "2026-08-07",
