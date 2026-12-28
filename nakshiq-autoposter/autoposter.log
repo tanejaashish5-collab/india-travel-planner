@@ -39871,3 +39871,27 @@ Date range: 2026-04-15 → 2026-12-27
 2026-12-28 18:03:05  INFO      [facebook/Nakshiq] ✅ carousel published (festival) · post_id=eS5vW
 2026-12-28 18:03:05  INFO      Carousel run complete (fmt=festival, posted=True).
 2026-12-28 18:03:05  INFO      ════════════════════════════════════════════════════════════
+2026-12-28 23:55:31  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-28 23:55:31  INFO      ════════════════════════════════════════════════════════════
+2026-12-28 23:55:31  INFO      Nakshiq Autoposter · EVENING · 2026-12-28 · weekday=0
+2026-12-28 23:55:31  INFO      ════════════════════════════════════════════════════════════
+2026-12-28 23:55:31  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-28 23:56:22  INFO      Synced → 20 destinations · 100 traps · 4 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-28 23:56:22  INFO      brand_stamp: registered 439 destinations for overlay lookup
+2026-12-28 23:56:23  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-28 23:56:23  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-28 23:56:23  INFO      Festivals filtered (past/post-window): Gita Jayanti, Winter Festival Mount Abu, Osian Camel Safari Festival, Pinjore Heritage Festival, Mussoorie Winterline Carnival, Hornbill Festival, Feast of St Francis Xavier, Sunburn Festival (+37 more)
+2026-12-28 23:56:23  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-28 23:56:41  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-28 23:56:41  INFO      [diversity] feed: 37 → 16 options · cooldown dropped 21 (carousel, pillar:discovery, pillar:moment, pillar:scenario_guide, pillar:scenario_vs, pillar:scenario_window seen <2d)
+2026-12-28 23:56:41  INFO      Evening format (balance→verification): confidence_intel [0% vs target 35%] (0/15 never featured)
+2026-12-28 23:56:41  INFO      Formats — IG: confidence_intel  ·  FB: confidence_intel  ·  Story: festival_alert  ·  Audience: backpackers
+2026-12-28 23:56:41  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 48
+2026-12-28 23:56:41  INFO      Audience filter 'backpackers' → no matches, using full pool.
+2026-12-28 23:56:41  INFO      Fingerprint dedup snapshot — 47 dests in 7d · 93 (dest,fmt) pairs in 30d · 247 media in 60d
+2026-12-28 23:56:41  INFO      Festivals filtered (past/post-window): Gita Jayanti, Winter Festival Mount Abu, Osian Camel Safari Festival, Pinjore Heritage Festival, Mussoorie Winterline Carnival, Hornbill Festival, Feast of St Francis Xavier, Sunburn Festival (+37 more)
+2026-12-28 23:56:41  INFO      Festival locked: Pongal (54/56 active festivals never featured)
+2026-12-28 23:56:42  INFO      Shared best destination locked: Morgaon
+2026-12-28 23:56:42  INFO      [facebook/Nakshiq] Already posted today (evening) — skipping.
+2026-12-28 23:56:42  INFO      State saved. Run complete.
+2026-12-28 23:56:42  INFO      ════════════════════════════════════════════════════════════
