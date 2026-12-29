@@ -285,7 +285,9 @@ def ref_photo(slug: str) -> dict | None:
 
 # Commons has no usable second photo of these (looked 2026-12-24/25): each re-pick was worse, ending with
 # Osian Ellis, a Welsh harpist, for Osian and strangers at night for Vagator.
-NO_SECOND_PHOTO = {"osian", "vagator", "reis-magos", "long-island-andaman", "phodong"}
+NO_SECOND_PHOTO = {"osian", "vagator", "reis-magos", "long-island-andaman", "phodong",
+                   "agartala", "dzongu", "rinchenpong", "chidiya-tapu", "gulmarg", "siliguri", "bir-billing",
+                   "diglipur", "shekhawati"}  # agartala to shekhawati: 2026-12-29
 
 
 def ref_photo2(slug: str) -> dict | None:
