@@ -287,7 +287,10 @@ def ref_photo(slug: str) -> dict | None:
 # Osian Ellis, a Welsh harpist, for Osian and strangers at night for Vagator.
 NO_SECOND_PHOTO = {"osian", "vagator", "reis-magos", "long-island-andaman", "phodong",
                    "agartala", "dzongu", "rinchenpong", "chidiya-tapu", "gulmarg", "siliguri", "bir-billing",
-                   "diglipur", "shekhawati", "lucknow"}  # agartala to lucknow: 2026-12-29
+                   "diglipur", "shekhawati", "lucknow",  # agartala to lucknow: 2026-12-29
+                   # 2026-12-30: Hawaii's Anini, London's Hanle Arms, a kettle for Spiti, bookshelves for Rudraprayag
+                   "anini", "hanle", "chakrata", "tehri", "vadodara", "kurukshetra", "rudraprayag", "spiti-valley",
+                   "yamunotri"}
 
 
 def ref_photo2(slug: str) -> dict | None:
