@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-29",
-    "PdMu0_evening": "2026-12-29",
+    "PdMu0": "2026-12-30",
+    "PdMu0_evening": "2026-12-30",
     "PdMu0_carousel": "2026-12-30"
   },
-  "last_sync": "2026-12-29T21:20:59.940709+00:00",
+  "last_sync": "2026-12-30T20:54:23.605667+00:00",
   "posted_destinations": [
     {
       "destination_id": "raghurajpur",
@@ -165,6 +165,10 @@
     {
       "destination_id": "hyderabad",
       "date": "2026-12-30"
+    },
+    {
+      "destination_id": "agatti",
+      "date": "2026-12-30"
     }
   ],
   "posted_formats": {
@@ -192,7 +196,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "score_card",
       "v2_local_knows",
       "score_card",
       "data_carousel",
@@ -212,7 +215,8 @@
       "score_card",
       "v2_hidden_gem_reveal_atmo",
       "data_carousel",
-      "score_card"
+      "score_card",
+      "v2_women_solo_brief_video"
     ]
   },
   "post_log": [
@@ -13943,6 +13947,17 @@
       "destination": "hyderabad",
       "format": "carousel.route",
       "media_id": "carousel_route_2026-12-30"
+    },
+    {
+      "timestamp": "2026-12-30T20:55:03.742270+00:00",
+      "date": "2026-12-30",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "IjGZE",
+      "destination": "agatti",
+      "format": "v2_women_solo_brief_video",
+      "has_media": true,
+      "media_id": "agatti.mp4"
     }
   ],
   "theme_usage": {
@@ -14260,6 +14275,9 @@
       "kashid": [
         "2026-12-12",
         "2026-12-15"
+      ],
+      "agatti": [
+        "2026-12-30"
       ]
     },
     "morning_formats": {
@@ -14311,7 +14329,8 @@
       ],
       "v2_women_solo_brief_video": [
         "2026-05-27",
-        "2026-10-06"
+        "2026-10-06",
+        "2026-12-30"
       ],
       "v4_dw_architecture_detail_deep_dive": [
         "2026-05-28",
@@ -14763,6 +14782,9 @@
       ],
       "jodhpur": [
         "2026-12-22"
+      ],
+      "agatti": [
+        "2026-12-30"
       ]
     },
     "audience_tags": {
@@ -15088,7 +15110,8 @@
       "nandi-hills": [
         "2026-12-22"
       ]
-    }
+    },
+    "articles": {}
   },
   "infographic": {
     "last_topic_idx": 2,

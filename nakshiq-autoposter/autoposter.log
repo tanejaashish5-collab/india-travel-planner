@@ -40261,3 +40261,37 @@ Date range: 2026-04-15 → 2026-12-29
 2026-12-30 15:26:15  INFO      [facebook/Nakshiq] ✅ carousel published (route) · post_id=43Ckh
 2026-12-30 15:26:15  INFO      Carousel run complete (fmt=route, posted=True).
 2026-12-30 15:26:15  INFO      ════════════════════════════════════════════════════════════
+2026-12-30 20:53:26  INFO      Facebook-only slot — Instagram is excluded from this run.
+2026-12-30 20:53:26  INFO      ════════════════════════════════════════════════════════════
+2026-12-30 20:53:26  INFO      Nakshiq Autoposter · EVENING · 2026-12-30 · weekday=2
+2026-12-30 20:53:26  INFO      ════════════════════════════════════════════════════════════
+2026-12-30 20:53:26  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2026-12-30 20:54:23  INFO      Synced → 20 destinations · 100 traps · 3 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 79 camping · 50 gems · total catalog=533
+2026-12-30 20:54:23  INFO      brand_stamp: registered 439 destinations for overlay lookup
+2026-12-30 20:54:24  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2026-12-30 20:54:24  INFO      Active accounts: ['facebook/Nakshiq']
+2026-12-30 20:54:24  INFO      Festivals filtered (past/post-window): Gita Jayanti, Winter Festival Mount Abu, Osian Camel Safari Festival, Pinjore Heritage Festival, Mussoorie Winterline Carnival, Hornbill Festival, Feast of St Francis Xavier, Sunburn Festival (+37 more)
+2026-12-30 20:54:24  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2026-12-30 20:54:45  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2026-12-30 20:54:45  INFO      Evening format (balance→discovery): v2_women_solo_brief_video [14% vs target 25%] (0/15 never featured)
+2026-12-30 20:54:45  INFO      Formats — IG: v2_women_solo_brief_video  ·  FB: v2_women_solo_brief_video  ·  Story: blog_promo
+2026-12-30 20:54:45  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 49
+2026-12-30 20:54:45  INFO      Fingerprint dedup snapshot — 48 dests in 7d · 91 (dest,fmt) pairs in 30d · 245 media in 60d
+2026-12-30 20:54:45  INFO      Article locked: Is Shillong in February worth it? (3/3 never featured)
+2026-12-30 20:54:45  INFO      Shared best destination locked: Morgaon
+2026-12-30 20:54:45  INFO      [facebook/Nakshiq] Generating v2_women_solo_brief_video post...
+2026-12-30 20:54:45  INFO      [csv_formats] endpoint-anchored: v2_women_solo_brief_video → women_solo (35 candidates)
+2026-12-30 20:54:45  INFO      [facebook/Nakshiq] Caption ready (643 chars, dest=agatti)
+2026-12-30 20:54:45  INFO      [facebook/Nakshiq] CSV video format (v2_women_solo_brief_video) — using dest Ken Burns clip as fallback
+2026-12-30 20:54:45  INFO          Downloading: https://pub-bcda9bac2f63408880ee3f23aa3548e5.r2.dev/agatti.mp4?v=20260915
+2026-12-30 20:54:48  INFO          Brand-stamp applied: agatti.mp4 (4,323,405 → 2,366,502 bytes)
+2026-12-30 20:54:48  INFO          Requesting upload URL for agatti.mp4 (2,366,502 bytes, video/mp4)
+2026-12-30 20:54:48  INFO          Uploading to R2 (timeout=300s)...
+2026-12-30 20:54:50  INFO          R2 PUT OK. Confirming...
+2026-12-30 20:54:50  INFO          Media ready: mieK3 (2,366,502 bytes · agatti.mp4)
+2026-12-30 20:54:50  INFO      [facebook/Nakshiq] Publishing Reel...
+2026-12-30 20:54:50  INFO          stripped unfulfilled DM promise: Solo and female in Agatti Island? Here's the brief we wish existed. Not generic safety tip
+2026-12-30 20:54:52  WARNING   [facebook/Nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2026-12-30 20:55:03  INFO      [facebook/Nakshiq] ✅ Published · Outstand=IjGZE · Platform=2097790704244674
+2026-12-30 20:55:03  INFO      State saved. Run complete.
+2026-12-30 20:55:03  INFO      ════════════════════════════════════════════════════════════
