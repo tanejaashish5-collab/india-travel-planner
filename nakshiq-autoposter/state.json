@@ -38,18 +38,10 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-29",
     "PdMu0_evening": "2026-12-29",
-    "PdMu0_carousel": "2026-12-29"
+    "PdMu0_carousel": "2026-12-30"
   },
   "last_sync": "2026-12-29T21:20:59.940709+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "kovalam",
-      "date": "2026-12-15"
-    },
-    {
-      "destination_id": "kashid",
-      "date": "2026-12-15"
-    },
     {
       "destination_id": "raghurajpur",
       "date": "2026-12-16"
@@ -169,6 +161,10 @@
     {
       "destination_id": "osian",
       "date": "2026-12-29"
+    },
+    {
+      "destination_id": "hyderabad",
+      "date": "2026-12-30"
     }
   ],
   "posted_formats": {
@@ -13920,6 +13916,33 @@
       "format": "score_card",
       "has_media": true,
       "media_id": "osian.mp4"
+    },
+    {
+      "timestamp": "2026-12-30T07:35:51.450653+00:00",
+      "date": "2026-12-30",
+      "platform": "youtube",
+      "post_id": "SDPUv",
+      "destination": "chennai",
+      "format": "scenario_guide",
+      "media_id": "cFbgG"
+    },
+    {
+      "timestamp": "2026-12-30T14:37:42.273515+00:00",
+      "date": "2026-12-30",
+      "platform": "instagram",
+      "post_id": "bWKbJ",
+      "destination": "kohima",
+      "format": "scenario_odd_thing",
+      "media_id": "4JQcq"
+    },
+    {
+      "timestamp": "2026-12-30T15:26:15.545612+00:00",
+      "date": "2026-12-30",
+      "platform": "facebook",
+      "post_id": "43Ckh",
+      "destination": "hyderabad",
+      "format": "carousel.route",
+      "media_id": "carousel_route_2026-12-30"
     }
   ],
   "theme_usage": {
@@ -14027,10 +14050,6 @@
       "mysore": [
         "2026-09-06",
         "2026-11-18"
-      ],
-      "parvati-valley": [
-        "2026-09-06",
-        "2026-09-30"
       ],
       "kurukshetra": [
         "2026-10-01",
@@ -14580,9 +14599,6 @@
         "2026-09-27",
         "2026-11-27"
       ],
-      "parvati-valley": [
-        "2026-09-30"
-      ],
       "kurukshetra": [
         "2026-10-01",
         "2026-10-16",
@@ -15072,8 +15088,7 @@
       "nandi-hills": [
         "2026-12-22"
       ]
-    },
-    "collection_carousel_dests:eastern-ghats-adventure": {}
+    }
   },
   "infographic": {
     "last_topic_idx": 2,
