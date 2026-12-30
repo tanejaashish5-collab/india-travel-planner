@@ -39,6 +39,8 @@ for (const slug of slugs) {
   if (r.failed > 0) { console.log(`HOLD ${slug}: ${r.failed} failed source(s)`); held++; continue; }
 
   const { slug: _s, name, parent_id, state, researched_at, aliases, manual_checks, hold, ...page } = v;
+  // Never default checked_on to researched_at: that would label old news as checked today.
+  if (page.status_2025_2026?.detail && !page.status_2025_2026.checked_on) console.log(`NOTE ${slug}: status has no checked_on date, so the page will not show it`);
   const reviewed = new Date(`${researched_at}T00:00:00Z`).toISOString();
   const card = {
     tagline: v.one_line ?? null,

@@ -18,7 +18,8 @@ export type VillagePageData = {
   how_to_reach?: ({ from: string; mode: string; km?: number | null; time?: string | null; cost_inr?: string | null } & Sourced)[];
   permits?: ({ needed: boolean | null; detail?: string | null; fee_inr?: string | number | null; where?: string | null } & Sourced) | null;
   road_and_season_access?: ({ detail?: string | null } & Sourced) | null;
-  status_2025_2026?: ({ detail?: string | null } & Sourced) | null;
+  // Shown as "Current status" only while fresh: see villageStatus().
+  status_2025_2026?: ({ detail?: string | null; checked_on?: string | null; valid_until?: string | null } & Sourced) | null;
   best_months?: number[];
   avoid_months?: { months: number[]; why?: string | null } | null;
   time_needed?: string | null;
@@ -34,6 +35,33 @@ export type VillagePageData = {
   // the photo shows the village itself; captions name the real place shown.
   photos?: { src: string; caption: string; hero: boolean; author: string; licence: string; source_url: string }[];
 };
+
+/** A status nobody has re-checked for this many days is not current, so it is not shown. */
+export const STATUS_MAX_AGE_DAYS = 60;
+
+/**
+ * The village's status if it may still be called current, else null. Needs a
+ * `checked_on` date (YYYY-MM-DD): on 2026-12-30 Tosh was still showing a
+ * February 2025 landslide as "Current status" because nothing looked at its age.
+ * `valid_until` (last day it holds) ends it sooner.
+ */
+export function villageStatus(page: VillagePageData, now: number = Date.now()) {
+  const s = page.status_2025_2026;
+  const detail = s?.detail?.trim();
+  if (!s || !detail || /^none found/i.test(detail) || !s.checked_on) return null;
+  const checked = Date.parse(`${s.checked_on}T00:00:00+05:30`);
+  if (Number.isNaN(checked) || checked > now) return null; // a future date is a typo
+  const lastDay = s.valid_until ? Date.parse(`${s.valid_until}T23:59:59+05:30`) : Infinity;
+  if (Number.isNaN(lastDay)) return null;
+  const expires = Math.min(checked + STATUS_MAX_AGE_DAYS * 86400_000, lastDay);
+  if (expires < now) return null;
+  return {
+    detail,
+    source_url: s.source_url ?? null,
+    expiresAt: new Date(expires).toISOString(),
+    checkedLabel: new Date(checked).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Kolkata" }).toUpperCase(),
+  };
+}
 
 export type Village = {
   id: string;

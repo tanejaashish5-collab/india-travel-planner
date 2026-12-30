@@ -132,7 +132,9 @@
 //   v62 (2026-09-30): Supabase key rotation. The browser bundle now carries the
 //      publishable key; the legacy anon key is being disabled, so cached pages
 //      and chunks that embed it must be purged or their data calls would fail.
-const CACHE_VERSION = "nakshiq-v73";
+//   v74 (2026-12-30): village pages show "Current status" only with a checked-on
+//      date from the last 60 days; purge cached copies carrying old news.
+const CACHE_VERSION = "nakshiq-v74";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const IMAGE_CACHE = `${CACHE_VERSION}-images`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;

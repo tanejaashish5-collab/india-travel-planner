@@ -8,7 +8,8 @@ import { Nav } from "@/components/nav";
 import { Footer } from "@/components/footer";
 import { CinemaStyles } from "@/components/landing-cinema/cinema-styles";
 import { AuthorByline } from "@/components/author-byline";
-import type { Village } from "@/lib/villages";
+import { HideAfter } from "@/components/hide-after";
+import { villageStatus, type Village } from "@/lib/villages";
 import type { getPrimaryEditor } from "@/lib/editor";
 import { imageUrl } from "@/lib/image-url";
 
@@ -117,7 +118,7 @@ export function VillagePage({ village: v, locale, editor }: { village: Village; 
   const photos = p.photos ?? [];
   const hero = photos.find((ph) => ph.hero) ?? null;
   const gallery = photos.filter((ph) => ph !== hero);
-  const status = p.status_2025_2026?.detail && !/^none found/i.test(p.status_2025_2026.detail) ? p.status_2025_2026 : null;
+  const status = villageStatus(p);
 
   const facts: [string, string][] = [];
   if (elev) facts.push(["Altitude", `${elev.toLocaleString("en-IN")} m`]);
@@ -178,12 +179,14 @@ export function VillagePage({ village: v, locale, editor }: { village: Village; 
         )}
 
         {status && (
-          <Section id="status" label="CURRENT STATUS">
-            <div style={{ ...card, borderColor: "var(--vermillion)" }}>
-              <p style={body}>{status.detail}</p>
-              <div style={{ marginTop: 10 }}><SourceLink url={status.source_url} /></div>
-            </div>
-          </Section>
+          <HideAfter at={status.expiresAt}>
+            <Section id="status" label={`CURRENT STATUS · CHECKED ${status.checkedLabel}`}>
+              <div style={{ ...card, borderColor: "var(--vermillion)" }}>
+                <p style={body}>{status.detail}</p>
+                <div style={{ marginTop: 10 }}><SourceLink url={status.source_url} /></div>
+              </div>
+            </Section>
+          </HideAfter>
         )}
 
         {p.why_go && (
