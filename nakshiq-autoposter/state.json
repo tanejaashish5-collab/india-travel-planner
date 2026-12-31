@@ -36,11 +36,11 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-30",
-    "PdMu0_evening": "2026-12-30",
+    "PdMu0": "2026-12-31",
+    "PdMu0_evening": "2026-12-31",
     "PdMu0_carousel": "2026-12-31"
   },
-  "last_sync": "2026-12-30T20:54:23.605667+00:00",
+  "last_sync": "2026-12-31T21:03:29.348048+00:00",
   "posted_destinations": [
     {
       "destination_id": "hyderabad",
@@ -165,6 +165,10 @@
     {
       "destination_id": "bangaram",
       "date": "2026-12-31"
+    },
+    {
+      "destination_id": "ganpatipule",
+      "date": "2026-12-31"
     }
   ],
   "posted_formats": {
@@ -192,7 +196,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "v2_local_knows",
       "score_card",
       "data_carousel",
       "score_card",
@@ -212,7 +215,8 @@
       "v2_hidden_gem_reveal_atmo",
       "data_carousel",
       "score_card",
-      "v2_women_solo_brief_video"
+      "v2_women_solo_brief_video",
+      "score_card"
     ]
   },
   "post_log": [
@@ -13963,6 +13967,17 @@
       "destination": "bangaram",
       "format": "carousel.food",
       "media_id": "carousel_food_2026-12-31"
+    },
+    {
+      "timestamp": "2026-12-31T21:04:12.644506+00:00",
+      "date": "2026-12-31",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "9Ym5u",
+      "destination": "ganpatipule",
+      "format": "score_card",
+      "has_media": true,
+      "media_id": "ganpatipule.mp4"
     }
   ],
   "theme_usage": {
@@ -14241,7 +14256,8 @@
       "ganpatipule": [
         "2026-12-04",
         "2026-12-11",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-31"
       ],
       "nalsarovar": [
         "2026-12-05",
@@ -14472,7 +14488,8 @@
         "2026-12-23",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-31"
       ],
       "v2_score_card_pov": [
         "2026-06-02",
@@ -14771,7 +14788,8 @@
         "2026-12-28"
       ],
       "ganpatipule": [
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-31"
       ],
       "shirdi": [
         "2026-12-12"
@@ -14981,6 +14999,9 @@
       ],
       "eastern-ghats-adventure": [
         "2026-12-29"
+      ],
+      "best-motorcycle-routes": [
+        "2026-12-31"
       ]
     },
     "collection_carousel_dests:best-honeymoon": {
@@ -15107,7 +15128,8 @@
       "nandi-hills": [
         "2026-12-22"
       ]
-    }
+    },
+    "collection_carousel_dests:best-motorcycle-routes": {}
   },
   "infographic": {
     "last_topic_idx": 2,
@@ -15122,7 +15144,7 @@
   "ugc_music_history": [],
   "last_picked": {
     "shared_best": "morgaon",
-    "collection": "eastern-ghats-adventure"
+    "collection": "best-motorcycle-routes"
   },
   "manual_skip_dests": {},
   "data_carousel_floor_last": "2026-12-28",
