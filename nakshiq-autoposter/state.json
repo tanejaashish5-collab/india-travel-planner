@@ -38,18 +38,10 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2026-12-30",
     "PdMu0_evening": "2026-12-30",
-    "PdMu0_carousel": "2026-12-30"
+    "PdMu0_carousel": "2026-12-31"
   },
   "last_sync": "2026-12-30T20:54:23.605667+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "raghurajpur",
-      "date": "2026-12-16"
-    },
-    {
-      "destination_id": "nandi-hills",
-      "date": "2026-12-16"
-    },
     {
       "destination_id": "hyderabad",
       "date": "2026-12-17"
@@ -169,6 +161,10 @@
     {
       "destination_id": "agatti",
       "date": "2026-12-30"
+    },
+    {
+      "destination_id": "bangaram",
+      "date": "2026-12-31"
     }
   ],
   "posted_formats": {
@@ -13958,6 +13954,15 @@
       "format": "v2_women_solo_brief_video",
       "has_media": true,
       "media_id": "agatti.mp4"
+    },
+    {
+      "timestamp": "2026-12-31T15:33:49.961682+00:00",
+      "date": "2026-12-31",
+      "platform": "facebook",
+      "post_id": "IjZ0W",
+      "destination": "bangaram",
+      "format": "carousel.food",
+      "media_id": "carousel_food_2026-12-31"
     }
   ],
   "theme_usage": {
@@ -14905,9 +14910,6 @@
         "2026-08-20",
         "2026-11-24"
       ],
-      "odisha-golden-triangle": [
-        "2026-10-01"
-      ],
       "fort-trail-maharashtra": [
         "2026-10-08"
       ],
@@ -15045,11 +15047,6 @@
         "2026-12-03"
       ]
     },
-    "collection_carousel_dests:odisha-golden-triangle": {
-      "puri": [
-        "2026-10-01"
-      ]
-    },
     "collection_carousel_dests:fort-trail-maharashtra": {
       "kolhapur": [
         "2026-10-08"
@@ -15110,8 +15107,7 @@
       "nandi-hills": [
         "2026-12-22"
       ]
-    },
-    "articles": {}
+    }
   },
   "infographic": {
     "last_topic_idx": 2,
@@ -15203,7 +15199,12 @@
       "Maihang Ethnic Restaurant|guwahati",
       "Salt Water Cafe|mumbai",
       "Latitude 28|delhi",
-      "Toscano|bengaluru"
+      "Toscano|bengaluru",
+      "Bangaram Island Resort Restaurant (IHCL SeleQtions)|bangaram",
+      "KMVN Tourist Rest House Restaurant|munsiyari",
+      "Sagar Ratna at Hotel Subash|katra",
+      "Heritage Restaurant|agartala",
+      "Mohan's Cafe|almora"
     ]
   }
 }
