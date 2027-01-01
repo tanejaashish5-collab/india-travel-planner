@@ -40541,3 +40541,37 @@ Date range: 2026-04-15 → 2026-12-31
 2027-01-01 16:02:20  INFO      [facebook/Nakshiq] ✅ carousel published (festival) · post_id=a7sRL
 2027-01-01 16:02:20  INFO      Carousel run complete (fmt=festival, posted=True).
 2027-01-01 16:02:20  INFO      ════════════════════════════════════════════════════════════
+2027-01-01 21:27:36  INFO      Facebook-only slot — Instagram is excluded from this run.
+2027-01-01 21:27:36  INFO      ════════════════════════════════════════════════════════════
+2027-01-01 21:27:36  INFO      Nakshiq Autoposter · EVENING · 2027-01-01 · weekday=4
+2027-01-01 21:27:36  INFO      ════════════════════════════════════════════════════════════
+2027-01-01 21:27:36  INFO      ── Syncing Nakshiq content ──────────────────────────────
+2027-01-01 21:28:26  INFO      Synced → 20 destinations · 100 traps · 1 articles · 51 routes · 100 treks · 100 eateries · 100 stays · 100 sos · 100 viral · 77 camping · 50 gems · total catalog=533
+2027-01-01 21:28:26  INFO      brand_stamp: registered 439 destinations for overlay lookup
+2027-01-01 21:28:27  WARNING   Ignoring non-NakshIQ account in shared Outstand workspace: youtube/@chanakyasutra-t8o (xS5s8)
+2027-01-01 21:28:27  INFO      Active accounts: ['facebook/Nakshiq']
+2027-01-01 21:28:27  INFO      [csv_formats] loaded 38 format specs: content_strategy.csv=25, content_strategy_v3_tl.csv=7, content_strategy_v4_dw.csv=6
+2027-01-01 21:28:44  INFO      [csv_formats] 25/38 CSV formats eligible this run (asset present + data resolves)
+2027-01-01 21:28:44  INFO      Evening format (balance→anti_trap): v2_tourist_trap_split [0% vs target 15%] (0/15 never featured)
+2027-01-01 21:28:44  INFO      Formats — IG: v2_tourist_trap_split  ·  FB: v2_tourist_trap_split  ·  Story: reality_check  ·  Audience: adventurers
+2027-01-01 21:28:44  INFO      Used destinations (14d rolling ∪ current-month ∪ manual-skip): 42
+2027-01-01 21:28:44  WARNING   Audience filter 'adventurers' → only 2 match (floor=3). Dropping filter to avoid same-dest spam.
+2027-01-01 21:28:45  INFO      Fingerprint dedup snapshot — 41 dests in 7d · 86 (dest,fmt) pairs in 30d · 243 media in 60d
+2027-01-01 21:28:50  INFO      Shared best destination locked: Karaikal
+2027-01-01 21:28:50  INFO      [facebook/Nakshiq] Generating v2_tourist_trap_split post...
+2027-01-01 21:28:50  INFO      v2_tourist_trap_split: manali has no current-month row — SKIPPING (won't render a stale January score/note)
+2027-01-01 21:28:50  INFO      v2_tourist_trap_split: gurez-valley has no current-month row — SKIPPING (won't render a stale January score/note)
+2027-01-01 21:28:50  INFO      v2_tourist_trap_split: tungnath has no current-month row — SKIPPING (won't render a stale January score/note)
+2027-01-01 21:28:50  INFO      [facebook/Nakshiq] Caption ready (469 chars, dest=munnar)
+2027-01-01 21:28:51  INFO      [facebook/Nakshiq] CSV video format (v2_tourist_trap_split) — using dest Ken Burns clip as fallback
+2027-01-01 21:28:51  INFO          Downloading: https://pub-bcda9bac2f63408880ee3f23aa3548e5.r2.dev/munnar.mp4?v=20260915
+2027-01-01 21:28:54  INFO          Brand-stamp applied: munnar.mp4 (13,704,346 → 7,401,229 bytes)
+2027-01-01 21:28:54  INFO          Requesting upload URL for munnar.mp4 (7,401,229 bytes, video/mp4)
+2027-01-01 21:28:54  INFO          Uploading to R2 (timeout=300s)...
+2027-01-01 21:28:55  INFO          R2 PUT OK. Confirming...
+2027-01-01 21:28:56  INFO          Media ready: DMPex (7,401,229 bytes · munnar.mp4)
+2027-01-01 21:28:56  INFO      [facebook/Nakshiq] Publishing Reel...
+2027-01-01 21:28:57  WARNING   [facebook/Nakshiq] Outstand warnings: ["Ignored unrecognised key 'id' in 'containers[0].media[0]'. Accepted keys: url, filename, altText."]
+2027-01-01 21:29:03  INFO      [facebook/Nakshiq] ✅ Published · Outstand=X2tNu · Platform=4667875196806422
+2027-01-01 21:29:03  INFO      State saved. Run complete.
+2027-01-01 21:29:03  INFO      ════════════════════════════════════════════════════════════

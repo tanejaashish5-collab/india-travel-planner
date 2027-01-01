@@ -36,12 +36,12 @@
     "m8EAd_yt_short_count": 1,
     "xS5s8_yt_short_count": 2,
     "JMl93_yt_short_count": 1,
-    "PdMu0": "2026-12-31",
-    "PdMu0_evening": "2026-12-31",
+    "PdMu0": "2027-01-01",
+    "PdMu0_evening": "2027-01-01",
     "PdMu0_carousel": "2027-01-01",
     "PdMu0_greeting": "2027-01-01"
   },
-  "last_sync": "2026-12-31T21:03:29.348048+00:00",
+  "last_sync": "2027-01-01T21:28:26.705069+00:00",
   "posted_destinations": [
     {
       "destination_id": "porbandar",
@@ -166,6 +166,10 @@
     {
       "destination_id": "jaipur",
       "date": "2027-01-01"
+    },
+    {
+      "destination_id": "munnar",
+      "date": "2027-01-01"
     }
   ],
   "posted_formats": {
@@ -193,7 +197,6 @@
       "festival_alert"
     ],
     "PdMu0": [
-      "score_card",
       "data_carousel",
       "score_card",
       "score_card",
@@ -213,7 +216,8 @@
       "data_carousel",
       "score_card",
       "v2_women_solo_brief_video",
-      "score_card"
+      "score_card",
+      "v2_tourist_trap_split"
     ]
   },
   "post_log": [
@@ -13993,6 +13997,17 @@
       "destination": "jaipur",
       "format": "carousel.festival",
       "media_id": "carousel_festival_2027-01-01"
+    },
+    {
+      "timestamp": "2027-01-01T21:29:03.559117+00:00",
+      "date": "2027-01-01",
+      "platform": "facebook",
+      "account_id": "PdMu0",
+      "post_id": "X2tNu",
+      "destination": "munnar",
+      "format": "v2_tourist_trap_split",
+      "has_media": true,
+      "media_id": "munnar.mp4"
     }
   ],
   "theme_usage": {
@@ -14307,6 +14322,9 @@
       ],
       "agatti": [
         "2026-12-30"
+      ],
+      "munnar": [
+        "2027-01-01"
       ]
     },
     "morning_formats": {
@@ -14394,7 +14412,8 @@
         "2026-06-19",
         "2026-08-04",
         "2026-10-10",
-        "2026-11-19"
+        "2026-11-19",
+        "2027-01-01"
       ],
       "score_card": [
         "2026-06-01",
@@ -14811,6 +14830,9 @@
       ],
       "agatti": [
         "2026-12-30"
+      ],
+      "munnar": [
+        "2027-01-01"
       ]
     },
     "audience_tags": {
@@ -14897,7 +14919,8 @@
         "2026-12-04",
         "2026-12-11",
         "2026-12-18",
-        "2026-12-25"
+        "2026-12-25",
+        "2027-01-01"
       ]
     },
     "collections": {
@@ -15147,7 +15170,7 @@
   },
   "ugc_music_history": [],
   "last_picked": {
-    "shared_best": "morgaon",
+    "shared_best": "karaikal",
     "collection": "best-motorcycle-routes"
   },
   "manual_skip_dests": {},
