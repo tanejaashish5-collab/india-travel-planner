@@ -38,19 +38,11 @@
     "JMl93_yt_short_count": 1,
     "PdMu0": "2027-01-01",
     "PdMu0_evening": "2027-01-01",
-    "PdMu0_carousel": "2027-01-01",
+    "PdMu0_carousel": "2027-01-02",
     "PdMu0_greeting": "2027-01-01"
   },
   "last_sync": "2027-01-01T21:28:26.705069+00:00",
   "posted_destinations": [
-    {
-      "destination_id": "porbandar",
-      "date": "2026-12-18"
-    },
-    {
-      "destination_id": "mumbai",
-      "date": "2026-12-18"
-    },
     {
       "destination_id": "nagarjuna-sagar",
       "date": "2026-12-19"
@@ -170,6 +162,10 @@
     {
       "destination_id": "munnar",
       "date": "2027-01-01"
+    },
+    {
+      "destination_id": "chamba",
+      "date": "2027-01-02"
     }
   ],
   "posted_formats": {
@@ -14008,6 +14004,15 @@
       "format": "v2_tourist_trap_split",
       "has_media": true,
       "media_id": "munnar.mp4"
+    },
+    {
+      "timestamp": "2027-01-02T14:44:56.944627+00:00",
+      "date": "2027-01-02",
+      "platform": "facebook",
+      "post_id": "kLjmL",
+      "destination": "chamba",
+      "format": "carousel.skip_list",
+      "media_id": "carousel_skip_list_2027-01-02"
     }
   ],
   "theme_usage": {
@@ -14572,10 +14577,6 @@
         "2026-06-10",
         "2026-10-14"
       ],
-      "eateries_pick": [
-        "2026-06-11",
-        "2026-10-03"
-      ],
       "v3_tl_poll_reel": [
         "2026-06-11",
         "2026-10-11"
@@ -15063,11 +15064,6 @@
     "emergency": {
       "champhai": [
         "2026-10-22"
-      ]
-    },
-    "eateries": {
-      "6928f615-bad2-4b7e-93d8-56483deb33f1": [
-        "2026-10-03"
       ]
     },
     "stays": {
